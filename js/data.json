@@ -2354,6 +2354,37 @@
         ],
         "band": "hindu",
         "reach": "This is an annual event at Prayagraj that becomes the largest known human gathering in the world during its Kumbh years.",
+        "image": "Tent city and crowds at the Sangam, Prayagraj, dawn bathing",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Kumbh_Mela_2019_-_Crowd_Near_Shastri_Bridge_-_Prayagraj%2C_India.jpg/1920px-Kumbh_Mela_2019_-_Crowd_Near_Shastri_Bridge_-_Prayagraj%2C_India.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kumbh_Mela_2019%2C_Prayagraj%2C_India.jpg/1920px-Kumbh_Mela_2019%2C_Prayagraj%2C_India.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Devotees_bathing_at_Triveni_Sangam%2C_Maha_Kumbh_Mela_2025%2C_Prayagraj_01.jpg/1920px-Devotees_bathing_at_Triveni_Sangam%2C_Maha_Kumbh_Mela_2025%2C_Prayagraj_01.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Prayagraj_ardh_kumbh_mela_2019_at_Night.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Allahabad%2C_Triveni_Sangam_19_-_ritual_%2838498339465%29.jpg/1920px-Allahabad%2C_Triveni_Sangam_19_-_ritual_%2838498339465%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Tent_facility_for_devotees_at_Kumbh_Mela.jpg/1920px-Tent_facility_for_devotees_at_Kumbh_Mela.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=f7Y7A9Rgn-A"
+          }
+        ],
         "what": "This is an annual month long fair held at the Sangam, the meeting point of the Ganga river, the Yamuna river, and a mythical third river called the Saraswati, at the city of Prayagraj. It is held every year as the Magh Mela, and roughly every twelve years it is expanded into the much larger Maha Kumbh Mela, one of the biggest gatherings of people found anywhere in the world.",
         "who": "Akharas, organized orders of Hindu ascetics, meaning holy people who give up worldly comforts, form the ritual core of this festival. Pilgrims attend in numbers that, during Kumbh years, reach into the tens of millions across the length of the fair.",
         "when": "It takes place during the month of Magh, from January to February. The full Kumbh cycle follows a roughly twelve year pattern, with a smaller Ardh, or half, Kumbh held at the midpoint between two full Kumbhs.",
@@ -2361,8 +2392,7 @@
         "signifies": "This is a bathing pilgrimage believed to wash away the wrongdoing a person has built up over time. The confluence of rivers is considered so sacred that timing a visit to match specific planetary positions is itself part of how people practice the pilgrimage.",
         "beliefs": "People believe that bathing at the Sangam on the most auspicious days, especially a day called Mauni Amavasya, carries exceptional spiritual merit, which is why the number of visitors spikes sharply on those specific dates within the longer festival.",
         "celebrate": "A temporary tent city is built fresh each year on the exposed riverbed, complete with roads, electricity, and administration. Akharas process to bathe in a fixed order of precedence, called the Shahi Snan, or royal bath. There are religious discourses, akhada camps that visitors can tour, and a whole temporary economy of pilgrimage services that exists only for the length of the fair.",
-        "local": "The tent city is completely taken down after the fair ends, and the ground goes back to being farmland or riverbed until the following year. An entire temporary city is built and then unbuilt on a schedule that is ultimately controlled by the Sangam's flood cycle.",
-        "image": "Tent city and crowds at the Sangam, Prayagraj, dawn bathing"
+        "local": "The tent city is completely taken down after the fair ends, and the ground goes back to being farmland or riverbed until the following year. An entire temporary city is built and then unbuilt on a schedule that is ultimately controlled by the Sangam's flood cycle."
       },
       {
         "name": "Eid al-Fitr",
