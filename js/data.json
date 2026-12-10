@@ -1337,6 +1337,29 @@
         ],
         "band": "hindu",
         "reach": "People celebrate this festival across the city.",
+        "image": "Sector market lit with diyas and lights, Chandigarh, Diwali evening",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Diwali_Diyas_4.jpg/1920px-Diwali_Diyas_4.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Rangoli_design_for_Diwali_on_floor_Chandigarh_Airport._2010.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Diwali_Diya_for_Sale.jpg/1920px-Diwali_Diya_for_Sale.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Sweets_Mithai_for_Diwali_and_other_Festivals_of_India.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=X867ZoYTjHc"
+          }
+        ],
         "what": "Diwali is the festival of lights, celebrated across Chandigarh's sectors with household lighting, sweets, and firecrackers. It also carries a separate Sikh meaning as Bandi Chhor Divas, observed on the very same night at the city's gurdwaras.",
         "who": "Hindu households across the city celebrate Diwali, while Sikh households mark Bandi Chhor Divas on the same date.",
         "when": "It falls on the new moon night of the month of Kartik, in October or November.",
@@ -1344,8 +1367,7 @@
         "signifies": "Both festivals set light against the darkest night of the year, but the city's two largest communities mark the same evening for two different, specific reasons.",
         "beliefs": "Hindus believe the goddess Lakshmi visits homes that are clean and lit up, while Sikh households mark the night for Guru Hargobind's release, not for Lakshmi at all.",
         "celebrate": "Homes across the sectors are lit with diyas and lights. Hindu households perform Lakshmi puja, and gurdwaras are lit up for Bandi Chhor Divas. Firecrackers are now restricted in timing by order of the local administration, and sweets are widely exchanged.",
-        "local": "On Diwali night a single Chandigarh sector might have Hindu households performing Lakshmi puja while Sikh households head to the gurdwara for Bandi Chhor Divas, all within the same few streets. The two occasions are marked separately even though they fall on the exact same evening.",
-        "image": "Sector market lit with diyas and lights, Chandigarh, Diwali evening"
+        "local": "On Diwali night a single Chandigarh sector might have Hindu households performing Lakshmi puja while Sikh households head to the gurdwara for Bandi Chhor Divas, all within the same few streets. The two occasions are marked separately even though they fall on the exact same evening."
       },
       {
         "name": "Hola Mohalla",
