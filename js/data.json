@@ -115,6 +115,33 @@
         ],
         "band": "hindu",
         "reach": "It draws pilgrims from across South India and beyond.",
+        "image": "Processional deity on the Garuda vahana, Tirumala street, dense crowd",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Tirumala_Garudaseva_event.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Tirumala_Tirupati_garudaseva.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Lord_Venkateswara_on_Gaja_Vahanam..JPG/1920px-Lord_Venkateswara_on_Gaja_Vahanam..JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Malayappa_in_kalpavriksham_vahanam.jpg/1920px-Malayappa_in_kalpavriksham_vahanam.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Malayappa_in_swarnarathotsavam.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=FOPgT4kflrY"
+          }
+        ],
         "what": "Tirumala Brahmotsavam is the nine-day annual festival of the Venkateswara temple at Tirumala. During the festival, the temple's processional deity is carried through the streets each morning and evening, riding a different vahana, or vehicle, every time.",
         "who": "Pilgrims from many different language groups attend, including people who speak Telugu, Tamil, Kannada, and Marathi, along with a large number of Indians living abroad. It is one of the most heavily attended temple festivals anywhere in the world.",
         "when": "The festival lasts nine days during the month of Ashwayuja, usually in late September or October. Its exact timing is set to coincide with the star Shravana.",
@@ -122,8 +149,7 @@
         "signifies": "The festival is about the deity leaving the inner sanctum so that everyone can see him, including people who will never be allowed inside the inner temple itself. Being seen by everyone is the whole point of the celebration.",
         "beliefs": "According to tradition, the god Brahma himself performed this ritual first, which is why it is called Brahmotsavam. Devotees believe that getting darshan, meaning a sacred glimpse of the deity, during these nine days is especially powerful.",
         "celebrate": "The fifth day, called Garuda Seva, draws the largest crowds of the whole festival. On other days, the deity is carried in processions on mounts shaped like a swan, an elephant, a horse, and a chariot. The festival opens on day one with a flag-raising ceremony called Dhwajarohanam, and it closes with Chakrasnanam, a ceremony where the sacred discus is bathed. Lines of waiting pilgrims can stretch for kilometers along the streets.",
-        "local": "Regular pilgrims treat each vahana as completely different from the others, not interchangeable at all. Many can tell you exactly which day it is just by seeing which mount is being used, and they plan their whole year's travel around being present for Garuda Seva.",
-        "image": "Processional deity on the Garuda vahana, Tirumala street, dense crowd"
+        "local": "Regular pilgrims treat each vahana as completely different from the others, not interchangeable at all. Many can tell you exactly which day it is just by seeing which mount is being used, and they plan their whole year's travel around being present for Garuda Seva."
       },
       {
         "name": "Dasara",
