@@ -2254,6 +2254,37 @@
         ],
         "band": "hindu",
         "reach": "This festival is centered in Barsana and Nandgaon, and it draws visitors from across India for the whole week.",
+        "image": "Women wielding sticks at Barsana's Lathmar Holi, men with shields, colour in the air",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Lathmar_Holi_Play_at_Barsana.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/FOLK_DANCE_IN_BARSANA.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Barsana_Holi_4.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Barsana_Holi_Festival.jpg/1920px-Barsana_Holi_Festival.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Chhatris_of_Barsana_03.jpg/1920px-Chhatris_of_Barsana_03.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Holi_Celebration_in_Nandgaon%2C_Mathura%2C_Uttar_Pradesh.jpg/1920px-Holi_Celebration_in_Nandgaon%2C_Mathura%2C_Uttar_Pradesh.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=8dgxjRdIxQs"
+          }
+        ],
         "what": "This is a week of Holi celebrations in the Braj region around the city of Mathura. It opens with a distinctive event called Lathmar Holi at the town of Barsana, where women beat men with sticks in a ritual mock battle, before the main day of Holi arrives.",
         "who": "The towns of Barsana and Nandgaon take part, connected respectively to the goddess Radha and the god Krishna. The wider network of Krishna temples across the Braj region also takes part through the week.",
         "when": "It takes place in the days leading up to the main Holi full moon, usually about a week before, in the month of Phalguna.",
@@ -2261,8 +2292,7 @@
         "signifies": "This festival reenacts Krishna's playful teasing of Radha and the gopis, the cowherd women, as a kind of theater. The sticks and shields used are part of a performance, not real hostility.",
         "beliefs": "People believe the mock battle reenacts a specific event in the Radha Krishna story, in which Krishna's visits to Barsana were met by Radha's friends chasing him away.",
         "celebrate": "Men travel from Nandgaon to Barsana to be beaten with sticks by women, who wield the sticks while the men raise shields to defend themselves. People sing Braj folk holi songs, and there is color and flower play at the region's Krishna temples throughout the week. Similar events follow afterward at Nandgaon and Vrindavan.",
-        "local": "Braj's Holi celebrations last a full week, much longer than the single national holiday most of the rest of India observes. Residents plan around a whole week of events moving from temple to temple.",
-        "image": "Women wielding sticks at Barsana's Lathmar Holi, men with shields, colour in the air"
+        "local": "Braj's Holi celebrations last a full week, much longer than the single national holiday most of the rest of India observes. Residents plan around a whole week of events moving from temple to temple."
       },
       {
         "name": "Krishna Janmashtami",
