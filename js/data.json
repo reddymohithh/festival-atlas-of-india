@@ -3043,6 +3043,29 @@
         ],
         "band": "muslim",
         "reach": "This festival is especially significant in Ahmedabad's old city, in Surat, and in the Kathiawar coast towns of Junagadh and Bhavnagar.",
+        "image": "Eid prayer crowd outside Ahmedabad's Jama Masjid, old city, morning",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/A_Morning_of_Prayer.jpg/1920px-A_Morning_of_Prayer.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Jama_masjid%2C_ahmedabad%2CGujaraat.jpg/1920px-Jama_masjid%2C_ahmedabad%2CGujaraat.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Jama_Masjid%2C_Ahmedabad_01.jpg/1920px-Jama_Masjid%2C_Ahmedabad_01.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Jama_Masjid%2C_Ahmedabad%2C_Gujarat_%28Pillars%29.jpg/1920px-Jama_Masjid%2C_Ahmedabad%2C_Gujarat_%28Pillars%29.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Hc6tV76OIlM"
+          }
+        ],
         "what": "This festival marks the end of a month-long fast. It is kept by Gujarati Muslim communities, who are concentrated in Ahmedabad's walled old city and in Surat, where the Dawoodi Bohra community follows its own related but distinct festival calendar.",
         "who": "Gujarati-speaking Muslim communities in general take part, along with the Dawoodi Bohra community specifically, whose clothing, dates and greetings differ in detail from the wider Sunni Muslim majority.",
         "when": "It falls on the first day of the month of Shawwal. Because it follows the lunar Hijri calendar, the date moves earlier each year compared to our regular calendar.",
@@ -3050,8 +3073,7 @@
         "signifies": "The festival marks the end of the fast, and it brings a leveling of the table at Eid, since everyone shares a feast after charity has already been given beforehand.",
         "beliefs": "A form of charity called Zakat al-Fitr is paid before the Eid prayer, so that the feast itself is something shared with others rather than kept private. The Bohra community sets its own calendar independently through its own religious authority, rather than relying on local moon sighting like others do.",
         "celebrate": "People attend Eid prayers at the Jama Masjid and at neighborhood mosques across the old city. They eat a sweet dish called sheer khurma and other festive foods, and wear new clothes. In Surat's Bohra neighborhoods, women wear a distinct garment called the rida and men wear a cap called the topi during the greeting visits that follow.",
-        "local": "For weeks before Eid, Ahmedabad's Manek Chowk market and the lanes around the Jama Masjid fill up with night markets selling Ramzan food. This food economy is used by the whole city, not just by the people who are fasting.",
-        "image": "Eid prayer crowd outside Ahmedabad's Jama Masjid, old city, morning"
+        "local": "For weeks before Eid, Ahmedabad's Manek Chowk market and the lanes around the Jama Masjid fill up with night markets selling Ramzan food. This food economy is used by the whole city, not just by the people who are fasting."
       },
       {
         "name": "Tarnetar Fair",
