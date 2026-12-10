@@ -1103,6 +1103,37 @@
         ],
         "band": "hindu",
         "reach": "People celebrate this festival across the state.",
+        "image": "Diyas lit along a Haryana shopfront at dusk, Diwali evening",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Rush_in_sweet_shop_during_Deepavali_bhaidooj_season_in_Delhi_IMG_20211105_203845.jpg/1920px-Rush_in_sweet_shop_during_Deepavali_bhaidooj_season_in_Delhi_IMG_20211105_203845.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/DiwaliKarnal.JPG/1920px-DiwaliKarnal.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Sparklers_at_DLF_City_Phase_2%2C_K_Block%2C_Gurgaon_during_Diwali_2.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Diwali_Diya_4.jpg/1920px-Diwali_Diya_4.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Sweets_Mithai_for_Diwali_and_other_Festivals_of_India.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Diya_Shop_on_Diwali.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=r13ohzXOhLA"
+          }
+        ],
         "what": "Diwali is the festival of lights. Haryana celebrates it across its towns and villages with the household lamp lighting, sweets, and firecrackers common throughout North India.",
         "who": "Hindu households across the state celebrate Diwali, and in practice nearly everyone takes part through shared lights, sweets, and gift giving.",
         "when": "It falls on the new moon night of the month of Kartik, in October or November.",
@@ -1110,8 +1141,7 @@
         "signifies": "Diwali sets light against the darkest night of the year. Many trading families also treat it as the start of a new financial year.",
         "beliefs": "People believe that the goddess Lakshmi visits homes that are lit up and clean on this night, which is why cleaning starts days in advance.",
         "celebrate": "Homes are cleaned and whitewashed ahead of time. Earthen oil lamps called diyas and electric lights are lit at dusk. People perform Lakshmi puja, meaning worship, at home and in shops, set off firecrackers through the evening, and exchange sweets with family, neighbors, and business contacts.",
-        "local": "In Haryana's market towns, traders open new account ledgers on Diwali night with the same seriousness seen anywhere else in North India. The festival's fresh financial start is treated as just as real as its religious meaning.",
-        "image": "Diyas lit along a Haryana shopfront at dusk, Diwali evening"
+        "local": "In Haryana's market towns, traders open new account ledgers on Diwali night with the same seriousness seen anywhere else in North India. The festival's fresh financial start is treated as just as real as its religious meaning."
       },
       {
         "name": "Eid al-Fitr",
