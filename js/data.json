@@ -67,6 +67,33 @@
         ],
         "band": "harvest",
         "reach": "People celebrate Sankranti widely across the state, and it is celebrated most strongly in rural districts.",
+        "image": "Bhogi bonfire at dawn in a village courtyard, decorated bulls nearby",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Bhogi_Festival_Bon_Fire_4.jpg/1920px-Bhogi_Festival_Bon_Fire_4.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Gangireddu_4.JPG/1920px-Gangireddu_4.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Sankranti_special_muggu%28_Rangoli%29.jpg/1920px-Sankranti_special_muggu%28_Rangoli%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Decorated_Prabalu_displayed_during_Sankranti_festivities_in_Korlagunta%2C_Andhra_Pradesh.jpg/1920px-Decorated_Prabalu_displayed_during_Sankranti_festivities_in_Korlagunta%2C_Andhra_Pradesh.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Haridasu_on_a_decorated_motorcycle_during_Sankranti_celebrations_in_Nagullanka%2C_Andhra_Pradesh_01.jpg/1920px-Haridasu_on_a_decorated_motorcycle_during_Sankranti_celebrations_in_Nagullanka%2C_Andhra_Pradesh_01.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=eBtO2kUfmFk"
+          }
+        ],
         "what": "Sankranti is the biggest harvest festival in the state, and people celebrate it over three or four days. During this time, cities in coastal Andhra empty out because families travel back to their home villages.",
         "who": "Farming families celebrate Sankranti the most, but really the whole state takes part. In Andhra, people call it Pedda Panduga, which means 'the big festival.'",
         "when": "Sankranti falls in mid-January, on the day the sun moves into the zodiac sign of Makara. Unlike most Indian festivals, it follows the solar calendar instead of the lunar one, so it falls on roughly the same date every year.",
@@ -74,8 +101,7 @@
         "signifies": "Sankranti marks the end of the harvest season and the moment the sun begins moving north again. People use this time to settle any debts they owe, and they honor the cattle that worked hard through the farming season.",
         "beliefs": "The first day, called Bhogi, is for burning old and unwanted things. The last day, called Kanuma, is for honoring the cattle, because people believe the harvest could not have happened without them.",
         "celebrate": "People light Bhogi bonfires at dawn. They draw rangoli patterns in their courtyards and decorate them with gobbemmalu, small mounds made of cow dung and flowers. Families make ariselu and other sweets using jaggery. People also fly kites and lead decorated bulls through the villages. In parts of coastal Andhra, some people also practice cockfighting during Sankranti, though this tradition is controversial and disputed.",
-        "local": "In the Godavari districts, singers called Haridasu walk through the village lanes at first light, balancing a brass pot on their heads and singing devotional songs. If a household does not give them rice, neighbors quietly take notice.",
-        "image": "Bhogi bonfire at dawn in a village courtyard, decorated bulls nearby"
+        "local": "In the Godavari districts, singers called Haridasu walk through the village lanes at first light, balancing a brass pot on their heads and singing devotional songs. If a household does not give them rice, neighbors quietly take notice."
       },
       {
         "name": "Tirumala Brahmotsavam",
