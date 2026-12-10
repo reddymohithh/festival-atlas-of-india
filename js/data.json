@@ -3139,6 +3139,25 @@
         ],
         "band": "hindu",
         "reach": "This is a citywide Ahmedabad festival, and it is one of the largest Rath Yatra processions in India, after the ones held in Puri and Kolkata.",
+        "image": "Jagannath chariot pulled through Ahmedabad's old city streets, crowd and elephants",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Rathyatra_Ahmedabad.jpg/1920px-Rathyatra_Ahmedabad.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Jagannath_Temple%2C_Jamalpur%2C_Ahmedabad.jpg/1920px-Jagannath_Temple%2C_Jamalpur%2C_Ahmedabad.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Jagannath_Temple_Ahmedabad.jpg/1920px-Jagannath_Temple_Ahmedabad.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=VMcOll_C3ks"
+          }
+        ],
         "what": "Three large chariots carrying the deities Jagannath, Balabhadra and Subhadra are pulled from the centuries-old Jagannath Mandir temple in Jamalpur through the old city. For the whole day, the route is lined with crowds, elephants and trucks carrying decorated scenes.",
         "who": "Ahmedabad's Vaishnav community organizes the procession, though the whole city treats it as an event for everyone, well beyond just that community.",
         "when": "It happens on Ashadha Sud Bij, the second day of the bright half of the month of Ashadha, in June or July, the very same day the processions happen in Puri and Kolkata.",
@@ -3146,8 +3165,7 @@
         "signifies": "The festival represents Jagannath's yearly visit across the city and back, made visible all along the route rather than staying hidden inside the temple grounds.",
         "beliefs": "People believe that pulling the ropes of the chariot, even just for a moment, brings religious merit. Because of this, crowds along the route compete for the chance to pull.",
         "celebrate": "Elephants march ahead of the chariots, and trucks carrying scenes from mythology follow behind. The chariots stop many times along the route so people can make offerings, before finally returning to Jamalpur by evening.",
-        "local": "For this one day, Ahmedabad's city administration essentially shuts down the old city, closing roads and running the procession almost like a piece of city planning as much as a religious event, which is unusual for a festival like this.",
-        "image": "Jagannath chariot pulled through Ahmedabad's old city streets, crowd and elephants"
+        "local": "For this one day, Ahmedabad's city administration essentially shuts down the old city, closing roads and running the procession almost like a piece of city planning as much as a religious event, which is unusual for a festival like this."
       }
     ]
   },
