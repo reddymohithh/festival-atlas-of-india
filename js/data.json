@@ -4735,6 +4735,37 @@
         ],
         "band": "harvest",
         "reach": "Magh Bihu is celebrated widely across the state, and it is strongest in rural districts.",
+        "image": "Meji bonfire at dawn in a village courtyard, bamboo bhelaghar nearby",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Meji_burning_in_Kamrup%2C_Assam.jpg/1920px-Meji_burning_in_Kamrup%2C_Assam.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Magh_Bihu_Celebration_with_Meji_in_Sivasagar%2CAssam.jpg/1920px-Magh_Bihu_Celebration_with_Meji_in_Sivasagar%2CAssam.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Meji_Maghbihu_Assam_Bongaigaon.jpg/1920px-Meji_Maghbihu_Assam_Bongaigaon.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Beautiful_morning_tea_in_Magh_Bihu%2CJhanji%2CSivasagar%2CAssam.jpg/1920px-Beautiful_morning_tea_in_Magh_Bihu%2CJhanji%2CSivasagar%2CAssam.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Bihu_snacks_with_tilor_laru%2C_murir_laru_%26_tel_pitha.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/%E0%A6%AE%E0%A6%BE%E0%A6%98_%E0%A6%AC%E0%A6%BF%E0%A6%B9%E0%A7%81%E0%A6%A4_%E0%A6%AA%E0%A7%B0%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%B0%E0%A6%BE%E0%A6%97%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A7%B1%E0%A7%87_%E0%A6%AA%E0%A6%BF%E0%A6%A0%E0%A6%BE_%E0%A6%AA%E0%A7%8B%E0%A7%B0%E0%A6%BE%E0%A7%B0_%E0%A6%A6%E0%A7%83%E0%A6%B6%E0%A7%8D%E0%A6%AF.jpg/1920px-%E0%A6%AE%E0%A6%BE%E0%A6%98_%E0%A6%AC%E0%A6%BF%E0%A6%B9%E0%A7%81%E0%A6%A4_%E0%A6%AA%E0%A7%B0%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%B0%E0%A6%BE%E0%A6%97%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A7%B1%E0%A7%87_%E0%A6%AA%E0%A6%BF%E0%A6%A0%E0%A6%BE_%E0%A6%AA%E0%A7%8B%E0%A7%B0%E0%A6%BE%E0%A7%B0_%E0%A6%A6%E0%A7%83%E0%A6%B6%E0%A7%8D%E0%A6%AF.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=4imWNiWgluE"
+          }
+        ],
         "what": "Magh Bihu is Assam's harvest festival. It is built around a night of communal feasting called Uruka, followed by a bonfire lit at dawn.",
         "who": "Farming households celebrate Magh Bihu the most, but really the whole state joins in, in villages and cities alike.",
         "when": "Magh Bihu happens in mid-January, at the same time as Makar Sankranti is celebrated elsewhere in India, and it marks the end of the paddy rice harvest.",
@@ -4742,8 +4773,7 @@
         "signifies": "Magh Bihu celebrates the abundance that a whole season of hard work has earned. The bonfire that is lit is meant to carry away the tiredness and troubles of the old year along with it.",
         "beliefs": "People build a tall structure of hay and bamboo called the meji and burn it at dawn as an offering to the fire god. They believe the ash left behind makes the soil more fertile when it is scattered on the fields for the next season.",
         "celebrate": "The night before, people build temporary bamboo huts called bhelaghar and sleep in them. They share a big Uruka feast that lasts until sunrise, and at first light they light the meji bonfire. In some villages, people also play traditional games such as buffalo fights and egg fights, though both of these are increasingly being challenged and questioned.",
-        "local": "Sleeping overnight in the bhelaghar, instead of just showing up for the bonfire the next morning, is what separates a household that celebrates Uruka properly from one that treats Magh Bihu as a single-day event.",
-        "image": "Meji bonfire at dawn in a village courtyard, bamboo bhelaghar nearby"
+        "local": "Sleeping overnight in the bhelaghar, instead of just showing up for the bonfire the next morning, is what separates a household that celebrates Uruka properly from one that treats Magh Bihu as a single-day event."
       },
       {
         "name": "Kati Bihu",
