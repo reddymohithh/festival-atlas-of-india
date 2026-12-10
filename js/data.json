@@ -2237,6 +2237,25 @@
         ],
         "band": "community",
         "reach": "This festival is kept across all of Kinnaur district.",
+        "image": "Villagers descending from alpine meadows with armfuls of wildflowers, Kinnaur, late afternoon",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Kayang_At_Mt._piri.jpg/1920px-Kayang_At_Mt._piri.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kinnauri_dance_being_performed_by_the_people_of_Chitkul.jpg/1920px-Kinnauri_dance_being_performed_by_the_people_of_Chitkul.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Sangla1.JPG"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=eT8AUAAH5L4"
+          }
+        ],
         "what": "Phulaich is a Kinnauri festival built around a day-long climb up to high alpine meadows to gather wildflowers. People carry the flowers back down and offer them to the village god and in memory of family members who have died.",
         "who": "The villages of Kinnaur district take part. Their Kinnauri identity and their local style of worship are quite different from the Hindu calendar followed in the plains.",
         "when": "The festival falls on a fixed day in the local calendar, during the Hindu month of Bhadrapada, which corresponds to September or October. This timing matches when wildflowers bloom high up in the mountains.",
@@ -2244,8 +2263,7 @@
         "signifies": "The festival is a yearly way of recognizing both the mountain's flowering season and the memory of family members who have died, done through the same single act of gathering flowers.",
         "beliefs": "People believe the flowers keep away bad luck. Villagers also believe that the climb, which is done by chosen men from the village, must be finished before it gets dark.",
         "celebrate": "At dawn, men climb up to the high meadows to gather flowers. The village god's palanquin is carried out to meet them when they return. The flowers are offered at the temple and to the goddess Kali. In the evening, the festival closes with singing and dancing in the village santhang, which is the temple courtyard.",
-        "local": "Each village keeps its own exact Phulaich date within the same general time window. Because of this, a road trip through Kinnaur in early autumn can pass through two or three different village festivals in a single day's drive.",
-        "image": "Villagers descending from alpine meadows with armfuls of wildflowers, Kinnaur, late afternoon"
+        "local": "Each village keeps its own exact Phulaich date within the same general time window. Because of this, a road trip through Kinnaur in early autumn can pass through two or three different village festivals in a single day's drive."
       },
       {
         "name": "Christmas in Shimla",
