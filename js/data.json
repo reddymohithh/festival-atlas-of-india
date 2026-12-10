@@ -19,6 +19,33 @@
         ],
         "band": "hindu",
         "reach": "People celebrate Ugadi widely across the state.",
+        "image": "Ugadi pachadi being mixed at a home kitchen counter, morning light",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%89%E0%B0%97%E0%B0%BE%E0%B0%A6%E0%B0%BF_%E0%B0%AA%E0%B0%82%E0%B0%A1%E0%B1%81%E0%B0%97_%E0%B0%B0%E0%B1%8B%E0%B0%9C%E0%B1%81%E0%B0%A8_%E0%B0%A4%E0%B0%AF%E0%B0%BE%E0%B0%B0%E0%B1%81_%E0%B0%9A%E0%B1%87%E0%B0%B8%E0%B0%BF%E0%B0%A8_%E0%B0%89%E0%B0%97%E0%B0%BE%E0%B0%A6%E0%B0%BF_%E0%B0%AA%E0%B0%9A%E0%B1%8D%E0%B0%9A%E0%B0%A1%E0%B0%BF.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/A_Happy_Ugadi_puja_tray_Telugu_Hindu_New_Year_Vaisakhi.jpg/1920px-A_Happy_Ugadi_puja_tray_Telugu_Hindu_New_Year_Vaisakhi.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ugadi_Pacchadi.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/%E0%B0%AD%E0%B0%BE%E0%B0%B0%E0%B0%A4%E0%B0%A6%E0%B1%87%E0%B0%B6%E0%B0%82%E0%B0%B2%E0%B1%8B_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%89%E0%B0%97%E0%B0%BE%E0%B0%A6%E0%B0%BF_%E0%B0%AA%E0%B0%82%E0%B0%A1%E0%B1%81%E0%B0%97_%E0%B0%B5%E0%B0%BF%E0%B0%B6%E0%B0%BF%E0%B0%B7%E0%B1%8D%E0%B0%9F%E0%B0%A4%E0%B0%A8%E0%B1%81_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%BF%E0%B0%AF%E0%B0%9C%E0%B1%87%E0%B0%B8%E0%B1%8D%E0%B0%A4%E0%B1%82_%E0%B0%B5%E0%B1%87%E0%B0%B8%E0%B0%BF%E0%B0%A8_%E0%B0%AE%E0%B1%81%E0%B0%97%E0%B1%8D%E0%B0%97%E0%B1%81.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/UgadiPachadi.JPG/1920px-UgadiPachadi.JPG"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=LBiw1rXLmJ0"
+          }
+        ],
         "what": "Ugadi is the Telugu New Year. Families clean their houses and decorate their doorways before the day begins. The day starts with everyone tasting a special dish called Ugadi pachadi, which mixes six different tastes together at once.",
         "who": "Telugu-speaking families across Andhra Pradesh and Telangana celebrate Ugadi, as do Telugu communities living in other parts of India and around the world. Kannada and Konkani communities also celebrate the same day, but they call it by different names.",
         "when": "Ugadi falls on the first day of the month of Chaitra in the lunisolar calendar. This usually lands in late March or early April, shortly after the spring equinox.",
@@ -26,8 +53,7 @@
         "signifies": "Ugadi is a fresh start for the new year. People show this idea through a special dish called Ugadi pachadi. It mixes six different tastes together at the same time: sweet, sour, salty, spicy, bitter, and tangy. Eating all these flavors together, instead of one at a time, reminds people that a whole year brings many different kinds of days, good and hard, often mixed together, and that this is completely normal.",
         "beliefs": "Many families believe that clues about the coming year can be read on this day. So they gather to listen to the panchangam, a yearly almanac reading that predicts what the next twelve months might bring.",
         "celebrate": "Families string mango leaves across their doorways and draw rice-flour patterns called muggu on the ground at their entrance. People wear new clothes for the day. They make Ugadi pachadi using raw mango, neem flower, jaggery, tamarind, salt, and chilli. Temples hold panchanga sravanam, the public reading of the yearly almanac. In the afternoon, people also hold poetry and music gatherings called kavi sammelanam.",
-        "local": "The neem flower in the pachadi is not just there for show, it is meant to be truly tasted. Families often argue about exactly how much of each ingredient to use, and if a family's pachadi turns out too sweet, people jokingly see it as a small sign that they lost their nerve.",
-        "image": "Ugadi pachadi being mixed at a home kitchen counter, morning light"
+        "local": "The neem flower in the pachadi is not just there for show, it is meant to be truly tasted. Families often argue about exactly how much of each ingredient to use, and if a family's pachadi turns out too sweet, people jokingly see it as a small sign that they lost their nerve."
       },
       {
         "name": "Sankranti",
