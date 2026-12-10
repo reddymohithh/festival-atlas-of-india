@@ -1143,6 +1143,37 @@
         ],
         "band": "muslim",
         "reach": "This festival is especially significant in Old Delhi and across the city's Muslim neighborhoods.",
+        "image": "Matia Mahal lane at night during Ramadan, food stalls lit, Jama Masjid behind",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Venders_of_Biryani_and_Sewania_waiting_for_Roza_to_be_over.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Eid_Shopping_in_Matia_mahal_jama_masjid-006.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/JAMA_MASJID_%281%29.jpg/1920px-JAMA_MASJID_%281%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Jama_Masjid_during_Eid_at_evening.jpg/1920px-Jama_Masjid_during_Eid_at_evening.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Eid-_Jama_Masjid.jpg/1920px-Eid-_Jama_Masjid.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Eid_Shopping_in_Matia_mahal_jama_masjid-004_-_9466662261.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=c2kqU7mQhWk"
+          }
+        ],
         "what": "Eid al-Fitr marks the end of Ramadan. In Delhi it centers on Old Delhi's Jama Masjid, a major mosque, and the surrounding lanes, which fill up through the fasting month with food stalls that stay open until the meal eaten just before dawn.",
         "who": "Delhi's Muslim communities celebrate this festival, historically concentrated in Old Delhi, Nizamuddin, and other older neighborhoods, though the food culture of the fasting month draws people from across the whole city.",
         "when": "It falls on the first day of the Islamic month of Shawwal, which moves each year according to the Hijri lunar calendar.",
@@ -1150,8 +1181,7 @@
         "signifies": "This day marks the end of the fast. In Old Delhi specifically it also marks the close of a specific food season that ends just as suddenly as it began.",
         "beliefs": "People give zakat al-Fitr, a required charitable donation, before the Eid prayer. So many people pray at Jama Masjid that the surrounding streets close to traffic.",
         "celebrate": "People attend Eid prayers at Jama Masjid and at Eidgahs, open prayer grounds, across the city. They eat sewaiyan, sweet vermicelli, and biryani at home. Old Delhi's lanes, especially around Matia Mahal, are packed every night through Ramadan with kebabs and a dish called haleem. People wear new clothes and visit each other on Eid day.",
-        "local": "The Ramadan food stalls around Jama Masjid are a Delhi institution that reaches far beyond the Muslim community. Many people come there only to eat, and the lanes empty out again the moment the month ends.",
-        "image": "Matia Mahal lane at night during Ramadan, food stalls lit, Jama Masjid behind"
+        "local": "The Ramadan food stalls around Jama Masjid are a Delhi institution that reaches far beyond the Muslim community. Many people come there only to eat, and the lanes empty out again the moment the month ends."
       },
       {
         "name": "Durga Puja",
