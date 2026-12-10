@@ -3305,6 +3305,29 @@
         ],
         "band": "community",
         "reach": "This tradition is specific to Siolim and a small number of other villages in the Bardez region.",
+        "image": "Torch-lit suari procession opening Zagor, Siolim village, night",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/St_Anthony_Church%2C_Siolim_%2C_India.jpg/1920px-St_Anthony_Church%2C_Siolim_%2C_India.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Siolim_church_from_a_distance._Photo_from_Siolim%2C_Bardez%2C_an_urbanising_village_area_in_North_Goa_12.jpg/1920px-Siolim_church_from_a_distance._Photo_from_Siolim%2C_Bardez%2C_an_urbanising_village_area_in_North_Goa_12.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Photo_from_Siolim%2C_Bardez%2C_an_urbanising_village_area_in_North_Goa_20.jpg/1920px-Photo_from_Siolim%2C_Bardez%2C_an_urbanising_village_area_in_North_Goa_20.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=YqqiH15-rjo"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=4YnUX00pfKY"
+          }
+        ],
         "what": "This is an all-night folk drama that includes singing, dancing and acting. It is staged jointly by Siolim's Hindu and Catholic residents together, with certain performing roles passed down within particular families from both communities.",
         "who": "Hindu and Catholic villagers of Siolim work together on this, which is an unusual case in Goa of a single festival organized and performed jointly, rather than one community celebrating while the other just watches as a guest.",
         "when": "It takes place on a single night in December or January. The exact date is set by village custom rather than any fixed calendar.",
@@ -3312,8 +3335,7 @@
         "signifies": "The festival represents a night-long watch kept for the village's protection. It is performed as much through storytelling and satire about everyday village life as it is through religious devotion.",
         "beliefs": "The word Zagor roughly means to keep watch through the night for the protection of the village. People believe the entire vigil itself, not any single scene within the drama, is what actually protects the village.",
         "celebrate": "The night opens with a torch-lit procession called the suari. Devotional songs are sung before the drama itself begins, mixing mythological stories with tales of everyday village life, acted out until dawn.",
-        "local": "The performing roles in Zagor are passed down within specific Siolim families, both Hindu and Catholic. Having a hereditary part in the Zagor is a specific mark of standing in the local community, not something just anyone can decide to take on.",
-        "image": "Torch-lit suari procession opening Zagor, Siolim village, night"
+        "local": "The performing roles in Zagor are passed down within specific Siolim families, both Hindu and Catholic. Having a hereditary part in the Zagor is a specific mark of standing in the local community, not something just anyone can decide to take on."
       }
     ]
   },
