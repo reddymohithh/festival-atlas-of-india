@@ -973,6 +973,29 @@
         ],
         "band": "community",
         "reach": "People celebrate this festival across rural Haryana, and it is also shared with Punjab, Rajasthan, and western Uttar Pradesh.",
+        "image": "Village procession carrying a decorated Gugga standard, drummers alongside",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Mela_at_Dadrewa_Gogaji_Temple.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Painting_of_Gugga_Pir%2C_Popular_Sikh%2C_Punjab%2C_circa_early_20th_century.png/1920px-Painting_of_Gugga_Pir%2C_Popular_Sikh%2C_Punjab%2C_circa_early_20th_century.png"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Gogaji_Samadhi_Temple_Gogamedi.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Gogaji_mela_Gogamedi_main_gate.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Gugga_Maadi%2C_Ballan.jpg/1920px-Gugga_Maadi%2C_Ballan.jpg"
+          }
+        ],
         "what": "Gugga Naumi is a folk festival honoring Gugga Pir, a warrior figure believed to protect people from snakebite. Both Hindu and Muslim villagers worship him, though they call him by different names.",
         "who": "Rural households across Haryana celebrate this festival, especially families who keep livestock, since snakebite is a real seasonal danger for them.",
         "when": "It falls on the ninth day of the dark half of the lunar month of Bhadrapada, in August or September.",
@@ -980,8 +1003,7 @@
         "signifies": "Gugga is a figure that people ask specifically for protection. Different communities call him by different names in their own languages, but nobody disputes his protective powers.",
         "beliefs": "People believe that keeping this vow makes snakebite less likely in the coming year. Gugga's shrines, called maris, are visited at other times of year too, whenever people feel the need.",
         "celebrate": "Villagers hold processions carrying a decorated bamboo pole that represents Gugga's banner. There is drumming and folk singing that tells his story. People make offerings of milk and grain at village shrines called maris. In some areas people walk over fire or perform symbolic snake worship at the shrine.",
-        "local": "In many Haryana villages the very same shrine is looked after by both Hindu and Muslim families, taking turns. Locals see this as perfectly ordinary rather than as proof of anything special.",
-        "image": "Village procession carrying a decorated Gugga standard, drummers alongside"
+        "local": "In many Haryana villages the very same shrine is looked after by both Hindu and Muslim families, taking turns. Locals see this as perfectly ordinary rather than as proof of anything special."
       },
       {
         "name": "International Gita Mahotsav",
