@@ -2892,6 +2892,37 @@
         ],
         "band": "hindu",
         "reach": "This is one of the largest gatherings of human beings that happens anywhere in the world on a regular basis. It draws pilgrims from across India and from Indian communities living abroad.",
+        "image": "Akhara procession to the Ganga at Har Ki Pauri, Haridwar, dawn bathing crowd",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Har_Ki_Pauri_at_Haridwar%2C_India.jpg/1920px-Har_Ki_Pauri_at_Haridwar%2C_India.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Har_Ki_Pauri_and_Clock_Tower_of_Haridwar.jpg/1920px-Har_Ki_Pauri_and_Clock_Tower_of_Haridwar.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Har_ki_Pauri%2C_Haridwar_2.jpg/1920px-Har_ki_Pauri%2C_Haridwar_2.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Aarti_at_Har_ki_Pauri_on_Explore.jpg/1920px-Aarti_at_Har_ki_Pauri_on_Explore.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Haridwar_India_Kumbh.jpg/1920px-Haridwar_India_Kumbh.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Ganga_aarti_haridwar_03.jpg/1920px-Ganga_aarti_haridwar_03.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=DTTuVLftiDU"
+          }
+        ],
         "what": "The Kumbh Mela is a gathering of organized groups of Hindu ascetics, along with ordinary pilgrims, at Haridwar, the place where the Ganga river leaves the Himalayas and flows out onto the plains. The gathering is built around bathing in the river on a series of dates that are fixed according to the positions of the planets.",
         "who": "Akharas, which are organized orders of Hindu ascetics, take part, along with tens of millions of ordinary pilgrims over the whole length of the mela.",
         "when": "The Kumbh Mela is held at Haridwar roughly every twelve years, with a smaller Ardh Kumbh, meaning half Kumbh, held at the six-year midpoint. The exact bathing dates are set by the position of the sun and the planet Jupiter, and they fall somewhere between January and April of the mela year.",
@@ -2899,8 +2930,7 @@
         "signifies": "The Kumbh Mela treats the spot where the Ganga comes down to the plains as a special place where the ordinary rules about the river relax. It is also one of the rare times the ascetic orders appear in public.",
         "beliefs": "People believe that bathing at the exact fixed hour can free a person from the cycle of rebirth in a way that ordinary bathing cannot.",
         "celebrate": "The most important event is the Shahi Snan, or royal bath, in which the akharas march to the river in a fixed order and bathe first. Ordinary pilgrims follow over the days and weeks after that. There are also sermons, akhara camps, and a huge temporary town of tents set up along the riverbank.",
-        "local": "Over many generations, the akharas have argued over and eventually settled the order in which they bathe. This means the order used today is actually the result of old disputes, not an unbroken tradition that nobody ever questioned.",
-        "image": "Akhara procession to the Ganga at Har Ki Pauri, Haridwar, dawn bathing crowd"
+        "local": "Over many generations, the akharas have argued over and eventually settled the order in which they bathe. This means the order used today is actually the result of old disputes, not an unbroken tradition that nobody ever questioned."
       },
       {
         "name": "Char Dham Yatra",
