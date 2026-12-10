@@ -2449,6 +2449,33 @@
         ],
         "band": "muslim",
         "reach": "This festival is especially significant in Lucknow, which was historically the capital of a state ruled by Shia Muslim kings.",
+        "image": "Majlis gathering inside Bara Imambara, Lucknow, lamps lit for Muharram",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Bara_Imambara_Lucknow.jpg/1920px-Bara_Imambara_Lucknow.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SHAH_NAJAF_IMAMBARA_ON_THE_OBSERVANCE_OF_MUHARRAM.jpg/1920px-SHAH_NAJAF_IMAMBARA_ON_THE_OBSERVANCE_OF_MUHARRAM.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/The_Bada_Imambara_%28Labyrinth%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Imambara_of_Asaf-ud-daula_-_Lucknow_-_Uttar_Pradesh_-_N-UP-L276.jpg/1920px-Imambara_of_Asaf-ud-daula_-_Lucknow_-_Uttar_Pradesh_-_N-UP-L276.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/The_Chota_Imambara_Lucknow_Uttar_Pradesh_DSC_00051.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=f81vLYnemQs"
+          }
+        ],
         "what": "Muharram is a period of mourning for the death of Imam Husain at the battle of Karbala. It is observed with particular depth in Lucknow, whose Nawab rulers of Awadh were Shia Muslims. Lucknow's imambaras, buildings meant for religious gatherings, especially the Bara Imambara, were built specifically to hold Muharram mourning assemblies.",
         "who": "Lucknow's Shia Muslim community observes this festival especially closely, though Sunni Muslims across the state observe the month too. The imambaras themselves are considered a heritage belonging to the whole city, not just to one religious community.",
         "when": "It is observed during the first ten days of Muharram, the first month of the Islamic calendar, which moves each year relative to the regular calendar.",
@@ -2456,8 +2483,7 @@
         "signifies": "This festival expresses grief for Husain's death at Karbala. At Lucknow's imambaras, that grief is treated as a permanent architectural commitment, something built into the city, rather than something improvised fresh each year.",
         "beliefs": "People believe that majlis gatherings, where the story of Karbala is retold, are themselves an act of mourning, separate from and in addition to the physical processions.",
         "celebrate": "There are majlis gatherings with the recitation of mourning poems called marsiya and noha at imambaras throughout the ten days. People carry metal standards called alams and models called tazias in processions, and perform matam, a ritual form of mourning. The Bara Imambara and Chota Imambara are at the center of the city's observance, and food is distributed in the name of Husain's household.",
-        "local": "The Bara Imambara's central hall is said to be the largest vaulted hall of its kind ever built without any supporting beams inside it. It was built using a specific labor arrangement in which wealthy people tore down by night what poor laborers had built by day, so the workers could keep earning wages without it looking like charity. Lucknow still tells this story to explain the sheer scale of the building.",
-        "image": "Majlis gathering inside Bara Imambara, Lucknow, lamps lit for Muharram"
+        "local": "The Bara Imambara's central hall is said to be the largest vaulted hall of its kind ever built without any supporting beams inside it. It was built using a specific labor arrangement in which wealthy people tore down by night what poor laborers had built by day, so the workers could keep earning wages without it looking like charity. Lucknow still tells this story to explain the sheer scale of the building."
       },
       {
         "name": "Chhath Puja",
