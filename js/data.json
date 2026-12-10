@@ -9821,6 +9821,25 @@
         ],
         "band": "muslim",
         "reach": "Eid al-Fitr is an important festival among Tripura's Bengali Muslim minority, who are concentrated in the border districts near Bangladesh.",
+        "image": "Eid prayer congregation outside a mosque in Agartala",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Mosquetripura_%2851%29.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Mosqueamarpur_%2846%29.JPG"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=urA5XBKWjTM"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=EGO9ROYlPQE"
+          }
+        ],
         "what": "Eid al-Fitr marks the end of Ramadan. It is celebrated by a Bengali-speaking Muslim community that has long-standing family and trade ties across the nearby Bangladesh border.",
         "who": "Bengali-speaking Muslim communities celebrate Eid al-Fitr, making up roughly a tenth of the state's population.",
         "when": "Eid al-Fitr falls on the first day of the Islamic month of Shawwal, moving each year according to the Hijri lunar calendar.",
@@ -9828,8 +9847,7 @@
         "signifies": "Eid al-Fitr marks the end of the fast. Locally, it is also a day that draws heavily on family ties that stretch across the border, just as much as it draws on the religious calendar.",
         "beliefs": "People give zakat al-fitr, a required charity payment, before the Eid prayer, and the exact date is only confirmed once the new moon is sighted the night before.",
         "celebrate": "People attend Eid prayers at Agartala's mosques and at district eidgahs. At home, they eat sewai and biryani, wear new clothes, and spend the afternoon visiting others.",
-        "local": "Families in the border districts often exchange visits and small gifts with relatives across the frontier in the days around Eid, a rhythm shaped as much by the easy-to-cross border as by the religious calendar itself.",
-        "image": "Eid prayer congregation outside a mosque in Agartala"
+        "local": "Families in the border districts often exchange visits and small gifts with relatives across the frontier in the days around Eid, a rhythm shaped as much by the easy-to-cross border as by the religious calendar itself."
       },
       {
         "name": "Christmas",
