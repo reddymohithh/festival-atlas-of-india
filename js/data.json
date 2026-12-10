@@ -1064,6 +1064,25 @@
         ],
         "band": "hindu",
         "reach": "People celebrate this festival across the state.",
+        "image": "Holi colour play in a Haryana village square, wrestling akhada nearby",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Village_women_celebrating_holi_festival.jpg/1920px-Village_women_celebrating_holi_festival.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Holi_Colour_Festival_of_India_of_Rural_village_01.jpg/1920px-Holi_Colour_Festival_of_India_of_Rural_village_01.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/A_holi_gathering_in_village.jpg/1920px-A_holi_gathering_in_village.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=3Tn6MYjh4qc"
+          }
+        ],
         "what": "Holi is the festival of colors. Haryana celebrates it with the same basic customs as the rest of the northern plains, but some districts add their own distinct traditions of wrestling and folk theater around it.",
         "who": "Hindu households across the state celebrate Holi, and neighbors from other communities often join in the general play with colored powder.",
         "when": "It falls on the full moon day of the month of Phalguna and the day after, usually in March.",
@@ -1071,8 +1090,7 @@
         "signifies": "Holi is a day when normal social distance is set aside. People throw colored powder at each other without regard for who is throwing it or receiving it.",
         "beliefs": "People believe the Holika bonfire lit the night before represents the destruction of arrogance and cruelty, and the colorful play the next day is a kind of release that follows it.",
         "celebrate": "People light Holika Dahan bonfires at dusk the night before. From the morning onward they throw colored powder and water at each other. Some Haryana villages hold folk singing and a folk theater form called swang. Wrestling matches take place at akhadas around this time of year, and people share sweets through the day, especially a pastry called gujiya.",
-        "local": "A Holi crowd in Haryana is just as likely to spend the afternoon watching a wrestling match at the village akhada as visiting anyone's house. The colors and the wrestling contest are treated as part of the same day, not as separate events.",
-        "image": "Holi colour play in a Haryana village square, wrestling akhada nearby"
+        "local": "A Holi crowd in Haryana is just as likely to spend the afternoon watching a wrestling match at the village akhada as visiting anyone's house. The colors and the wrestling contest are treated as part of the same day, not as separate events."
       },
       {
         "name": "Diwali",
