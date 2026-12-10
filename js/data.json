@@ -1041,6 +1041,37 @@
         ],
         "band": "hindu",
         "reach": "People across the city celebrate this festival, regardless of their background.",
+        "image": "Diyas and string lights along a Delhi market street at dusk, Diwali shopping crowd",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Diwali_market_at_Pahar_ganj_Delhi_13.jpg/1920px-Diwali_market_at_Pahar_ganj_Delhi_13.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Diwali_market_at_Pahar_ganj_Delhi_27.jpg/1920px-Diwali_market_at_Pahar_ganj_Delhi_27.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Diwali_market_at_Pahar_ganj_Delhi_17.jpg/1920px-Diwali_market_at_Pahar_ganj_Delhi_17.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/DiwaliShopDelhi.JPG/1920px-DiwaliShopDelhi.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Festival_of_Lights_Diwali_Retail_City_Walk_in_Delhi_India_lit_up_in_festive_lights_2010.jpg/1920px-Festival_of_Lights_Diwali_Retail_City_Walk_in_Delhi_India_lit_up_in_festive_lights_2010.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/A_%E2%80%98Chakri%E2%80%99_goes_round_and_round_giving_dazzling_array_of_colours_on_Diwali_night_in_New_Delhi_on_November_1%2C_2005.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=9po2yvGbxsk"
+          }
+        ],
         "what": "Diwali is the festival of lights. Delhi celebrates it the way most of North India does, but the city's crowded density makes it feel even bigger, because markets, apartment buildings, and government offices are all lit up at once.",
         "who": "Hindu households across the city celebrate Diwali, and in practice almost the entire capital takes part, through shared lights, gift giving, and the city's firecracker culture, which is now heavily restricted by rules.",
         "when": "It falls on the new moon night of the month of Kartik, in October or November.",
@@ -1048,8 +1079,7 @@
         "signifies": "Diwali sets light against the darkest night of the year. In Delhi specifically it also marks a shopping season that markets from Chandni Chowk to Sarojini Nagar are built around.",
         "beliefs": "People believe the goddess Lakshmi visits homes that are lit and clean, so many business owners perform puja, or worship, at their shop or office as well as at home.",
         "celebrate": "Markets get crowded for weeks beforehand. Homes are lit with diyas, oil lamps, and string lights. People perform Lakshmi puja at home and in offices, exchange boxes of sweets and dried fruit with neighbors and coworkers, and set off firecrackers, though these are now restricted by court order because of the city's poor winter air quality.",
-        "local": "Delhi's ban on fireworks, renewed and argued about almost every year because of the city's smog, has become just as much a part of the season as the lights themselves. It is a genuinely local complication that no other state's Diwali has in quite the same way.",
-        "image": "Diyas and string lights along a Delhi market street at dusk, Diwali shopping crowd"
+        "local": "Delhi's ban on fireworks, renewed and argued about almost every year because of the city's smog, has become just as much a part of the season as the lights themselves. It is a genuinely local complication that no other state's Diwali has in quite the same way."
       },
       {
         "name": "Holi",
