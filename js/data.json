@@ -446,6 +446,37 @@
         ],
         "band": "hindu",
         "reach": "People celebrate Vishu widely across the state.",
+        "image": "Vishukkani arrangement before a mirror, lamp and konna flowers, pre-dawn",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Vishu_Kani_foods.jpg/1920px-Vishu_Kani_foods.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Vishu_Kani.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Vishukkani_from_Koovery.jpg/1920px-Vishukkani_from_Koovery.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Girl_with_Vishukkani.JPG/1920px-Girl_with_Vishukkani.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Konna_puvu.JPG/1920px-Konna_puvu.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Vishu_kani_from_Kozhikode.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zvh8BDQV47U"
+          }
+        ],
         "what": "Vishu is the astronomical new year, and it begins with Vishukkani, the very first thing a person sees when they wake up. The night before, families arrange this sight carefully, using a lamp, a mirror, gold, rice, and the yellow konna flower.",
         "who": "Hindu households across Kerala celebrate Vishu, along with Malayali families living elsewhere.",
         "when": "Vishu happens when the sun enters the zodiac sign of Medam, around April 14th. This is the same solar moment that other parts of India mark as Baisakhi, Puthandu, and Bihu.",
@@ -453,8 +484,7 @@
         "signifies": "Vishu represents the idea that the quality of your whole year is set by the very first thing you look at.",
         "beliefs": "People believe that what you see right after waking up shapes how your whole year will go. Because of this, families arrange the Vishukkani with great care, and they lead children to it with their eyes covered until it is time to look.",
         "celebrate": "Families lay out the Vishukkani in front of a mirror. Elders give coins to children in a custom called Vishukkaineettam. People eat a mixed sweet-and-bitter dish called Vishu katta, along with a full feast called sadya. The konna flower blooms right on time for the festival every year. In some districts, people also set off firecrackers at dawn.",
-        "local": "If the konna tree blooms early or late, people read it as a comment on the weather that year. A Vishu without konna flowers is considered a small, real disappointment locally.",
-        "image": "Vishukkani arrangement before a mirror, lamp and konna flowers, pre-dawn"
+        "local": "If the konna tree blooms early or late, people read it as a comment on the weather that year. A Vishu without konna flowers is considered a small, real disappointment locally."
       },
       {
         "name": "Thrissur Pooram",
