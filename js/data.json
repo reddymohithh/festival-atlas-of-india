@@ -1154,6 +1154,21 @@
         ],
         "band": "muslim",
         "reach": "This festival is centered in Nuh and the wider Mewat region, home to the state's largest Muslim population.",
+        "image": "Eid prayer gathering at an Eidgah, Nuh district, Mewat",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Bhondsi-Mosque.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sunset%2C_wheat%2C_mustard_etc._And_beauty_of_nature.jpg/1920px-Sunset%2C_wheat%2C_mustard_etc._And_beauty_of_nature.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=6aqPv8z0nEs"
+          }
+        ],
         "what": "Eid al-Fitr marks the end of Ramadan. It is celebrated by the Meo Muslim community of Nuh district, a farming population whose homeland once stretched across the wider Mewat region before Partition era and later district borders cut through it.",
         "who": "The Meo community of Nuh celebrates this festival, and Muslims form the large majority of the district's population there. Smaller Muslim communities elsewhere in Haryana also celebrate it.",
         "when": "It falls on the first day of the Islamic month of Shawwal, which moves each year according to the Hijri lunar calendar.",
@@ -1161,8 +1176,7 @@
         "signifies": "This day marks the end of the fast. It is kept by a community whose religious practice has long existed alongside farming customs shared across the wider Mewat region, regardless of people's faith.",
         "beliefs": "People give zakat al-Fitr, a required charitable donation, before the Eid prayer. The moon sighting that sets the exact date is confirmed only the evening before.",
         "celebrate": "People attend Eid prayers at Nuh's mosques and Eidgahs, open prayer grounds. They eat sewaiyan, sweet vermicelli, and meat dishes at home, wear new clothes, and visit extended family across Mewat's villages.",
-        "local": "Meo villages in Nuh have long kept certain Rajput clan customs, such as surname and family lineage traditions, alongside their Islamic practice. This blending existed before the district even had its current name and borders.",
-        "image": "Eid prayer gathering at an Eidgah, Nuh district, Mewat"
+        "local": "Meo villages in Nuh have long kept certain Rajput clan customs, such as surname and family lineage traditions, alongside their Islamic practice. This blending existed before the district even had its current name and borders."
       }
     ]
   },
