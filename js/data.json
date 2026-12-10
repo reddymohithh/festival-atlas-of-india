@@ -3313,6 +3313,29 @@
         ],
         "band": "muslim",
         "reach": "These are the central festivals of Kargil district, where Shia Muslims make up the majority, and of the smaller Muslim population of Leh town.",
+        "image": "Eid prayer at a Kargil mosque, Balti architecture, mountain backdrop",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kargil_Town_Panorama.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Kargil_during_the_winter_season.jpg/1920px-Kargil_during_the_winter_season.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kargil_bazaar.JPG/1920px-Kargil_bazaar.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/People_of_kargil.JPG/1920px-People_of_kargil.JPG"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=nvxwZqmEB0A"
+          }
+        ],
         "what": "Kargil district, which makes up Ladakh's other half alongside Leh, is majority Shia Muslim. Its towns mark both Eid al-Fitr and Eid al-Adha with congregational prayer, sacrifice, and visiting between families. This religious calendar is entirely separate from the Buddhist festivals of Leh district.",
         "who": "The Balti and Purigi Shia Muslim communities of Kargil take part, along with a smaller Sunni and Shia Muslim population in Leh town itself.",
         "when": "Both Eids move each year with the lunar Hijri calendar. Eid al-Fitr marks the end of Ramadan, and Eid al-Adha falls on the tenth day of Dhu al-Hijjah.",
@@ -3320,8 +3343,7 @@
         "signifies": "These festivals show that there is a Muslim Ladakh existing alongside the region's better known Buddhist monastery culture, even though it is often overlooked next to it.",
         "beliefs": "Both festivals carry the same standard obligations found in the wider Muslim calendar: charity before Eid al-Fitr, and the animal sacrifice at Eid al-Adha. These are observed in Kargil with the same seriousness as anywhere else in the Muslim world.",
         "celebrate": "People offer congregational prayer at Kargil's mosques and imambaras. At Eid al-Adha, there is sacrifice and meat distribution, and at Eid al-Fitr, people wear new clothes and visit each other. Community meals draw on Balti food traditions, which are distinct from both Kashmiri cooking and plains Indian Muslim cooking.",
-        "local": "Visitors who come to Ladakh expecting to see only monasteries frequently miss Kargil's own food and religious calendar. This is because the town sits only a few hours from Leh, yet it runs on an entirely different religious year.",
-        "image": "Eid prayer at a Kargil mosque, Balti architecture, mountain backdrop"
+        "local": "Visitors who come to Ladakh expecting to see only monasteries frequently miss Kargil's own food and religious calendar. This is because the town sits only a few hours from Leh, yet it runs on an entirely different religious year."
       },
       {
         "name": "Muharram",
