@@ -3628,6 +3628,21 @@
         ],
         "band": "muslim",
         "reach": "This is a minority observance, concentrated in the older Muslim neighborhoods of Raipur, Bilaspur, and Rajnandgaon.",
+        "image": "Eid morning prayer at a neighbourhood mosque, Raipur old city",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mosque_in_Kanker.jpg/1920px-Mosque_in_Kanker.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Jama_Masjid-Bhilai.jpg/1920px-Jama_Masjid-Bhilai.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=MmEQR2vOuNA"
+          }
+        ],
         "what": "Eid al-Fitr marks the close of Ramadan. It is kept by a small but long settled Muslim population in Chhattisgarh's older market towns.",
         "who": "Muslim communities celebrate Eid, concentrated in Raipur, Bilaspur, Rajnandgaon, and Ratanpur. Overall, they make up a small share of the state's population.",
         "when": "Eid falls on the first day of the Islamic month of Shawwal, which moves earlier each year compared to the regular Gregorian calendar.",
@@ -3635,8 +3650,7 @@
         "signifies": "Eid marks the end of the fast. It is celebrated at a fairly modest scale compared to the much bigger Hindu and tribal festival calendar around it.",
         "beliefs": "As elsewhere, people give zakat, a form of charity, before the Eid prayer.",
         "celebrate": "People gather for Eid prayers at neighborhood mosques and at open prayer grounds called Eidgahs in Raipur and Bilaspur. At home, they eat sheer khurma, a sweet vermicelli dish, and biryani. They wear new clothes and spend the day visiting others.",
-        "local": "In towns like Ratanpur, the old mosque and temple neighborhoods sit close enough together that Eid and the Hindu festival calendar have shared the very same streets for generations, without this being seen as anything unusual.",
-        "image": "Eid morning prayer at a neighbourhood mosque, Raipur old city"
+        "local": "In towns like Ratanpur, the old mosque and temple neighborhoods sit close enough together that Eid and the Hindu festival calendar have shared the very same streets for generations, without this being seen as anything unusual."
       },
       {
         "name": "Christmas",
