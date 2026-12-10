@@ -1246,6 +1246,37 @@
         ],
         "band": "harvest",
         "reach": "People celebrate this festival across the city.",
+        "image": "Lohri bonfire in a Chandigarh sector park at night, families gathered",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Lohri_celebrations%2C_Hollanwali.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Lohri_celebration.jpg/1920px-Lohri_celebration.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%E0%A8%B2%E0%A9%8B%E0%A8%B9%E0%A9%9C%E0%A9%80_Lohri.jpg/1920px-%E0%A8%B2%E0%A9%8B%E0%A8%B9%E0%A9%9C%E0%A9%80_Lohri.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Lohri_Festival_Ritual_from_Punjab.jpg/1920px-Lohri_Festival_Ritual_from_Punjab.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pinni_for_Lohri.jpg/1920px-Pinni_for_Lohri.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Lohri_Festival_starting.jpg/1280px-Lohri_Festival_starting.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=017HvQnyZeo"
+          }
+        ],
         "what": "Lohri is a bonfire festival celebrated in Chandigarh's sector parks and courtyards, following the same customs as the wider Punjab region the city was built out of.",
         "who": "Households across the city celebrate Lohri, especially Punjabi Hindu and Sikh families, for whom it remains an important occasion at home.",
         "when": "It falls on January 13 every year, the night before Makar Sankranti.",
@@ -1253,8 +1284,7 @@
         "signifies": "Lohri stands for warmth won back at the coldest point of winter. It is celebrated in this planned city the same way it was once celebrated in the villages that used to stand on this land.",
         "beliefs": "People treat sesame seeds, jaggery, and popcorn thrown into the fire as an offering. This is considered especially important for households marking their first Lohri after a birth or a wedding.",
         "celebrate": "Bonfires are lit in sector parks and residential courtyards. Sesame and jaggery sweets are shared. Children sing the ballad of Dulla Bhatti as they collect treats from house to house, and people dance bhangra and giddha around the fire.",
-        "local": "Because of Chandigarh's sector layout, Lohri fires now light up planned green belts and roundabouts, rather than the fields and lanes of the villages that stood there before 1952. It is the same fire, just kept in a very different kind of space.",
-        "image": "Lohri bonfire in a Chandigarh sector park at night, families gathered"
+        "local": "Because of Chandigarh's sector layout, Lohri fires now light up planned green belts and roundabouts, rather than the fields and lanes of the villages that stood there before 1952. It is the same fire, just kept in a very different kind of space."
       },
       {
         "name": "Guru Nanak Gurpurab",
