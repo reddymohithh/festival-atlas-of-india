@@ -881,6 +881,29 @@
         ],
         "band": "harvest",
         "reach": "People celebrate this festival across rural Haryana.",
+        "image": "Wheat harvest festival, threshing floor and folk dancers, rural Haryana",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Gold_field.jpg/1920px-Gold_field.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Haryanvi_folk_dance_and_outfit.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Haryanvi_%28india%29folk_dance.....%E0%A4%B9%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%B5%E0%A5%80_%E0%A4%AA%E0%A5%8B%E0%A4%B6%E0%A4%BE%E0%A4%95......_popularly_known_as_Daman%28%E0%A4%A6%E0%A4%BE%E0%A4%AE%E0%A4%A8%29.jpg/1920px-Haryanvi_%28india%29folk_dance.....%E0%A4%B9%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%B5%E0%A5%80_%E0%A4%AA%E0%A5%8B%E0%A4%B6%E0%A4%BE%E0%A4%95......_popularly_known_as_Daman%28%E0%A4%A6%E0%A4%BE%E0%A4%AE%E0%A4%A8%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Baisakhi_Mela%2C_2026_Santoshpur%2C_Kolkata.jpg/1920px-Baisakhi_Mela%2C_2026_Santoshpur%2C_Kolkata.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Do88w5ygSaQ"
+          }
+        ],
         "what": "Baisakhi is the wheat harvest festival. It is celebrated across Haryana's grain growing region, but here it does not carry the specific Sikh religious weight it has in neighboring Punjab, even though the two states share the same day and much of the same customs.",
         "who": "Farming families across the state celebrate Baisakhi, both Hindu and Sikh alike.",
         "when": "Baisakhi falls on April 13 or 14 every year, fixed by the solar calendar.",
@@ -888,8 +911,7 @@
         "signifies": "Baisakhi marks the wheat crop being brought in, and it treats the hardest labor of the farming year as officially finished.",
         "beliefs": "People consider this day lucky for starting new things, so many families plan weddings and new business openings around it.",
         "celebrate": "Wheat is harvested and threshed with special ceremony. People sing folk songs and dance in the fields and courtyards. Market towns hold fairs with wrestling matches, a specialty of Haryana. Sweets are shared among neighbors.",
-        "local": "A Baisakhi fair in a Haryana town is just as likely to be built around a wrestling match at the local akhada as around any temple. That shows where the state's competitive spirit really lies.",
-        "image": "Wheat harvest festival, threshing floor and folk dancers, rural Haryana"
+        "local": "A Baisakhi fair in a Haryana town is just as likely to be built around a wrestling match at the local akhada as around any temple. That shows where the state's competitive spirit really lies."
       },
       {
         "name": "Teej",
