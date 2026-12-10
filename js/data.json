@@ -2892,6 +2892,37 @@
         ],
         "band": "harvest",
         "reach": "It is celebrated across the whole state, and especially intensely in Ahmedabad and Surat.",
+        "image": "Ahmedabad rooftops crowded with kite flyers at dawn, Uttarayan",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Historic_City_of_Ahmedabad_%2852689603924%29.jpg/1920px-Historic_City_of_Ahmedabad_%2852689603924%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Uttrayan.JPG/1920px-Uttrayan.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/A_night_lit_up_on_Makar_Sankranti_Uttarayana_Festival_with_Kites_and_Lights_India.jpg/1920px-A_night_lit_up_on_Makar_Sankranti_Uttarayana_Festival_with_Kites_and_Lights_India.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/International_Kite_Festival%2CIndia.JPG/1920px-International_Kite_Festival%2CIndia.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/International_Kite_Festival_Gujarat_2012_-_6699325507.jpg/1920px-International_Kite_Festival_Gujarat_2012_-_6699325507.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/CHIKKI-India-Gujarat.jpg/1920px-CHIKKI-India-Gujarat.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=b1MXTLCDLoU"
+          }
+        ],
         "what": "This is Gujarat's version of the festival Makar Sankranti. It is marked less by religious rituals and more by two entire days spent almost completely on flying kites from every rooftop available.",
         "who": "Basically the whole state takes part, people of all ages, and in Ahmedabad the rooftops fill up with kite flyers even before dawn.",
         "when": "It falls on 14 and 15 January every year, fixed dates based on the solar calendar's Makar Sankranti.",
@@ -2899,8 +2930,7 @@
         "signifies": "The festival marks the sun beginning to move northward and winter starting to shorten. Here, people mark this change by looking up at the sky rather than by going to a temple.",
         "beliefs": "Some families treat the day as a good time for giving charity, especially sweets made with sesame seeds, called til, and warm clothing for those in need. However, the kite flying itself does not carry any fixed religious meaning.",
         "celebrate": "People fly kites from dawn until dusk, using a special glass-coated string called manja to try to cut down other people's kites in duels. They eat undhiyu, a mixed vegetable dish, and sweets made with sesame and jaggery. Loudspeakers play music through the night before the festival. The state also runs the official International Kite Festival, which brings kite flyers from other countries to Ahmedabad.",
-        "local": "Every January, the city argues about the manja string, because its glass coating is dangerous. It can injure birds, and in some years, it has even hurt motorcyclists riding on the roads below.",
-        "image": "Ahmedabad rooftops crowded with kite flyers at dawn, Uttarayan"
+        "local": "Every January, the city argues about the manja string, because its glass coating is dangerous. It can injure birds, and in some years, it has even hurt motorcyclists riding on the roads below."
       },
       {
         "name": "Rann Utsav",
