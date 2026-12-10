@@ -1291,6 +1291,33 @@
         ],
         "band": "community",
         "reach": "This festival is centered in Mehrauli, and it has been revived as an occasion the whole city can take part in.",
+        "image": "Flower sellers carrying decorated floral pankhas through Mehrauli lanes",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flower_bedecked_panka_presented_during_Phool_Walon_Ki_Sair_festival.JPG/1920px-Flower_bedecked_panka_presented_during_Phool_Walon_Ki_Sair_festival.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%E0%A4%AB%E0%A5%82%E0%A4%B2_%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%8B%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A5%88%E0%A4%B0_%E0%A4%95%E0%A5%87_%E0%A4%AA%E0%A4%82%E0%A4%96%E0%A5%87.jpg/1920px-%E0%A4%AB%E0%A5%82%E0%A4%B2_%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%8B%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A5%88%E0%A4%B0_%E0%A4%95%E0%A5%87_%E0%A4%AA%E0%A4%82%E0%A4%96%E0%A5%87.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Panka_%28fan%29_over_the_Idol_of_Yogmaya_in_the_sanctum.JPG/1920px-Panka_%28fan%29_over_the_Idol_of_Yogmaya_in_the_sanctum.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Main_shrine_of_Hanuman%2C_Connaught_Place.JPG/1920px-Main_shrine_of_Hanuman%2C_Connaught_Place.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Dargah_of_Hazrat_Qutab_ud_Din_Bakhtiyar_Kaki.jpg/1920px-Dargah_of_Hazrat_Qutab_ud_Din_Bakhtiyar_Kaki.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=-VK4B_kB5ac"
+          }
+        ],
         "what": "This is a procession of flower sellers who carry large decorated fans made of flowers, called pankhas, from the shrine, or dargah, of the Sufi saint Khwaja Qutbuddin Bakhtiyar Kaki to the nearby Yogmaya temple in Mehrauli.",
         "who": "Delhi's flower sellers take part, along with the Anjuman Sair-e-Gul Faroshan, the committee that organizes the event. Both the dargah, a Muslim shrine, and the temple, a Hindu temple, are fixed stops on the very same route.",
         "when": "It takes place over a few days in September or October, just after the monsoon rains end, with the exact dates set each year by the organizing committee.",
@@ -1298,8 +1325,7 @@
         "signifies": "A single vow made in the Mughal royal court turned into a lasting local habit of visiting both a dargah and a temple on the same afternoon. People in Delhi see this as proof the city has managed this kind of thing before.",
         "beliefs": "People consider the flower fans, called pankhas, to be offerings at both religious sites in turn. What matters most is thought to be the procession's route itself, not either single destination alone.",
         "celebrate": "Flower sellers spend the preceding weeks building large decorated fans. There is a procession from the dargah to the Yogmaya temple and on to a building called Jahaz Mahal. There is qawwali singing, a form of devotional Sufi music, and cultural programs at Jahaz Mahal, along with wrestling matches and kite flying, older traditions that go along with the day.",
-        "local": "The procession's stop at both the dargah and the temple on the same afternoon is not treated in Mehrauli as some special gesture of tolerance that needs to be pointed out. It is simply the route the fans have always taken.",
-        "image": "Flower sellers carrying decorated floral pankhas through Mehrauli lanes"
+        "local": "The procession's stop at both the dargah and the temple on the same afternoon is not treated in Mehrauli as some special gesture of tolerance that needs to be pointed out. It is simply the route the fans have always taken."
       },
       {
         "name": "Christmas",
