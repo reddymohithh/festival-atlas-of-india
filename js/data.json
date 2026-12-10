@@ -6605,6 +6605,21 @@
         ],
         "band": "christian",
         "reach": "Christmas is a minority observance kept across scattered congregations, with a notable concentration in tribal Kandhamal district.",
+        "image": "Christmas carol service at a small church in Kandhamal, tribal congregation",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Odisha_Village_kids_celebrating_Christmas.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/St._Paul%27s_Church_at_Gunupur.JPG/1920px-St._Paul%27s_Church_at_Gunupur.JPG"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=T7-rH5M5O7E"
+          }
+        ],
         "what": "Christmas in Odisha is kept by the state's small Christian population. This population is spread between older congregations along the coast and, more distinctively, tribal converts in interior districts like Kandhamal.",
         "who": "Catholic and Protestant congregations along the coast celebrate Christmas, along with Kandha and Pana Christian communities in Kandhamal and neighboring districts.",
         "when": "Christmas falls on December 25, with church services held throughout Advent.",
@@ -6612,8 +6627,7 @@
         "signifies": "Christmas marks the nativity, the birth of Jesus. It is kept by a minority community whose presence in interior Odisha is more recent, and in some places more contested, than the older congregations along the coast.",
         "beliefs": "For most families who are able to reach a church, midnight mass remains the central service of the day.",
         "celebrate": "In the week before Christmas, there are carol services. There is a midnight mass, and on the day itself, people wear new clothes and share a family meal. Churches are decorated for the season, in both coastal parishes and interior villages in Kandhamal.",
-        "local": "Kandhamal's Christian villages keep Christmas alongside their tribal Kandha customs, rather than replacing those customs with it. This pairing mirrors how tribal Christianity has taken root in other parts of central and eastern India as well.",
-        "image": "Christmas carol service at a small church in Kandhamal, tribal congregation"
+        "local": "Kandhamal's Christian villages keep Christmas alongside their tribal Kandha customs, rather than replacing those customs with it. This pairing mirrors how tribal Christianity has taken root in other parts of central and eastern India as well."
       }
     ]
   },
