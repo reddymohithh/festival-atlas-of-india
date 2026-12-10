@@ -2501,6 +2501,29 @@
         ],
         "band": "muslim",
         "reach": "This is the central festival of the Muslim majority in the Kashmir valley. It is also kept by Muslim communities in Poonch, Rajouri, and Doda, which are in Jammu division.",
+        "image": "Eid morning prayers at Srinagar's Jama Masjid, courtyard filled with worshippers",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Eid_Nimaz_in_Radpura%2C_Srinagar.jpg/1920px-Eid_Nimaz_in_Radpura%2C_Srinagar.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Jami_Masjid_eastern_facade_%286133561003%29.jpg/1920px-Jami_Masjid_eastern_facade_%286133561003%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Jamia_Masjid_Srinagar_02.jpg/1920px-Jamia_Masjid_Srinagar_02.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Jamia_Masjid_Srinagar_1.jpg/1920px-Jamia_Masjid_Srinagar_1.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=CaizKQEN54w"
+          }
+        ],
         "what": "Eid al-Fitr marks the end of the fasting month of Ramadan. It is kept at mosques and shrines across the Kashmir valley, and in the Muslim-majority areas of Jammu division. Some of the largest gatherings happen at Srinagar's Jama Masjid and at Hazratbal.",
         "who": "The Muslim majority of the Kashmir valley takes part above all, along with Muslim communities in Poonch, Rajouri, and Doda in Jammu division. Many of these people are Gujjar and Bakarwal herders who are returning home from grazing their animals in the high pastures over summer.",
         "when": "Eid al-Fitr falls on the first day of the month of Shawwal, and because it follows the lunar Hijri calendar, the date moves each year.",
@@ -2508,8 +2531,7 @@
         "signifies": "Eid al-Fitr marks the end of the fast. In Kashmir, it is also a homecoming for Gujjar and Bakarwal families, whose herds have spent the summer grazing in the high mountain pastures.",
         "beliefs": "People believe that Zakat al-Fitr, a charitable payment, must be given before the Eid prayer, so that no household is left out of the feast.",
         "celebrate": "People offer Eid prayers at the Jama Masjid in Srinagar and at neighborhood mosques. They wear new clothes, called Eid ded. Wealthier households prepare wazwan dishes, while other households make simpler meat dishes. People visit each other throughout the day, and in the mountain districts, herding families time their return from the highlands so they can be home for the day.",
-        "local": "Kashmiri wazwan is a mutton feast with many courses, usually served at weddings and other major occasions. For an ordinary Eid table, families make a smaller version of it, but people still notice if a household skips it altogether.",
-        "image": "Eid morning prayers at Srinagar's Jama Masjid, courtyard filled with worshippers"
+        "local": "Kashmiri wazwan is a mutton feast with many courses, usually served at weddings and other major occasions. For an ordinary Eid table, families make a smaller version of it, but people still notice if a household skips it altogether."
       },
       {
         "name": "Eid al-Adha",
