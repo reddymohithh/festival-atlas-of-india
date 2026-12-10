@@ -1052,6 +1052,25 @@
         ],
         "band": "community",
         "reach": "People celebrate this festival across the state and among Sikh communities around the world.",
+        "image": "Nagar kirtan procession at dusk, Panj Pyare leading, Golden Temple in the distance",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sri_Darbar_Sahib_at_Gurpurab.jpg/1920px-Sri_Darbar_Sahib_at_Gurpurab.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Langar_meal_over%2C_we_are_back_outside_%2838902238442%29.jpg/1920px-Langar_meal_over%2C_we_are_back_outside_%2838902238442%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Photograph_of_the_Golden_Temple_at-night%2C_Amritsar%2C_Punjab%2C_India%2C_April_2023.jpg/1920px-Photograph_of_the_Golden_Temple_at-night%2C_Amritsar%2C_Punjab%2C_India%2C_April_2023.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=PMLgV5BtyAs"
+          }
+        ],
         "what": "This festival celebrates the birthday of Guru Nanak, who founded the Sikh religion. It is marked with a forty eight hour continuous reading of the Guru Granth Sahib, the Sikh holy book, timed to finish exactly on the day of the festival.",
         "who": "Sikh households across Punjab observe this day closely, and the wider community joins in too, through nagar kirtan processions that pass through neighborhoods where people of many different backgrounds live.",
         "when": "The festival falls on the full moon day of the month of Kartik, usually in November.",
@@ -1059,8 +1078,7 @@
         "signifies": "The festival marks Sikhism's founding teaching, that there is one God and that caste and empty ritual should be rejected. The holy book is read aloud without stopping for two days as an act of devotion, not simply as a lesson.",
         "beliefs": "The Akhand Path, meaning the unbroken reading, must be read by a continuous chain of readers with no gaps. The reading is timed so it finishes right at dawn on the day of Gurpurab itself.",
         "celebrate": "The Akhand Path begins two days ahead of time. The day before the festival there is a nagar kirtan procession led by the Panj Pyare, with hymn singing and gatka displays. The gurdwara is lit up and decorated, and langar is served to everyone along the entire procession route without exception. In the evening there are kirtan gatherings called darbars.",
-        "local": "On Gurpurab the langar is cooked for anyone who shows up, in numbers nobody even tries to estimate ahead of time. Arriving hungry and unannounced is the normal way to take part, not something that would be seen as rude.",
-        "image": "Nagar kirtan procession at dusk, Panj Pyare leading, Golden Temple in the distance"
+        "local": "On Gurpurab the langar is cooked for anyone who shows up, in numbers nobody even tries to estimate ahead of time. Arriving hungry and unannounced is the normal way to take part, not something that would be seen as rude."
       },
       {
         "name": "Bandi Chhor Divas",
