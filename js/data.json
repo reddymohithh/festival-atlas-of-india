@@ -7026,6 +7026,29 @@
         ],
         "band": "muslim",
         "reach": "Kept across every inhabited island.",
+        "image": "Communal Eid al-Adha meal preparation on an island courtyard, Lakshadweep",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Dweep_Halva.jpg/1920px-Dweep_Halva.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Kalppeni_Island_lakshadweep_local_fishermen.jpg/1280px-Kalppeni_Island_lakshadweep_local_fishermen.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Boat_at_Agatti_%285800257582%29.jpg/1920px-Boat_at_Agatti_%285800257582%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/A_beach_at_Kavaratti%2C_Lakshadweep.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=adg5w1gc7hA"
+          }
+        ],
         "what": "This is the festival of sacrifice, marking the close of the Hajj pilgrimage season. It is kept on islands where livestock is scarce, so the way the sacrifice is carried out is shaped by what a small coral island can actually supply.",
         "who": "The Muslim population of every inhabited island celebrates this festival.",
         "when": "The festival falls on the tenth day of the Islamic month of Dhu al-Hijjah, which moves each year with the Hijri calendar.",
@@ -7033,8 +7056,7 @@
         "signifies": "The festival represents submission and obedience, tested and then relieved. It is marked each year through an act of sacrifice and by sharing the meat from it.",
         "beliefs": "People believe the meat from the sacrifice should be divided into fixed portions between family, relatives, and the poor. On islands where charitable giving is highly visible within such a small community, this obligation is taken very seriously.",
         "celebrate": "People attend Eid prayer at the mosque. Because livestock is limited locally, the sacrifice is arranged communally, and the meat is then distributed among family, neighbors, and those in need.",
-        "local": "Because livestock has to be brought in or carefully managed on a small coral island, the Bakrid sacrifice here is organized more as a community effort than it is in mainland towns. This is a practical adjustment to real scarcity, not a difference in belief.",
-        "image": "Communal Eid al-Adha meal preparation on an island courtyard, Lakshadweep"
+        "local": "Because livestock has to be brought in or carefully managed on a small coral island, the Bakrid sacrifice here is organized more as a community effort than it is in mainland towns. This is a practical adjustment to real scarcity, not a difference in belief."
       },
       {
         "name": "Milad un-Nabi",
