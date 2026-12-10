@@ -1338,6 +1338,37 @@
         ],
         "band": "christian",
         "reach": "This festival is especially significant for Delhi's Christian communities, and it also involves citywide markets and church visits from the wider public.",
+        "image": "Sacred Heart Cathedral lit for Christmas, midnight mass crowd outside",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sacred_Heart_Cathedral_in_New_Delhi_is_fully_decked_up_on_the_eve_of_Christmas%2C_on_December_24%2C_2007.jpg/1920px-Sacred_Heart_Cathedral_in_New_Delhi_is_fully_decked_up_on_the_eve_of_Christmas%2C_on_December_24%2C_2007.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Devotees_lighting_the_candles_and_pray_at_the_Sacred_Heart_Cathedral%2C_on_the_eve_of_Christmas%2C_in_New_Delhi_on_December_24%2C_2010.jpg/1920px-Devotees_lighting_the_candles_and_pray_at_the_Sacred_Heart_Cathedral%2C_on_the_eve_of_Christmas%2C_in_New_Delhi_on_December_24%2C_2010.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/A_view_of_Sacred_Heart_Cathedral_Church_on_the_occasion_of_Christmas%2C_at_Gol_Dak_Khana%2C_in_New_Delhi_on_December_25%2C2012.jpg/1920px-A_view_of_Sacred_Heart_Cathedral_Church_on_the_occasion_of_Christmas%2C_at_Gol_Dak_Khana%2C_in_New_Delhi_on_December_25%2C2012.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Kids_lighting_the_Candle_in_front_of_Sacred_Heart_Cathedral_near_Gole_Dak_Khana_on_the_eve_of_the_Christmas%2C_in_New_Delhi_on_December_24%2C_2006.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Devotees_throng_to_pray_for_Jesus_Christ%2C_at_the_Sacred_Heart_Cathedral_Church_on_the_occasion_of_Christmas%2C_at_Gol_Dak_Khana%2C_in_New_Delhi_on_December_25%2C_2013.jpg/1920px-thumbnail.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Sacred_Heart_Cathedral_in_New_Delhi_03-2016.jpg/1920px-Sacred_Heart_Cathedral_in_New_Delhi_03-2016.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=2dmdasjFqv0"
+          }
+        ],
         "what": "Christmas in Delhi is a church festival for the city's Catholic and Protestant congregations. It is also a wider seasonal event for the whole city, centered around churches such as Sacred Heart Cathedral and markets like Khan Market and Connaught Place, which get decorated throughout December.",
         "who": "Delhi's Catholic and Protestant congregations celebrate Christmas as a religious festival. These communities are historically smaller and more recently established than in South India or the northeast. A wider general public also treats the season as a time for shopping and decorating.",
         "when": "Christmas Day is December 25, with carol services and holiday markets running through the weeks before it.",
@@ -1345,8 +1376,7 @@
         "signifies": "Christmas celebrates the birth of Jesus, kept by a fairly small and diverse city congregation whose members come from many different regional Christian traditions rather than from one single local tradition.",
         "beliefs": "Midnight mass, the late night church service on Christmas Eve, is widely attended even by families who do not regularly go to church the rest of the year.",
         "celebrate": "People attend midnight mass at Sacred Heart Cathedral and other churches, along with carol services throughout Advent, the weeks leading up to Christmas. Markets are decorated with lights, cakes and plum cake are sold at Delhi's older bakeries, and families gather and exchange gifts on Christmas Day itself.",
-        "local": "Delhi's Christian congregations are unusually mixed for a single city. Malayali, Tamil, Northeastern, and Anglo-Indian families all attend the same parish, so a single midnight mass can end up being sung partly in more than one language.",
-        "image": "Sacred Heart Cathedral lit for Christmas, midnight mass crowd outside"
+        "local": "Delhi's Christian congregations are unusually mixed for a single city. Malayali, Tamil, Northeastern, and Anglo-Indian families all attend the same parish, so a single midnight mass can end up being sung partly in more than one language."
       }
     ]
   },
