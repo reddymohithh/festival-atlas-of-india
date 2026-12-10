@@ -3262,6 +3262,37 @@
         ],
         "band": "community",
         "reach": "This is a modern civic festival held at Shey, near Leh, and it is promoted as a symbol of national unity.",
+        "image": "Delegations pouring river water into the Indus at Shey, prayer flags along the bank",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Sindhu_Darshan_festival%2C_India.jpg/1920px-Sindhu_Darshan_festival%2C_India.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Sindhu_Darshan_festival_performance%2C_India.jpg/1920px-Sindhu_Darshan_festival_performance%2C_India.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Sindhu_Darshan_festival_dance%2C_India.jpg/1920px-Sindhu_Darshan_festival_dance%2C_India.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sindhu_river.jpg/1920px-Sindhu_river.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ladakh_%2814644021336%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Indus_River_in_Ladakh_01.jpg/1920px-Indus_River_in_Ladakh_01.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Jg_sfoni1lg"
+          }
+        ],
         "what": "Sindhu Darshan is a fairly recent festival, promoted by the government, held on the banks of the Indus river at Shey. Visitors from across India bring water from their home rivers and pour it into the Sindhu, another name for the Indus.",
         "who": "Visitors and official delegations come from across India, along with Leh's own residents and monastic representatives, who take part in the rituals.",
         "when": "The festival lasts three days, centered on Guru Purnima, the full moon in June.",
@@ -3269,8 +3300,7 @@
         "signifies": "The festival presents the Indus river as something the whole country shares and inherits together. This matters especially in a region whose politics have often been shaped by feeling far away and disconnected from the rest of the country.",
         "beliefs": "Organizers and participants treat the act of pouring river water from other Indian states into the Sindhu as a genuine act of symbolic unity, not just an empty ceremonial gesture.",
         "celebrate": "Water brought from rivers all across India is poured into the Indus at Shey. Ladakhi monks offer prayers on the riverbank. There are cultural performances from Ladakh and from visiting states, and a sightseeing program around Leh for the delegations who attend.",
-        "local": "Because the festival is recent and was openly created for civic reasons, Ladakhis themselves say plainly that it feels different from festivals like Hemis or Losar. They see it as useful for tourism and visibility, rather than as something carrying the weight of an inherited religious tradition.",
-        "image": "Delegations pouring river water into the Indus at Shey, prayer flags along the bank"
+        "local": "Because the festival is recent and was openly created for civic reasons, Ladakhis themselves say plainly that it feels different from festivals like Hemis or Losar. They see it as useful for tourism and visibility, rather than as something carrying the weight of an inherited religious tradition."
       },
       {
         "name": "Eid al-Fitr and Eid al-Adha",
