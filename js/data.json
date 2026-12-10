@@ -3071,6 +3071,33 @@
         ],
         "band": "community",
         "reach": "This is Ladakh's best known monastery festival, and it draws visitors from across India and from abroad to Hemis monastery.",
+        "image": "Masked cham dancers in the Hemis monastery courtyard, mountain light, drums and horns",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Reverie_-_Sarang_Deshpande.jpg/1920px-Reverie_-_Sarang_Deshpande.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Hemis_monastery_festival_II.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Hemis_Monastery_Festival_1.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/12_Hemis_Mela_071982.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Monks_at_Hemis_Monastery%2C_Ladakh.jpg/1920px-Monks_at_Hemis_Monastery%2C_Ladakh.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=pSZ8J2GLUXI"
+          }
+        ],
         "what": "This is a two-day festival of masked dancing at Hemis monastery. It marks the birth of Guru Padmasambhava, an eighth-century Buddhist master who is credited with spreading Buddhism across the Himalayas.",
         "who": "The Drukpa Kagyu monks of Hemis monastery take part. Hemis is the largest and wealthiest monastery in Ladakh. The wider Buddhist population of Leh district also joins in.",
         "when": "It falls on the tenth day of the fifth month of the Tibetan lunar calendar, which is usually in June or July.",
@@ -3078,8 +3105,7 @@
         "signifies": "The festival represents the eight different forms that Padmasambhava is said to have taken, each one overcoming a different obstacle to the spread of Buddhism. These stories are acted out during the festival, rather than simply told out loud.",
         "beliefs": "People believe the cham dances carry real spiritual power, not just that they illustrate a story. This is why the exact choreography and the order of the masks are preserved so carefully.",
         "celebrate": "Masked monks perform the cham dance to the sound of horns and cymbals in the monastery courtyard over the two days. Once every twelve years, during the Tibetan Monkey Year, an enormous embroidered thangka, a religious cloth painting of Padmasambhava, is unrolled and displayed. The rest of the time, it is kept rolled up and stored away.",
-        "local": "Locally, people treat the twelve-year unrolling of the thangka as a completely different kind of event from the regular annual festival. Ladakhis will describe which year's Hemis festival they attended by mentioning whether or not they got to see the thangka unrolled.",
-        "image": "Masked cham dancers in the Hemis monastery courtyard, mountain light, drums and horns"
+        "local": "Locally, people treat the twelve-year unrolling of the thangka as a completely different kind of event from the regular annual festival. Ladakhis will describe which year's Hemis festival they attended by mentioning whether or not they got to see the thangka unrolled."
       },
       {
         "name": "Losar",
