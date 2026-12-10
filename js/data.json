@@ -6987,6 +6987,25 @@
         ],
         "band": "muslim",
         "reach": "Kept across every inhabited island.",
+        "image": "Crowd walking to the island mosque for Eid prayer, Lakshadweep coastline behind",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Moideen_Mosque_Kalpeni_Panoramic_View.jpg/1920px-Moideen_Mosque_Kalpeni_Panoramic_View.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/KAVARATTI_MAIN_ROAD.jpg/1920px-KAVARATTI_MAIN_ROAD.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/LakshadweepIsland.jpg/1920px-LakshadweepIsland.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=C4GsvPnabsY"
+          }
+        ],
         "what": "This festival marks the close of a month of dawn-to-dusk fasting. It is kept across Lakshadweep's islands, where over ninety-six percent of the population is Muslim, most of them following the Shafi'i school of Sunni Islam.",
         "who": "Almost the entire population of the inhabited islands celebrates this festival, including Kavaratti, Agatti, Amini, Andrott, Kadmat, Kalpeni, Kiltan, Chetlat, Bitra, and Minicoy.",
         "when": "The festival falls on the first day of the Islamic month of Shawwal, which moves each year with the lunar Hijri calendar.",
@@ -6994,8 +7013,7 @@
         "signifies": "The festival marks the end of the fast. On islands this small, it is also a day when practically the entire community is doing the same thing at the same time.",
         "beliefs": "People settle a charitable payment called Zakat al-Fitr before the Eid prayer. Everyone on every island follows closely the sighting of the moon that fixes the exact date.",
         "celebrate": "People attend Eid prayer at the island's mosque, wear new clothes, visit each other's households, and share festive meals built around fish, coconut, and rice, the staple foods of the island kitchen.",
-        "local": "On an island of just a few thousand people, Eid morning genuinely empties every household onto the same stretch of path leading to the mosque, a scale of shared participation that comes as much from the island's small size as from religious devotion.",
-        "image": "Crowd walking to the island mosque for Eid prayer, Lakshadweep coastline behind"
+        "local": "On an island of just a few thousand people, Eid morning genuinely empties every household onto the same stretch of path leading to the mosque, a scale of shared participation that comes as much from the island's small size as from religious devotion."
       },
       {
         "name": "Eid al-Adha",
