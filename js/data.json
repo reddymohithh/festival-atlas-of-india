@@ -1202,6 +1202,29 @@
         ],
         "band": "harvest",
         "reach": "People celebrate this festival across the city, and it is strongest in its older sectors and villages.",
+        "image": "Nagar kirtan procession through a Chandigarh sector road, Panj Pyare leading",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Panj_Pyare%2C_leading_a_procession.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Gidha_dance_in_Punjab_state_india_as_on_Baisakhi_festival_celebration.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Bhangra_at_Vasakhi.jpg/1920px-Bhangra_at_Vasakhi.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Panj_Pyare_during_Nagar_Kirtan%2C_Burj_Bhalaike.jpg/1920px-Panj_Pyare_during_Nagar_Kirtan%2C_Burj_Bhalaike.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=65nXKlDMZOc"
+          }
+        ],
         "what": "Baisakhi is the harvest and Khalsa founding festival, celebrated here just as it is across the Punjab plains. In Chandigarh it is marked in the city's sector gurdwaras and in the villages that were absorbed into the city's boundaries when it was built.",
         "who": "Chandigarh's Sikh and Hindu Punjabi population, who make up a majority of the city's residents, celebrate this festival. Many of them still have family land being farmed in the surrounding districts of Punjab and Haryana.",
         "when": "Baisakhi falls on April 13 or 14 every year, fixed by the solar calendar.",
@@ -1209,8 +1232,7 @@
         "signifies": "This is a harvest festival kept by a city that was itself built on farmland only decades ago. Most residents still have a village they can go back to for the occasion.",
         "beliefs": "People believe the founding of the Khalsa gave Sikhism the form it still has today, so the day is treated with religious importance separate from its harvest meaning.",
         "celebrate": "There are nagar kirtan processions through the city's sectors, gatka displays, and Akhand Path readings at Gurdwara Sector 34 and other major gurdwaras. Families visit their ancestral villages nearby for the harvest side of the celebration, and there are fairs with folk music.",
-        "local": "Many Chandigarh families spend Baisakhi entirely outside the city, in whichever Punjab or Haryana village their grandparents came from when the city's sectors were first allotted to residents. This makes the city noticeably quieter on the day itself.",
-        "image": "Nagar kirtan procession through a Chandigarh sector road, Panj Pyare leading"
+        "local": "Many Chandigarh families spend Baisakhi entirely outside the city, in whichever Punjab or Haryana village their grandparents came from when the city's sectors were first allotted to residents. This makes the city noticeably quieter on the day itself."
       },
       {
         "name": "Lohri",
