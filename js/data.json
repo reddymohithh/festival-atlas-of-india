@@ -1092,6 +1092,37 @@
         ],
         "band": "hindu",
         "reach": "People celebrate this festival widely across the city.",
+        "image": "Holi colour crowd in a Delhi park, powder in the air, midday",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Lathmar_Holi_2022_in_Nandgaon%2C_Uttar_Pradesh_%28edited%29.jpg/1920px-Lathmar_Holi_2022_in_Nandgaon%2C_Uttar_Pradesh_%28edited%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/People_in_a_joyful_mood_enjoying_and_celebrating_the_Holi_festival%2C_in_New_Delhi_on_March_06%2C_2015.jpg/1920px-People_in_a_joyful_mood_enjoying_and_celebrating_the_Holi_festival%2C_in_New_Delhi_on_March_06%2C_2015.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/DSC_0663_%281%29-01.jpg/1920px-DSC_0663_%281%29-01.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Holi_Celebration_Huranga.jpg/1920px-Holi_Celebration_Huranga.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/The_people_at_the_shopping_centre_on_the_eve_of_Holi_Festival_to_purchase_the_colors_and_other_belongings_to_celebrate_Holi%2C_in_New_Delhi_on_March_10%2C_2009.jpg/1920px-The_people_at_the_shopping_centre_on_the_eve_of_Holi_Festival_to_purchase_the_colors_and_other_belongings_to_celebrate_Holi%2C_in_New_Delhi_on_March_10%2C_2009.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/The_children_celebrating_Holi%2C_in_New_Delhi_on_March_11%2C_2009.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=AETTGnnFY0Y"
+          }
+        ],
         "what": "Holi is the festival of colors. In Delhi people play it in neighborhoods, parks, and open grounds, and in recent decades large organized events have grown up alongside the older, more traditional household version.",
         "who": "Hindu households across the city celebrate Holi, many people from other communities join in the general color play, and tourists often attend the organized events.",
         "when": "It falls on the full moon day of the month of Phalguna and the day after, usually in March.",
@@ -1099,8 +1130,7 @@
         "signifies": "Holi is a day when the city's usual formality gets set aside, and colored powder is thrown at people regardless of who is throwing it.",
         "beliefs": "People believe the Holika bonfire lit the night before marks the defeat of cruelty and pride, and the color play the next day is a kind of release that follows it.",
         "celebrate": "People light Holika Dahan bonfires in neighborhood parks and housing colonies the night before. From the morning onward they throw colored powder and water at each other. Some households drink bhang thandai, a traditional drink. Large ticketed Holi events with live music are held at grounds across the city, and people share gujiya and other sweets from house to house.",
-        "local": "The older neighborhoods of Old Delhi still play a version closer to the original household style, thick with colored powder and without big music systems. This is an increasing contrast to the ticketed events that now dominate south Delhi's Holi weekend.",
-        "image": "Holi colour crowd in a Delhi park, powder in the air, midday"
+        "local": "The older neighborhoods of Old Delhi still play a version closer to the original household style, thick with colored powder and without big music systems. This is an increasing contrast to the ticketed events that now dominate south Delhi's Holi weekend."
       },
       {
         "name": "Eid al-Fitr",
