@@ -3607,6 +3607,25 @@
         ],
         "band": "muslim",
         "reach": "This festival is particularly significant in Kishanganj, Araria, Katihar, and the wider Seemanchal region, as well as across Patna and other cities.",
+        "image": "Crowd gathered for Eid prayer at a large Eidgah, Kishanganj, morning",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/EID_PRAYER.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Blessed_Congregation.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bowing_In_Prayer.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=6DL3BP_yJFI"
+          }
+        ],
         "what": "Eid al-Fitr marks the close of Ramadan. It is kept across a state where Muslims make up a substantial share of the population, and in parts of Seemanchal they are actually the majority.",
         "who": "Muslim communities across Bihar celebrate Eid, most densely in the Seemanchal districts of Kishanganj, Katihar, Araria, and Purnia, as well as in the older city neighborhoods of Patna and Gaya.",
         "when": "Eid falls on the first day of the Islamic month of Shawwal, which moves earlier each year compared to the regular Gregorian calendar.",
@@ -3614,8 +3633,7 @@
         "signifies": "Eid marks the end of the fast. In Seemanchal, it is not treated as a minority observance at all, but as a genuinely shared part of the whole region's civic calendar.",
         "beliefs": "Zakat al-Fitr, a form of charity, is given before the Eid prayer. The exact date is only confirmed the evening before, once the new moon has actually been sighted.",
         "celebrate": "People gather for Eid prayers at large open prayer grounds called Eidgahs in Kishanganj and Patna. At home, they eat sheer khurma, a sweet vermicelli dish, and biryani. They wear new clothes, and markets stay open late in the nights before Eid so people can shop.",
-        "local": "In Kishanganj town, where Muslims are the clear majority, Eid works less like a minority festival and more like the district's own new year. The rest of the local calendar bends around it for the whole week.",
-        "image": "Crowd gathered for Eid prayer at a large Eidgah, Kishanganj, morning"
+        "local": "In Kishanganj town, where Muslims are the clear majority, Eid works less like a minority festival and more like the district's own new year. The rest of the local calendar bends around it for the whole week."
       },
       {
         "name": "Buddha Purnima",
