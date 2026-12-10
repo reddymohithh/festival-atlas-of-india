@@ -2306,6 +2306,33 @@
         ],
         "band": "hindu",
         "reach": "This festival is centered in Mathura and Vrindavan, and it draws pilgrims from across India and from other countries.",
+        "image": "Krishna Janmabhoomi temple at midnight, bells and lamps, Mathura crowd",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Mathura_Temple-Mathura-India0002.JPG/1920px-Mathura_Temple-Mathura-India0002.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/God_Keshav_Dev_at_Keshav_Dev_Temple.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Street_Scenes_and_Temples_of_Mathura_%26_Vrindavan_001.jpg/1920px-Street_Scenes_and_Temples_of_Mathura_%26_Vrindavan_001.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Krishna_palika.jpg/1920px-Krishna_palika.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Street_Scenes_and_Temples_of_Mathura_%26_Vrindavan_022.jpg/1920px-Street_Scenes_and_Temples_of_Mathura_%26_Vrindavan_022.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=0eCHY4P1NJk"
+          }
+        ],
         "what": "This festival celebrates the birth of the god Krishna. It is marked with special intensity at Mathura, believed to be his birthplace, and at Vrindavan, the town where he grew up, with temples across both towns holding celebrations that run through the night.",
         "who": "Pilgrims travel specifically to Mathura and Vrindavan for this festival, while Hindu households across the state and the country celebrate it more generally.",
         "when": "It falls on the eighth day of the dark half of the month of Bhadrapada, usually in August or September, with celebrations running past midnight, right up to the moment believed to be Krishna's actual birth.",
@@ -2313,8 +2340,7 @@
         "signifies": "This festival celebrates the birth of a god who is worshipped as much for his mischievous childhood as for his later teachings, which is why the festival's mood leans toward playfulness rather than solemn seriousness.",
         "beliefs": "People believe the fast kept during the day should only be broken at midnight, the moment held to be exactly when Krishna was born.",
         "celebrate": "People keep a day long fast, broken at midnight with the ringing of temple bells. There is jhulan, meaning decorated swings for an image of the infant Krishna, and dahi handi, in which human pyramids break pots of curd, more common in western India but echoed in some Uttar Pradesh towns too. There is also all night devotional singing called bhajan and kirtan at the temples of Mathura and Vrindavan.",
-        "local": "Vrindavan's temples run programs through the entire night that a visitor can walk between on foot, one after another, each one with its own crowd and its own version of the midnight celebration.",
-        "image": "Krishna Janmabhoomi temple at midnight, bells and lamps, Mathura crowd"
+        "local": "Vrindavan's temples run programs through the entire night that a visitor can walk between on foot, one after another, each one with its own crowd and its own version of the midnight celebration."
       },
       {
         "name": "Magh Mela and Kumbh Mela",
