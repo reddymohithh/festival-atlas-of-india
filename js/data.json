@@ -8995,6 +8995,29 @@
         ],
         "band": "christian",
         "reach": "Christmas is the largest festival of the year across the whole state.",
+        "image": "Congregation singing at a lit Presbyterian church in Aizawl, Christmas Eve",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Solomon_Temple_Aizawl_1.jpg/1920px-Solomon_Temple_Aizawl_1.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Leitan_Presbyterian_Kohhran.jpg/1920px-Leitan_Presbyterian_Kohhran.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/View_of_Khatla_veng_-_panoramio.jpg/1920px-View_of_Khatla_veng_-_panoramio.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Sakawrdai_Kohhran_Biak_In.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=3h_BYu-1ohY"
+          }
+        ],
         "what": "Most people in Mizoram are Christian, mostly belonging to the Presbyterian or Baptist churches. Christmas is the most important event of the year there, marked by church services that run for several days and feasts organized for the whole community to share.",
         "who": "Almost the entire population takes part, through the Presbyterian Church of Mizoram, which is the largest denomination, along with the Baptist Church and other congregations.",
         "when": "Christmas Day is December 25th, and celebrations often continue for several more days afterward.",
@@ -9002,8 +9025,7 @@
         "signifies": "Christmas celebrates the nativity, the birth of Jesus, and it is the one date that all of Mizo society observes together.",
         "beliefs": "Zaikhawm, which is congregational singing held on Christmas Eve, is treated as a central part of the celebration. In a single church service, hundreds of voices can be heard singing together.",
         "celebrate": "People celebrate with Zaikhawm singing on Christmas Eve, followed by midnight and Christmas morning church services. Churches or neighborhoods organize community feasts on the days that follow, and groups go around singing carols through Aizawl and the villages.",
-        "local": "The community feast is often held on the second day of Christmas rather than on Christmas Day itself. This timing means that organizing the church services and preparing all the food do not have to compete for the same day.",
-        "image": "Congregation singing at a lit Presbyterian church in Aizawl, Christmas Eve"
+        "local": "The community feast is often held on the second day of Christmas rather than on Christmas Day itself. This timing means that organizing the church services and preparing all the food do not have to compete for the same day."
       },
       {
         "name": "Chapchar Kut",
