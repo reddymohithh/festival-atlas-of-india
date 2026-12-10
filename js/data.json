@@ -5424,6 +5424,33 @@
         ],
         "band": "hindu",
         "reach": "This festival is centered on the Baidyanath temple in Deoghar, one of the twelve Jyotirlingas, and it draws pilgrims from Bihar, West Bengal, Uttar Pradesh, and Nepal.",
+        "image": "Kanwariyas walking the Sultanganj to Deoghar road at dawn, shoulder poles, orange clothing",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Basukinath_Dhaam%2C_Jharkhand_27072010011.jpg/1920px-Basukinath_Dhaam%2C_Jharkhand_27072010011.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/A_company_of_%27Kanwar_Yatra%27_devotee_raising_the_slogan_to_hail_the_mighty_Shiva.jpg/1920px-A_company_of_%27Kanwar_Yatra%27_devotee_raising_the_slogan_to_hail_the_mighty_Shiva.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Baidyanath_Jyotirling_Temple%2C_Deoghar%2C_Jharkhand.jpg/1920px-Baidyanath_Jyotirling_Temple%2C_Deoghar%2C_Jharkhand.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Baidyanath_temple_and_temple_complex%2C_Deoghar_07.jpg/1920px-Baidyanath_temple_and_temple_complex%2C_Deoghar_07.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Kanwar_Yatra.jpg/1920px-Kanwar_Yatra.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=jwpJkhM0O9g"
+          }
+        ],
         "what": "Shravani Mela is a month long pilgrimage in which pilgrims called kanwariyas walk roughly a hundred kilometers, from Sultanganj on the Ganga river to the Baidyanath temple at Deoghar. They carry river water on a shoulder pole the whole way, in order to pour it over the shrine's lingam, a symbol of the god Shiva.",
         "who": "The kanwariyas are mostly young men, though not only men, from Bihar, West Bengal, Uttar Pradesh, and Nepal, and they walk the route in organized groups.",
         "when": "The pilgrimage takes place over the entire month of Shravan, from July to August.",
@@ -5431,8 +5458,7 @@
         "signifies": "Shravani Mela offers water to Shiva at a real physical cost to the pilgrims. The long distance they walk is treated as part of the offering itself, not just something incidental along the way.",
         "beliefs": "The jalabhishek, the act of pouring the carried Ganga water over the lingam, is believed to bring more spiritual merit because of the effort of the long walk that came before it.",
         "celebrate": "Kanwariyas walk the route from Sultanganj to Deoghar in decorated groups, chanting Bol Bam. Villages and organizations set up roadside camps and free food stalls along the entire route. The jalabhishek offering is performed at the Baidyanath temple around the clock throughout the month, and the state government runs a heavy security and medical operation for the whole time.",
-        "local": "For the whole month, the hundred kilometer route is lined by ordinary households who set up free water and food stops for passing kanwariyas. This informal chain of hospitality is something the pilgrimage could not function without.",
-        "image": "Kanwariyas walking the Sultanganj to Deoghar road at dawn, shoulder poles, orange clothing"
+        "local": "For the whole month, the hundred kilometer route is lined by ordinary households who set up free water and food stops for passing kanwariyas. This informal chain of hospitality is something the pilgrimage could not function without."
       },
       {
         "name": "Eid al-Fitr",
