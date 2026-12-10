@@ -1004,6 +1004,33 @@
         ],
         "band": "community",
         "reach": "This festival is centered on Anandpur Sahib, and it draws Sikhs from across Punjab and from other countries as well.",
+        "image": "Nihang Sikh horsemen in blue robes performing mock swordplay, Anandpur Sahib",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Hola_mohalla_2026_DSCF3060.jpg/1920px-Hola_mohalla_2026_DSCF3060.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Hola_Mohalla-6.jpg/1920px-Hola_Mohalla-6.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Hola_Mohalla-3.jpg/1920px-Hola_Mohalla-3.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Hola_Mohalla-12.jpg/1920px-Hola_Mohalla-12.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Hola_Mohalla-14.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=i39ni82-lQY"
+          }
+        ],
         "what": "Hola Mohalla is a three day gathering at Anandpur Sahib built around mock battles, meaning pretend fights staged for show, horseback riding skills, and displays of martial arts. It takes place the day after the festival of Holi.",
         "who": "Nihang Sikhs, who belong to a traditional order of Sikh warriors, are the main performers at Hola Mohalla. Large numbers of Sikhs from the wider community also attend.",
         "when": "Hola Mohalla takes place the day after Holi, usually in March, at Anandpur Sahib in the foothills of the Shivalik mountains.",
@@ -1011,8 +1038,7 @@
         "signifies": "Hola Mohalla takes the color and fun of Holi and points it toward discipline instead. Where Holi is about play, Hola Mohalla uses that same time of year to keep an army's skills sharp.",
         "beliefs": "People hold this gathering to keep going exactly what the Guru himself used to do, without any break in the tradition. The Nihang orders see their part in it as a duty passed down to them, not as a show performed for onlookers.",
         "celebrate": "There are mock battles and horseback sword fighting displays on the riverbed of the Charan Ganga. People also perform gatka, hold turban tying and tent pegging competitions, a horseback skill, and serve langar, free community meals, to the crowds throughout. A procession of armed Nihangs rides through on decorated horses and elephants.",
-        "local": "Nihang riders still stage their mock cavalry charges, on foot and on horseback, on the very same stretch of riverbed where the Guru's soldiers once trained. That is why the crowd gathers close by instead of watching from a distance.",
-        "image": "Nihang Sikh horsemen in blue robes performing mock swordplay, Anandpur Sahib"
+        "local": "Nihang riders still stage their mock cavalry charges, on foot and on horseback, on the very same stretch of riverbed where the Guru's soldiers once trained. That is why the crowd gathers close by instead of watching from a distance."
       },
       {
         "name": "Guru Nanak Gurpurab",
