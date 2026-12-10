@@ -1381,6 +1381,29 @@
         ],
         "band": "community",
         "reach": "Chandigarh residents travel to nearby Anandpur Sahib to take part in the main gathering.",
+        "image": "Highway traffic toward Anandpur Sahib ahead of Hola Mohalla, Nihang flags visible",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Hola_mohalla_2026.jpg/1920px-Hola_mohalla_2026.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Hola_mohalla_2026_DSCF3020.jpg/1920px-Hola_mohalla_2026_DSCF3020.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Sikhs_gathered_at_Hola_Mohalla_Holi_festival_in_Anandpur_Sahib.jpg/1920px-Sikhs_gathered_at_Hola_Mohalla_Holi_festival_in_Anandpur_Sahib.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hola_Mohalla_Holi_festival_and_sports%2C_Anandpur_Sahib_Punjab_India.jpg/1920px-Hola_Mohalla_Holi_festival_and_sports%2C_Anandpur_Sahib_Punjab_India.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=z27xdVk3DZ4"
+          }
+        ],
         "what": "This is the Sikh martial gathering held at Anandpur Sahib, which is close enough to Chandigarh that a large part of the city's Sikh population travels there for the day instead of celebrating it locally.",
         "who": "Chandigarh's Sikh residents celebrate this festival, especially families connected to the Nihang order of Sikh warriors, along with the wider Sikh public who make the short trip north.",
         "when": "It takes place the day after Holi, usually in March, at Anandpur Sahib.",
@@ -1388,8 +1411,7 @@
         "signifies": "For Chandigarh residents, this has become a short yearly trip north, rather than a festival celebrated inside the city's own sectors.",
         "beliefs": "People believe this gathering keeps going exactly what the Guru himself once did, at the very same location, without any break in the tradition.",
         "celebrate": "There are mock cavalry battles and gatka displays on the riverbed of the Charan Ganga at Anandpur Sahib, along with Nihang processions and langar meals. In the days before and after, there is a steady stream of vehicles traveling from Chandigarh and the tricity area.",
-        "local": "The road from Chandigarh to Anandpur Sahib is noticeably busier for several days around Hola Mohalla. This small yearly migration shows up in the city's traffic patterns even though the festival itself happens somewhere else.",
-        "image": "Highway traffic toward Anandpur Sahib ahead of Hola Mohalla, Nihang flags visible"
+        "local": "The road from Chandigarh to Anandpur Sahib is noticeably busier for several days around Hola Mohalla. This small yearly migration shows up in the city's traffic patterns even though the festival itself happens somewhere else."
       },
       {
         "name": "Chandigarh Rose Festival",
