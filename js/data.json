@@ -1092,6 +1092,33 @@
         ],
         "band": "community",
         "reach": "People celebrate this festival across the state, and the observance at the Golden Temple draws pilgrims from all over India.",
+        "image": "Golden Temple illuminated at night, lamps reflected in the sarovar, Diwali",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Diwali_Festival._Jpg.jpg/1920px-Diwali_Festival._Jpg.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Golden_Temple_nighttime.jpg/1920px-Golden_Temple_nighttime.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/The_Golden_Temple_at_Night.jpg/1920px-The_Golden_Temple_at_Night.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Golden_Temple_Night.jpg/1920px-Golden_Temple_Night.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Gurudwara_Data_Bandi_Chodd.jpg/1920px-Gurudwara_Data_Bandi_Chodd.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=f3EHIVBGsXo"
+          }
+        ],
         "what": "This festival marks the Sikh meaning behind Diwali, the day Guru Hargobind, the sixth Sikh Guru, was released from being held prisoner by the Mughal rulers at Gwalior fort. He then returned to Amritsar, where the Golden Temple was lit up to welcome him home.",
         "who": "Sikh households across Punjab celebrate this day for its specific history, even though it falls on the very same date that Hindu neighbors celebrate the more general festival of Diwali.",
         "when": "It falls on the same new moon night as Diwali, in October or November.",
@@ -1099,8 +1126,7 @@
         "signifies": "This story turns one Guru's freedom into freedom for a whole group of people. It is read as an example of using one's own standing or power on behalf of others, not just for oneself.",
         "beliefs": "Sikhs believe that Guru Hargobind's arrival in Amritsar on the night of Diwali, and the lighting of the Golden Temple that followed, is the real reason the site is lit up on this date, not simply because it happens to be Diwali.",
         "celebrate": "The Golden Temple is lit with lamps and fireworks that reflect in the sarovar, the pool of water around it. There are Akhand Path readings, and people set off fireworks and eat sweets at home just as they would for the general Diwali. Kirtan singing retells the story of the fifty two freed princes, and gurdwaras across Punjab are lit up for the night.",
-        "local": "According to the Sikh version of events, the Golden Temple's Diwali lights are actually older than the Hindu festival's connection to this same night in this particular region. People in Amritsar will point this out if the two stories get mixed up.",
-        "image": "Golden Temple illuminated at night, lamps reflected in the sarovar, Diwali"
+        "local": "According to the Sikh version of events, the Golden Temple's Diwali lights are actually older than the Hindu festival's connection to this same night in this particular region. People in Amritsar will point this out if the two stories get mixed up."
       },
       {
         "name": "Teeyan",
