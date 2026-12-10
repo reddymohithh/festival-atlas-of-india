@@ -4683,6 +4683,37 @@
         ],
         "band": "harvest",
         "reach": "Rongali Bihu is celebrated across the whole state by Assamese speakers from every community.",
+        "image": "Bihu dancers in a Guwahati field, dhol drums, monsoon-green paddy behind",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Mukuli_bihu_dance_performance_at_Guwahati_Assam.JPG/1920px-Mukuli_bihu_dance_performance_at_Guwahati_Assam.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bihu_dance_of_Assam.jpg/1920px-Bihu_dance_of_Assam.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Rongali_Bihu_of_Assam.jpg/1920px-Rongali_Bihu_of_Assam.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bihu_on_Wheels_-_Rhythms_of_Assam_on_a_Rural_Ride.jpg/1920px-Bihu_on_Wheels_-_Rhythms_of_Assam_on_a_Rural_Ride.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Vibrant_Celebration_of_Assamese_Bihu_%E2%80%93_A_Glimpse_into_Tradition_and_Culture.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Rongali_bihu.jpg/1920px-Rongali_bihu.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=kpsP9EoM8IA"
+          }
+        ],
         "what": "Rongali Bihu is the Assamese new year and the most important festival in the state. It begins with a special day set aside just for taking care of cattle, and only after that do the celebrations for people begin.",
         "who": "Assamese-speaking families across the Brahmaputra valley celebrate Rongali Bihu, and so do Assamese communities who now live in other parts of India and in other countries.",
         "when": "Rongali Bihu falls in mid-April, on the same solar new year date that other parts of India celebrate as Baisakhi, Puthandu, and Vishu. The main celebration lasts seven days, but people keep celebrating all through the month of Bohag.",
@@ -4690,8 +4721,7 @@
         "signifies": "Rongali Bihu marks the start of a fresh farming year. It is also a season when young men and women sing and dance together openly as a kind of courtship, something that is usually done much more quietly and carefully during the rest of the year.",
         "beliefs": "People believe that cattle must be washed and blessed before the human new year can properly begin. That is why Goru Bihu, the day for cattle, always comes before Manuh Bihu, the day for people.",
         "celebrate": "On Goru Bihu, people bathe their cattle in local ponds and feed them turmeric and lentils. On Manuh Bihu, people wear new clothes, get blessings from their elders, and share family feasts. Groups called Husori troupes go from house to house singing blessings, and young men and women perform the Bihu dance wearing traditional clothing, mekhela sador for women and dhoti for men.",
-        "local": "When a Husori troupe shows up at a house, even without warning, that family is expected to welcome them and offer something on the spot. If a family has nothing ready to give, people see it as a real embarrassment, not just a small slip.",
-        "image": "Bihu dancers in a Guwahati field, dhol drums, monsoon-green paddy behind"
+        "local": "When a Husori troupe shows up at a house, even without warning, that family is expected to welcome them and offer something on the spot. If a family has nothing ready to give, people see it as a real embarrassment, not just a small slip."
       },
       {
         "name": "Magh Bihu",
