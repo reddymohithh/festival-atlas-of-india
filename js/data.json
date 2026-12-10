@@ -1195,6 +1195,37 @@
         ],
         "band": "hindu",
         "reach": "This festival is centered in Chittaranjan Park and other Bengali neighborhoods, and it draws visitors from across the city.",
+        "image": "Pandal in CR Park at night, food stalls and crowds along the block",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Delhi_Chittaranjan_Park_Kalibari_Durga_Puja_in_2019.jpg/1920px-Delhi_Chittaranjan_Park_Kalibari_Durga_Puja_in_2019.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Chittaranjan_Park%2C_Nabapalli_Grounds%2C_Delhi_Durga_Puja_in_2018.jpg/1920px-Chittaranjan_Park%2C_Nabapalli_Grounds%2C_Delhi_Durga_Puja_in_2018.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Idol_at_Chittaranjan_Park_Cooperative_Pandal_Durga_Puja_in_2017.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Dhakis_at_Kashmere_Gate%2C_Delhi%2C_Durga_Puja_in_2015.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Devotees_at_Kashmere_Gate%2C_Delhi%2C_Durga_Puja_in_2015_2.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Chittaranjan_Park%2C_Nabapalli_Grounds_Durga_Puja_in_2017.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=VkEJTel4GcM"
+          }
+        ],
         "what": "Durga Puja is five days of worship centered on decorated temporary structures called pandals. In Delhi it is centered on Chittaranjan Park, the Bengali neighborhood in south Delhi built by refugees from East Bengal after Partition, with dozens of community pujas, or worship events, across its blocks.",
         "who": "Delhi's Bengali community celebrates this festival, settled mainly in CR Park, Chittaranjan Park, and scattered across other neighborhoods. The wider city joins in too, visiting the pandals and eating the food.",
         "when": "It falls during the bright half of the month of Ashwin, in September or October, running from a day called Shashthi through a day called Dashami.",
@@ -1202,8 +1233,7 @@
         "signifies": "For CR Park specifically, this is a transplanted festival that became the neighborhood's whole identity. The pandal stands in for a Bengal that many residents' families had already lost once before.",
         "beliefs": "As in Bengal, the clay images of the goddess are immersed in water at the end of the festival. On the final day married women take part in a ritual called Sindoor Khela, done in the same form as it is in Kolkata.",
         "celebrate": "Pandals are built across CR Park's blocks, each one run by a separate community association. Bengali food stalls sell fish, sweets called mishti, and street snacks. There is dhaak drumming and a dhunuchi dance performed with smoking incense pots. On the final days there is a special ritual called Sandhi Puja, followed by Sindoor Khela and Bijoya greetings, when people wish each other well.",
-        "local": "Many people who attend CR Park's pujas are not Bengali at all. They simply come for the food stalls, which by the third day of the festival are doing more business than the actual worship side of things.",
-        "image": "Pandal in CR Park at night, food stalls and crowds along the block"
+        "local": "Many people who attend CR Park's pujas are not Bengali at all. They simply come for the food stalls, which by the third day of the festival are doing more business than the actual worship side of things."
       },
       {
         "name": "Guru Nanak Gurpurab",
