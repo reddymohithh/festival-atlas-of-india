@@ -3942,6 +3942,29 @@
         ],
         "band": "community",
         "reach": "This is an important festival among Rajasthan's Jain communities, especially in Jaipur, Bikaner and the towns of the Shekhawati region.",
+        "image": "Jain temple courtyard during Paryushana, scripture reading, white-clad worshippers",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Ranakpur_Jain_Shwetamber_Temple.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Pillars_of_Ranakpur_Jain_Temple_01.jpg/1920px-Pillars_of_Ranakpur_Jain_Temple_01.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Interior_of_Ranakpur_Jain_Temple%2C_Rajasthan.jpg/1920px-Interior_of_Ranakpur_Jain_Temple%2C_Rajasthan.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Chaumukha_Jain_temple_at_Ranakpur_in_Aravalli_range_near_Udaipur_Rajasthan_India.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Partially_restored_ceiling_of_a_Dev_Kulika_at_the_Luna_Vasahi_Temple%2C_Dilwara%2C_Mt_Abu.jpg/1920px-Partially_restored_ceiling_of_a_Dev_Kulika_at_the_Luna_Vasahi_Temple%2C_Dilwara%2C_Mt_Abu.jpg"
+          }
+        ],
         "what": "This is the most important observance of the Jain year. It lasts eight days for Shwetambar Jains and ten days for Digambar Jains, and it is a time devoted to fasting, reading scripture, and formally looking back at one's behavior over the past year.",
         "who": "Jain households from both of the major Jain groups take part. Rajasthan's Jain merchant families have historically paid for much of the state's temple architecture.",
         "when": "It happens during the month of Bhadrapada, in August or September. The exact dates are set by each sect's own calendar, and these calendars run close to each other but not exactly the same.",
@@ -3949,8 +3972,7 @@
         "signifies": "The festival represents non-violence and self-control taken to their most serious yearly expression. It ends with people formally making things right with anyone they may have wronged during the year.",
         "beliefs": "The observance closes with a day called Samvatsari for Shwetambar Jains, or Kshamavani for Digambar Jains. This is a day of universal forgiveness, when people exchange the greeting 'Micchami Dukkadam,' meaning 'may all my faults be forgiven,' no matter who was actually at fault.",
         "celebrate": "People take part in extended fasting, including a multi-day fast called Attham, and a smaller number of very devoted people even take on a fast that lasts a whole year, called Varshi Tap. There are public readings from a scripture called the Kalpa Sutra. People visit temples dressed in white. On Samvatsari, they make calls and send letters asking forgiveness from family, neighbors and business partners.",
-        "local": "In the old Jain neighborhoods of Jaipur and Bikaner, Samvatsari is the day when old disputes, whether about business or family, are expected to be formally settled, whether or not they actually get resolved.",
-        "image": "Jain temple courtyard during Paryushana, scripture reading, white-clad worshippers"
+        "local": "In the old Jain neighborhoods of Jaipur and Bikaner, Samvatsari is the day when old disputes, whether about business or family, are expected to be formally settled, whether or not they actually get resolved."
       },
       {
         "name": "Marwar Festival",
