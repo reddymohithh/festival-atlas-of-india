@@ -3573,6 +3573,33 @@
         ],
         "band": "community",
         "reach": "This is the new year celebrated by the Sikkimese Bhutia and Lepcha communities, and it is kept across the whole state.",
+        "image": "Black Hat cham dance at a Sikkim monastery ahead of Losoong, December",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Enchey_Monastery_-_Gangtok_-_Sikkim_-_India.jpg/1920px-Enchey_Monastery_-_Gangtok_-_Sikkim_-_India.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Rumtek_Monastery_4.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Rumtek_Monastery_NEW.jpg/1920px-Rumtek_Monastery_NEW.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Enchey_Monastery_Prayer_Hall_%28Dukhang%29.jpg/1920px-Enchey_Monastery_Prayer_Hall_%28Dukhang%29.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=7rpfnCWVYeU"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ccroRFzDif4"
+          }
+        ],
         "what": "This is the Sikkimese new year and harvest festival. The Bhutia community calls it Losoong, and the Lepcha community calls it Namsoong. It marks both the end of the farming year and the turning of the calendar.",
         "who": "Sikkim's Bhutia and Lepcha communities take part, and for them this is the main new year celebration. It is different from the Losar kept by Tibetan and other Buddhist communities in February.",
         "when": "It falls on the first day of the eleventh month of the Tibetan lunar calendar, which is in December, roughly two months before the Tibetan Losar.",
@@ -3580,8 +3607,7 @@
         "signifies": "Losoong closes out one farming year and begins a new one in the very same gesture. The harvest and the calendar turn are treated as one single occasion rather than two separate ones.",
         "beliefs": "People believe that the Black Hat cham dance, performed in the days leading up to Losoong, drives out the old year's negative forces before the new year properly begins.",
         "celebrate": "Monasteries perform chaam mask dances in the days leading up to Losoong. There are archery competitions, and families gather to share chhaang, a local beer made from millet. People wear new clothes, and in some areas, monks perform a mock battle between the forces of good and evil.",
-        "local": "Because the Lepcha and Bhutia communities keep the same day under two different names, Losoong and Namsoong are treated locally as one shared festival, not two separate ones. The two communities celebrate it together rather than side by side.",
-        "image": "Black Hat cham dance at a Sikkim monastery ahead of Losoong, December"
+        "local": "Because the Lepcha and Bhutia communities keep the same day under two different names, Losoong and Namsoong are treated locally as one shared festival, not two separate ones. The two communities celebrate it together rather than side by side."
       },
       {
         "name": "Pang Lhabsol",
