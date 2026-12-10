@@ -3621,6 +3621,29 @@
         ],
         "band": "community",
         "reach": "This festival is unique to Sikkim, and it is kept at monasteries across the state.",
+        "image": "Pangtoed Chaam warrior dance, red skull-crowned mask, Sikkim monastery courtyard",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Talung%2C_Kanchenjunga_and_Simvo_from_Zuluk%2C_Sikkim_%28cropped%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Kanchenjunga_range_viewed_from_Hanuman_Tok_temple%2C_Gangtok%2C_Sikkim%2C_India.jpg/1920px-Kanchenjunga_range_viewed_from_Hanuman_Tok_temple%2C_Gangtok%2C_Sikkim%2C_India.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Rabong_Mani_Chkhor_Manilakhang%2C_Ravangla%2C_South_Sikkim_01.jpg/1920px-Rabong_Mani_Chkhor_Manilakhang%2C_Ravangla%2C_South_Sikkim_01.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=fPFpRmdJLzY"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=mAL5bCtH3Lk"
+          }
+        ],
         "what": "Pang Lhabsol is a festival found only in Sikkim. It consecrates Mount Khangchendzonga as the state's guardian deity, and this is done through a warrior dance performed by monks dressed in full battle costume.",
         "who": "Sikkim's Buddhist monasteries take part. The festival's origin is historically tied to a treaty made between the Lepcha and Bhutia peoples.",
         "when": "It falls on the fifteenth day of the seventh month of the Tibetan calendar, usually in August or September.",
@@ -3628,8 +3651,7 @@
         "signifies": "Pang Lhabsol installs a mountain, rather than a god in human form, as the kingdom's protector. It also keeps an old treaty between communities alive through ritual, not just through written records.",
         "beliefs": "People believe that Mount Khangchendzonga actively protects Sikkim. The warrior dance is understood as a way of renewing that protection each year, not just as a performance to commemorate the past.",
         "celebrate": "The Pang Toed dance is performed by monks trained in swordsmanship, dressed in full battle costume. Mount Khangchendzonga is represented by a red mask crowned with skulls. There are ritual offerings at monasteries, and processions at major monasteries including Tsuklakhang and Pemayangtse.",
-        "local": "Dancers for the Pang Toed are chosen based on actual physical fitness and skill with a sword, not just on seniority. This is because the dance was originally designed as a martial exercise, and it is still performed with that same expectation today.",
-        "image": "Pangtoed Chaam warrior dance, red skull-crowned mask, Sikkim monastery courtyard"
+        "local": "Dancers for the Pang Toed are chosen based on actual physical fitness and skill with a sword, not just on seniority. This is because the dance was originally designed as a martial exercise, and it is still performed with that same expectation today."
       },
       {
         "name": "Bumchu",
