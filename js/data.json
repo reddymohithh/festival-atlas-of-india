@@ -5471,6 +5471,25 @@
         ],
         "band": "muslim",
         "reach": "Eid al-Fitr is significant in Ranchi, Jamshedpur, Palamu, and Sahibganj.",
+        "image": "Eid prayer at a large Eidgah, Jamshedpur, steel town skyline behind",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Jama_masjid_jamshedpur_18.jpg/1920px-Jama_masjid_jamshedpur_18.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Golmuri_Masjid_Jamshedpur_2.jpg/1920px-Golmuri_Masjid_Jamshedpur_2.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jama_masjid_jamshedpur_8.jpg/1920px-Jama_masjid_jamshedpur_8.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=J4Xdf0jJuH0"
+          }
+        ],
         "what": "Eid al-Fitr marks the close of Ramadan. It is kept by a Muslim population settled across Jharkhand's cities and its northern districts, which border Bihar and West Bengal.",
         "who": "Muslim communities celebrate Eid, concentrated in Ranchi, Jamshedpur, Palamu, Sahibganj, and Pakur.",
         "when": "Eid falls on the first day of the Islamic month of Shawwal, which moves earlier each year compared to the regular Gregorian calendar.",
@@ -5478,8 +5497,7 @@
         "signifies": "Eid marks the end of the fast. In industrial towns like Jamshedpur, it is a shared holiday across a workforce that is genuinely made up of people from many different backgrounds.",
         "beliefs": "As elsewhere, zakat al-Fitr, a form of charity, is given before the Eid prayer.",
         "celebrate": "People gather for Eid prayers at large open prayer grounds called Eidgahs in Ranchi and Jamshedpur. At home, they eat sheer khurma, a sweet vermicelli dish, and biryani. They wear new clothes and spend the day visiting family and friends.",
-        "local": "Jamshedpur's Eid crowds are made up heavily of a steel town workforce recruited from far outside Jharkhand. Because of this, the festival there has a distinctly mixed, multi-regional character, shaped by workers who came from many different places.",
-        "image": "Eid prayer at a large Eidgah, Jamshedpur, steel town skyline behind"
+        "local": "Jamshedpur's Eid crowds are made up heavily of a steel town workforce recruited from far outside Jharkhand. Because of this, the festival there has a distinctly mixed, multi-regional character, shaped by workers who came from many different places."
       },
       {
         "name": "Christmas",
