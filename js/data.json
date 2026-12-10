@@ -916,6 +916,25 @@
         ],
         "band": "harvest",
         "reach": "People celebrate this festival across the whole state, in both rural and urban areas alike.",
+        "image": "Nagar kirtan procession with Panj Pyare, Amritsar street, morning crowd",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Nagar_Kirtan_Ceremony%2C_Thathi_Bhai.jpg/1920px-Nagar_Kirtan_Ceremony%2C_Thathi_Bhai.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Golden_Temple_so_Divine.JPG/1920px-Golden_Temple_so_Divine.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/A_Sikh_at_Golden_Temple.jpg/1920px-A_Sikh_at_Golden_Temple.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=2tj_n8SDUWs"
+          }
+        ],
         "what": "Baisakhi is the wheat harvest festival. For Sikhs it is also the day the Khalsa, the community of initiated Sikhs, was founded. These two events fall on the same day and are celebrated together, so on the same morning you might see a village fair in the fields and a big gathering at the gurdwara.",
         "who": "Farming families across the state celebrate Baisakhi as a harvest festival. Sikh communities in Punjab and around the world also celebrate it, and for them the day carries extra weight.",
         "when": "Baisakhi falls on April 13 or 14 every year because it is set by the solar calendar rather than the moon. The exact same astronomical moment is celebrated as Vishu in Kerala and as Bihu in Assam.",
@@ -923,8 +942,7 @@
         "signifies": "Baisakhi stands for two things happening on the same day, a crop that has been finished and a community that has just begun. People treat it as two versions of the same idea, something ending and something starting.",
         "beliefs": "Sikhs believe the Khalsa initiation of 1699 was the moment their faith took the form it still has today. Soon after that event, the five articles of faith, special items every initiated Sikh wears or carries, and the Guru Granth Sahib, the Sikh holy book, were established as the eternal Guru, meaning the book itself is treated as a living teacher.",
         "celebrate": "People hold nagar kirtan processions, parades through the streets with religious singing, led by five people called the Panj Pyare, the Five Beloved Ones. There are gatka displays, which are Sikh martial arts performances with swords and sticks, and Akhand Path readings, an unbroken continuous reading of the holy book, at gurdwaras. In village fairgrounds people dance bhangra and giddha, two lively Punjabi folk dances. Wheat stalks are cut and threshed, meaning separated from their husks, with special ceremony on this day. Fairs called melas run into the evening with wrestling matches and folk singing.",
-        "local": "In rural Punjab the day still starts in the fields before people move on to the gurdwara. The harvest comes first, and the memory of the Khalsa comes after, and neither one is treated as less important than the other.",
-        "image": "Nagar kirtan procession with Panj Pyare, Amritsar street, morning crowd"
+        "local": "In rural Punjab the day still starts in the fields before people move on to the gurdwara. The harvest comes first, and the memory of the Khalsa comes after, and neither one is treated as less important than the other."
       },
       {
         "name": "Lohri",
