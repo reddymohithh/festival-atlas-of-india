@@ -8601,6 +8601,21 @@
         ],
         "band": "muslim",
         "reach": "Eid al-Fitr is an important festival among the Meitei Pangal, Manipur's Meitei-speaking Muslim community, who are concentrated in the valley.",
+        "image": "Eid prayer congregation at a Pangal mosque, Imphal valley",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Pangal_Wedding-Kangla_Puwari.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=o0TvyumK4q0"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Vhuo0LXxv24"
+          }
+        ],
         "what": "Eid al-Fitr marks the end of Ramadan. It is celebrated by the Meitei Pangal, a Sunni Muslim community that speaks Meiteilon and is the second-largest community in the Imphal valley after the Hindu Meitei.",
         "who": "The Meitei Pangal celebrate Eid al-Fitr. They speak Meiteilon as their mother tongue and share much of the valley's everyday customs with their Hindu Meitei neighbors.",
         "when": "Eid al-Fitr falls on the first day of the Islamic month of Shawwal, moving each year according to the Hijri calendar.",
@@ -8608,8 +8623,7 @@
         "signifies": "Eid al-Fitr marks the end of the fast, celebrated by a community that shares much of its language and daily customs with its Hindu Meitei neighbors, even though their religion is different.",
         "beliefs": "People give zakat al-fitr, a required charity payment, before the Eid prayer, just as in Sunni Muslim communities elsewhere.",
         "celebrate": "People attend Eid prayers at mosques across the valley, eat sewai and Manipuri-style biryani, wear new clothes, and visit both Pangal and Meitei neighbors.",
-        "local": "Imphal's Muslim neighborhoods hold their own Eid market and food stalls in the days before the festival. These markets are smaller than the city's main bazaars, but just as busy that week.",
-        "image": "Eid prayer congregation at a Pangal mosque, Imphal valley"
+        "local": "Imphal's Muslim neighborhoods hold their own Eid market and food stalls in the days before the festival. These markets are smaller than the city's main bazaars, but just as busy that week."
       }
     ]
   },
