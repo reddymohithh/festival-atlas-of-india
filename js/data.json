@@ -4946,6 +4946,37 @@
         ],
         "band": "community",
         "reach": "This classical dance festival is held at the temple complex in Khajuraho.",
+        "image": "Odissi dancer performing at night before the floodlit Khajuraho temples",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Khajuraho_Dance_Festival_2026_%2827403%29.jpg/1920px-Khajuraho_Dance_Festival_2026_%2827403%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Odissi_dance_performance_at_the_Khajuraho_Dance_Festival_2026_137.jpg/1920px-Odissi_dance_performance_at_the_Khajuraho_Dance_Festival_2026_137.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Bharatanatyam_dance_performance_at_the_Khajuraho_Dance_Festival_2026_009.jpg/1920px-Bharatanatyam_dance_performance_at_the_Khajuraho_Dance_Festival_2026_009.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Arunima_Kumar_at_Khajuraho_Dance_Festival.jpg/1920px-Arunima_Kumar_at_Khajuraho_Dance_Festival.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Shinjini_kathak_dance_indian_classical_khajuraho_festival.jpg/1920px-Shinjini_kathak_dance_indian_classical_khajuraho_festival.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Khajuraho_Dance_Festival_2026.jpg/1920px-Khajuraho_Dance_Festival_2026.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Qq84a6H7kMY"
+          }
+        ],
         "what": "For a week, classical Indian dance is performed with the floodlit temples of Khajuraho, built in the tenth and eleventh centuries, as the backdrop.",
         "who": "Dancers who perform Bharatanatyam, Kathak, Odissi, Kuchipudi, and other classical Indian dance styles are invited from all across the country.",
         "when": "The festival is held in February and lasts about a week.",
@@ -4953,8 +4984,7 @@
         "signifies": "The festival makes the claim that the dance poses carved into the temple walls and today's living dance tradition come from the very same lineage. In other words, it says the connection is real, not just something that looks similar by coincidence.",
         "beliefs": "Dancers and organizers say that performing in front of the temples feels completely different from performing on a normal indoor stage. They feel it is closer to what the temple sculptures were originally made to go along with.",
         "celebrate": "Every night, performances are staged outdoors, facing the lit up Western Group of temples. A different classical dance style is featured each evening. During the day, there are also seminars and craft stalls running alongside the performances.",
-        "local": "The floodlights are angled so that the dancers and the centuries old carved figures behind them can both be seen in the same view at once. This is the whole design idea behind the festival.",
-        "image": "Odissi dancer performing at night before the floodlit Khajuraho temples"
+        "local": "The floodlights are angled so that the dancers and the centuries old carved figures behind them can both be seen in the same view at once. This is the whole design idea behind the festival."
       },
       {
         "name": "Navratri at Maihar and Salkanpur",
