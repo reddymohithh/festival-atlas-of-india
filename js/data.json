@@ -5045,6 +5045,29 @@
         ],
         "band": "muslim",
         "reach": "This festival is especially significant in Bhopal's old city, in Burhanpur, and in other towns across the state with large Muslim populations.",
+        "image": "Crowd gathered for Eid prayer outside Taj-ul-Masajid, Bhopal, morning",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Taj-ul-Masajid%2C_Bhopal.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Taj-ul-Masajid_Aerial_Photo.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Taj-ul-Masajid_entrance.jpg/1920px-Taj-ul-Masajid_entrance.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Bhopal%2C_Moti_Masjid_%289840931024%29.jpg/1920px-Bhopal%2C_Moti_Masjid_%289840931024%29.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Fcnj2xRBGeA"
+          }
+        ],
         "what": "Eid al-Fitr marks the end of a month of fasting from dawn to dusk. It is kept with special depth in Bhopal, whose old city still carries the mark of the Muslim rulers of the former Bhopal state, including a line of women rulers known as Begums.",
         "who": "Muslim communities celebrate this festival, especially in Bhopal, Burhanpur, Ratlam, and Khandwa, along with other towns that have had a Muslim presence since Mughal times or the era of the Bhopal state.",
         "when": "Eid al-Fitr falls on the first day of the Islamic month of Shawwal. Because it follows the lunar calendar, the date moves earlier each year compared to the regular Gregorian calendar.",
@@ -5052,8 +5075,7 @@
         "signifies": "Eid al-Fitr marks the end of the fast. In Bhopal specifically, it is also a citywide occasion that the old city still organizes itself around each year.",
         "beliefs": "Muslims give zakat al-Fitr, a form of charity, before the Eid prayer, so that people who could not otherwise afford a festive meal are able to share in the feast too.",
         "celebrate": "People gather for Eid prayers at the Taj-ul-Masajid in Bhopal, one of the largest mosques in India, and at open prayer grounds called Eidgahs elsewhere. At home, families eat sheer khurma, a sweet vermicelli dish, and biryani. People wear new clothes and spend the day visiting family and friends.",
-        "local": "On Eid morning, the streets leading to the Taj-ul-Masajid fill with a crowd larger than the old city's own streets were built to hold. This happens every year and reminds everyone just how huge the mosque really is.",
-        "image": "Crowd gathered for Eid prayer outside Taj-ul-Masajid, Bhopal, morning"
+        "local": "On Eid morning, the streets leading to the Taj-ul-Masajid fill with a crowd larger than the old city's own streets were built to hold. This happens every year and reminds everyone just how huge the mosque really is."
       },
       {
         "name": "Christmas",
