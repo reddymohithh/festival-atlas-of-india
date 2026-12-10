@@ -5751,6 +5751,21 @@
         ],
         "band": "community",
         "reach": "The Island Tourism Festival is the territory's largest organized public festival, and it is centered on Port Blair.",
+        "image": "Folk dance performance at Island Tourism Festival ground, Port Blair, evening",
+        "media": [
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Z70J56E9dfE"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Port_blair1.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Port_Blair%2C_Andamans%2C_Sea_bridge.jpg/1920px-Port_Blair%2C_Andamans%2C_Sea_bridge.jpg"
+          }
+        ],
         "what": "This is a government-organized cultural festival held at Port Blair. It brings together the dance, food, and craft traditions of the territory's many settler communities into one shared program.",
         "who": "The territory administration organizes the festival, and performers and stallholders come from the islands' Bengali, Tamil, Telugu, Malayali, Hindi-speaking, and other settler communities.",
         "when": "It is held in January, over roughly ten to twelve days, at the ITF Ground on VIP Road in Port Blair.",
@@ -5758,8 +5773,7 @@
         "signifies": "It represents the patchwork of regional identities found among the settler population, presented as one shared civic event rather than as a bunch of separate community festivals.",
         "beliefs": "The festival has no religious content of its own. It is a secular event focused on civic pride and tourism.",
         "celebrate": "People celebrate with folk dance performances from each settler community, food stalls representing different regional cuisines, handicraft exhibitions, and water sports competitions.",
-        "local": "In a single evening, the lineup of dances, Bengali, then Tamil, then Telugu, then Malayali, one after another on the same stage, gives a fair snapshot of who actually lives in Port Blair.",
-        "image": "Folk dance performance at Island Tourism Festival ground, Port Blair, evening"
+        "local": "In a single evening, the lineup of dances, Bengali, then Tamil, then Telugu, then Malayali, one after another on the same stage, gives a fair snapshot of who actually lives in Port Blair."
       },
       {
         "name": "Christmas",
