@@ -4725,6 +4725,37 @@
         ],
         "band": "hindu",
         "reach": "This is a statewide pilgrimage, with processions called palkhis converging on Pandharpur from all across Maharashtra.",
+        "image": "Warkari palkhi procession on the road to Pandharpur, white flags, walking crowd",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Pundlik_Nagar%2C_Pandharpur%2C_Maharashtra_413304%2C_India_-_panoramio_%2883%29.jpg/1920px-Pundlik_Nagar%2C_Pandharpur%2C_Maharashtra_413304%2C_India_-_panoramio_%2883%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/PHUGADI.jpg/1920px-PHUGADI.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Wari_01.jpg/1920px-Wari_01.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pilgrimage_in_Palkhi.JPG/1920px-Pilgrimage_in_Palkhi.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Palkhi_Near_Saswad.JPG/1920px-Palkhi_Near_Saswad.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Wari_07.jpg/1920px-Wari_07.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N35Xz-_Pv8g"
+          }
+        ],
         "what": "This is a walking pilgrimage that lasts several weeks. Processions called palkhis carry the sandals of Warkari saints, most famously Dnyaneshwar from Alandi and Tukaram from Dehu, and walk roughly two hundred fifty kilometers to the Vitthal temple in Pandharpur, arriving in time for a day called Ashadhi Ekadashi.",
         "who": "The Warkari sect takes part, a centuries-old devotional movement that is meant to be open to people of all castes, though not always perfectly in practice. Hundreds of thousands of people join the walking palkhis every year.",
         "when": "The palkhis set out in June and converge on Pandharpur in time for Ashadhi Ekadashi, the eleventh day of the bright half of the month of Ashadha.",
@@ -4732,8 +4763,7 @@
         "signifies": "The pilgrimage represents equality, shown through the act of walking, singing and eating together for weeks, no matter what caste hierarchy the pilgrims return to afterward.",
         "beliefs": "People believe that reaching Pandharpur for Ekadashi and seeing Vitthal, who is shown standing with his hands on his hips atop a brick, is the true devotional goal of a Warkari's whole life, not just one trip among many others.",
         "celebrate": "Pilgrims spend days walking while singing devotional songs called abhang, accompanied by rhythmic instruments called the tal and the mridang. People cook and eat together along the route. Groups called dindis are organized by village and family line. When they finally arrive, there is a crush of people at Pandharpur's temple hoping for a glimpse of Vitthal and his consort Rukmini.",
-        "local": "Farming families close their fields for these weeks specifically so they can make the walk. This is an economic sacrifice that a Warkari household makes every single year, no matter what the season otherwise demands of them, something outsiders sometimes find harder to understand than the religious ideas behind it.",
-        "image": "Warkari palkhi procession on the road to Pandharpur, white flags, walking crowd"
+        "local": "Farming families close their fields for these weeks specifically so they can make the walk. This is an economic sacrifice that a Warkari household makes every single year, no matter what the season otherwise demands of them, something outsiders sometimes find harder to understand than the religious ideas behind it."
       },
       {
         "name": "Gokulashtami",
