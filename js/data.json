@@ -7108,6 +7108,21 @@
         ],
         "band": "muslim",
         "reach": "Kept quietly across the islands, without the large processions seen on the mainland.",
+        "image": "Quiet evening prayers at an island mosque during Muharram, Lakshadweep",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Lakshadweep_island.JPG/1920px-Lakshadweep_island.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lakshadweep_kavaratti_india.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Part_of_Moideen_Mosque_Kalpeni.JPG/1920px-Part_of_Moideen_Mosque_Kalpeni.JPG"
+          }
+        ],
         "what": "Muharram in Lakshadweep is kept as a period of quiet reflection and prayer, rather than as a procession-based mourning festival, since the island's Muslim population is overwhelmingly Sunni Shafi'i rather than Shia.",
         "who": "The Muslim population of the islands generally observes Muharram, through prayer centered at the mosque.",
         "when": "The observance covers the first ten days of the Islamic month of Muharram, which moves each year with the Hijri calendar, with particular observance on the tenth day, called Ashura.",
@@ -7115,8 +7130,7 @@
         "signifies": "The month is treated with solemnity and extra prayer, rather than as an occasion for public mourning displays.",
         "beliefs": "Many people keep a voluntary fast on Ashura, following a practice recorded across Sunni tradition generally.",
         "celebrate": "The day includes additional prayers at the mosque, voluntary fasting on Ashura by those who choose to observe it, and a generally quiet, reflective tone rather than public procession.",
-        "local": "Visitors who expect the alam processions seen during mainland Deccan Muharram find nothing similar on the islands. Islanders explain this plainly as a result of the islands' Shafi'i Sunni character, not as any lesser regard for the occasion.",
-        "image": "Quiet evening prayers at an island mosque during Muharram, Lakshadweep"
+        "local": "Visitors who expect the alam processions seen during mainland Deccan Muharram find nothing similar on the islands. Islanders explain this plainly as a result of the islands' Shafi'i Sunni character, not as any lesser regard for the occasion."
       }
     ]
   },
