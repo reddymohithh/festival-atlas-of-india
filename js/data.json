@@ -2405,6 +2405,29 @@
         ],
         "band": "muslim",
         "reach": "This festival is especially significant across the state's large Muslim population, and it is strongest in western Uttar Pradesh and in Lucknow.",
+        "image": "Eid prayer crowd at Aishbagh Eidgah, Lucknow, morning",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Teele_wali_Masjid%2C_Asifi_Marg%2C_Lucknow.jpg/1920px-Teele_wali_Masjid%2C_Asifi_Marg%2C_Lucknow.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Interior_of_Teele_Wali_Masjid%2C_Lucknow.jpg/1920px-Interior_of_Teele_Wali_Masjid%2C_Lucknow.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Teele_Wali_Masjid_-_down_the_moonlight.png"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/The_Asafi_mosque%28Bada_Imambara%29.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ZD1u2p7AZRU"
+          }
+        ],
         "what": "Eid al-Fitr marks the end of Ramadan. It is celebrated across a state with one of India's largest Muslim populations by total numbers, concentrated in the western districts and in old urban centers such as Lucknow and Bareilly.",
         "who": "Muslim communities across the state celebrate this festival, both Sunni and Shia, and different districts have their own distinct local food and mosque traditions.",
         "when": "It falls on the first day of the Islamic month of Shawwal, which moves each year according to the Hijri lunar calendar.",
@@ -2412,8 +2435,7 @@
         "signifies": "This day marks the end of the fast, celebrated across a wide range of local traditions found within just this one state.",
         "beliefs": "People give zakat al-Fitr, a required charitable donation, before the Eid prayer. Announcements from state moon sighting committees, which confirm the exact date, are followed closely.",
         "celebrate": "People attend Eid prayers at Eidgahs, open prayer grounds, and major mosques, including Lucknow's Aishbagh Eidgah. They eat sewaiyan, sweet vermicelli, and biryani at home, wear new clothes, and visit family and neighbors throughout the day.",
-        "local": "Lucknow's Eid biryani and kebab culture is distinct enough from the rest of the state that residents of other Uttar Pradesh cities will travel there specifically during the season just to eat. This regional food identity is just as strong as the religious occasion itself.",
-        "image": "Eid prayer crowd at Aishbagh Eidgah, Lucknow, morning"
+        "local": "Lucknow's Eid biryani and kebab culture is distinct enough from the rest of the state that residents of other Uttar Pradesh cities will travel there specifically during the season just to eat. This regional food identity is just as strong as the religious occasion itself."
       },
       {
         "name": "Muharram",
