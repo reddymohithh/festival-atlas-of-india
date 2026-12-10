@@ -925,6 +925,33 @@
         ],
         "band": "community",
         "reach": "People celebrate this festival across the state, especially among women.",
+        "image": "Women on swings singing teej geet under a tree, Haryana village",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Young_girls_taking_the_joy_of_swing_%27Jhoola%27_during_the_%27Teej_Festival%27_at_Dilli_Haat_in_New_Delhi_on_August_07%2C_2005.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Haryali_Teej.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Teej_Festival.JPG/1920px-Teej_Festival.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Clevelandart_2018.197.jpg/1920px-Clevelandart_2018.197.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Sattu_prepared_for_Teejdi_%28or_Teej%29_festival_in_Tharparkar%2C_Sindh.jpg/1920px-Sattu_prepared_for_Teejdi_%28or_Teej%29_festival_in_Tharparkar%2C_Sindh.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=2lqVpt8ZSUU"
+          }
+        ],
         "what": "Teej is a monsoon season festival for women. It is celebrated with swings, folk songs, and a custom in which a married daughter visits her parents' home during the rainy season.",
         "who": "Women and girls across Haryana celebrate Teej. There is a specific named custom called Sinjara, in which the visiting daughter stays away from her husband's home for the days of the festival.",
         "when": "It falls on the third day of the bright half of the lunar month of Sawan.",
@@ -932,8 +959,7 @@
         "signifies": "Teej marks the relief that comes with the monsoon rains after a hot summer. It is celebrated through a custom meant specifically for women, rather than as a festival the whole household observes together.",
         "beliefs": "People believe that swinging and singing on this day brings good fortune to a marriage. In some households married women keep a partial fast for their husbands' wellbeing.",
         "celebrate": "Swings are hung from trees. Groups of women sing Haryanvi folk songs called teej geet. Henna is applied to hands. A married daughter's parents send sinjara ahead of her visit, a gift of clothes and sweets. Towns such as Sonipat and Panipat hold fairs.",
-        "local": "Sinjara is a specific duty, not just a nice gesture. If a family fails to send it to a married daughter, people see that as failing an obligation, not simply forgetting a small courtesy.",
-        "image": "Women on swings singing teej geet under a tree, Haryana village"
+        "local": "Sinjara is a specific duty, not just a nice gesture. If a family fails to send it to a married daughter, people see that as failing an obligation, not simply forgetting a small courtesy."
       },
       {
         "name": "Gugga Naumi",
