@@ -2944,6 +2944,41 @@
         ],
         "band": "hindu",
         "reach": "This pilgrimage circuit organizes much of the religious life of the state, and it draws devotees from across India.",
+        "image": "Pilgrims on the trail to Kedarnath temple against a snow-lined valley, early morning",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Kedarnath_Temple_in_Rainy_season.jpg/1920px-Kedarnath_Temple_in_Rainy_season.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Devotees_at_Kedarnath_temple%2C_Uttrakhand_02.jpg/1920px-Devotees_at_Kedarnath_temple%2C_Uttrakhand_02.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Mules_are_waiting_at_a_transit_point_on_the_Kedarnath_trek_route.jpg/1920px-Mules_are_waiting_at_a_transit_point_on_the_Kedarnath_trek_route.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Badrinath_Temple%2C_Uttarakhand_%28Photo-_Vishwanath_Negi%29.jpg/1920px-Badrinath_Temple%2C_Uttarakhand_%28Photo-_Vishwanath_Negi%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Badrinath_at_night.jpg/1920px-Badrinath_at_night.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Yamunotri_temple_and_ashram.jpg/1920px-Yamunotri_temple_and_ashram.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Yamunotri_Temple_-_panoramio.jpg/1920px-Yamunotri_Temple_-_panoramio.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=EuRs_GP29Lo"
+          }
+        ],
         "what": "The Char Dham Yatra is a circuit of four shrines: Yamunotri, Gangotri, Kedarnath, and Badrinath. Each shrine opens and closes for the year on fixed dates, and all of them are completely shut during the winter snow.",
         "who": "Hindu pilgrims from across India take part, along with the Garhwal communities whose priests, guides, and mule and porter businesses depend on the pilgrimage season for their livelihood.",
         "when": "The shrines open in April, usually on or near the day of Akshaya Tritiya for Yamunotri and Gangotri, and a few days later for Kedarnath and Badrinath. They close again around Diwali, as winter begins to set in.",
@@ -2951,8 +2986,7 @@
         "signifies": "The Char Dham Yatra treats the four rivers and shrines of Garhwal as one single journey that pilgrims are expected to complete, rather than as four separate destinations to visit independently.",
         "beliefs": "People believe that visiting all four shrines brings more religious merit than visiting just one on its own. Pilgrims often speak of the whole circuit as unfinished business until they have completed every part of it.",
         "celebrate": "Each shrine has an elaborate kapat, or door-opening, ceremony. Pilgrims travel to Kedarnath and Yamunotri either on foot or by pony, and helicopter services now also run alongside the traditional trek. In autumn, there is a kapat closing ceremony at which each god's winter image is moved down to a shrine at a lower altitude.",
-        "local": "The deity of Badrinath is moved down to the Narsingh temple in Joshimath for the winter, and then moved back up again each spring. This means the god itself makes the same seasonal journey up and down the mountain that the pilgrims do.",
-        "image": "Pilgrims on the trail to Kedarnath temple against a snow-lined valley, early morning"
+        "local": "The deity of Badrinath is moved down to the Narsingh temple in Joshimath for the winter, and then moved back up again each spring. This means the god itself makes the same seasonal journey up and down the mountain that the pilgrims do."
       },
       {
         "name": "Nanda Devi Raj Jat",
