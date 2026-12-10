@@ -2202,6 +2202,37 @@
         ],
         "band": "hindu",
         "reach": "This festival is centered at Ayodhya, and it now draws pilgrims and visitors from across India.",
+        "image": "Saryu riverbank covered in lit diyas at dusk, Ayodhya Deepotsav",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Ayodhya_Diwali_2021_14.jpg/1920px-Ayodhya_Diwali_2021_14.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ayodhya_Diwali_2021_17.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ayodhya_Diwali_2021_08.jpg/1920px-Ayodhya_Diwali_2021_08.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ayodhya_Diwali_2021_02.jpg/1920px-Ayodhya_Diwali_2021_02.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Ayodhya_Diwali_2021_04.jpg/1920px-Ayodhya_Diwali_2021_04.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Saryu_Ghat_Arti.jpg/1920px-Saryu_Ghat_Arti.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=VWECb_yr6ds"
+          }
+        ],
         "what": "Deepotsav is a festival of oil lamps organized by the state government in the city of Ayodhya, held on the evening before Diwali. It recreates the city's welcome for the god Rama's return from exile by lighting oil lamps called diyas along the banks of the Saryu river, on a scale large enough to set Guinness World Records for the biggest display of oil lamps ever.",
         "who": "Uttar Pradesh Tourism has organized this festival since 2017. Pilgrims and visitors now travel to Ayodhya specifically to see the event.",
         "when": "It takes place the evening before Diwali, in October or November, at a place called Ram Ki Paidi on the Saryu river.",
@@ -2209,8 +2240,7 @@
         "signifies": "This festival restages Ayodhya's own Diwali story, in which the city lit itself up to welcome Rama home. It is done each year on a scale meant to be seen well beyond Ayodhya itself.",
         "beliefs": "Devotees believe that lighting a lamp on the bank of the Saryu river on this night makes them part of the city's original welcome for Rama, not just something that reminds them of it.",
         "celebrate": "Diyas are laid out and lit along kilometers of the Saryu riverbank. A mass aarti, a worship ritual using lamps, is performed at the same time by a large number of priests. There are laser and light shows depicting the story of the Ramayana, along with processions and cultural performances through the city in the days around the festival.",
-        "local": "The number of diyas lit is now tracked and announced each year like a sports record, and Ayodhya residents discuss the previous year's total the way people in another city might discuss a cricket score.",
-        "image": "Saryu riverbank covered in lit diyas at dusk, Ayodhya Deepotsav"
+        "local": "The number of diyas lit is now tracked and announced each year like a sports record, and Ayodhya residents discuss the previous year's total the way people in another city might discuss a cricket score."
       },
       {
         "name": "Lathmar Holi",
