@@ -2763,6 +2763,37 @@
         ],
         "band": "hindu",
         "reach": "This is a major Hindu pilgrimage that draws people from across India, and it takes place through the Kashmir valley.",
+        "image": "Pilgrims trekking the Amarnath route through the Kashmir Himalaya, tents at a base camp",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/PILGRIMS_ON_WAY_TO_HOLY_AMARNATH_CAVE.jpg/1920px-PILGRIMS_ON_WAY_TO_HOLY_AMARNATH_CAVE.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Shri_Amarnath_Ji_Holy_Cave%28GUFA%29.jpg/1920px-Shri_Amarnath_Ji_Holy_Cave%28GUFA%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Pilgrims_Riding_on_Ponies_on_the_way_to_Amarnath.JPG/1920px-Pilgrims_Riding_on_Ponies_on_the_way_to_Amarnath.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Shri_Amarnath_Ji_Holy_Cave.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Lord_Amarnath.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Mughal_painting_of_Amarnath_Shivling.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=KtYMhNlnKBY"
+          }
+        ],
         "what": "This is a high-altitude trek to a cave that sits at 3,888 meters in the Kashmir Himalaya. Inside the cave, an ice formation on the floor is seen as a lingam, and it is believed to be a natural manifestation of the god Shiva.",
         "who": "Hindu pilgrims come from across India. On the ground, Kashmir valley's Muslim pony operators, porters, and shopkeepers help run the pilgrimage, a role they have played for a very long time. In ordinary years, this involvement is widely accepted by local people.",
         "when": "The pilgrimage runs through the month of Shravan, from around Skanda Shashthi to Shravan Purnima, roughly from July into August.",
@@ -2770,8 +2801,7 @@
         "signifies": "The pilgrimage centers on an image of the divine that forms and melts away with the seasons. Devotees treat this natural cycle as a deliberate image of Shiva, not as something accidental.",
         "beliefs": "Devotees believe that the size of the ice lingam in any given year carries a meaning, and local accounts say it grows and shrinks along with the phases of the moon. In reality, though, its shape is actually controlled by temperature and how much it melts.",
         "celebrate": "Before departure, pilgrims must register and pass medical checks. They trek along either the Pahalgam route or the Baltal route, staying in overnight camps along the way. At the cave itself, they have darshan, meaning a sacred viewing. Volunteer committees run langar, or free food, all along both routes.",
-        "local": "The pilgrimage's langar network, run mostly by volunteer groups from outside Kashmir, is itself a small logistical achievement. It feeds tens of thousands of pilgrims a day, using makeshift kitchens set up all along a mountain trail.",
-        "image": "Pilgrims trekking the Amarnath route through the Kashmir Himalaya, tents at a base camp"
+        "local": "The pilgrimage's langar network, run mostly by volunteer groups from outside Kashmir, is itself a small logistical achievement. It feeds tens of thousands of pilgrims a day, using makeshift kitchens set up all along a mountain trail."
       },
       {
         "name": "Lohri",
