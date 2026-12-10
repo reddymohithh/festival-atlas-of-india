@@ -1191,6 +1191,29 @@
         ],
         "band": "muslim",
         "reach": "This festival is celebrated most visibly in Malerkotla, the state's only town with a Muslim majority population.",
+        "image": "Eid morning prayer crowd outside Malerkotla's Jama Masjid",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Eidgah%2C_Malerkotla_1.jpg/1920px-Eidgah%2C_Malerkotla_1.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Sherwani_Gate%2C_Malerkotla_1.jpg/1920px-Sherwani_Gate%2C_Malerkotla_1.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Moti_Bazaar%2C_Malerkotla_07.jpg/1920px-Moti_Bazaar%2C_Malerkotla_07.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Moti_Bazaar%2C_Malerkotla_08.jpg/1920px-Moti_Bazaar%2C_Malerkotla_08.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=pVgezfmxLfM"
+          }
+        ],
         "what": "Eid al-Fitr marks the end of the fasting month of Ramadan. It is celebrated with special visibility in Malerkotla, a town whose Muslim population and old Nawabi era institutions, from a local Muslim ruling family, survived Partition mostly intact, even though most other Muslim communities in Punjab left the region or were forced to move.",
         "who": "The Muslim community of Malerkotla celebrates this festival, along with smaller Muslim communities elsewhere in the state.",
         "when": "It falls on the first day of the Islamic month of Shawwal, which moves earlier each year because it follows the Hijri lunar calendar.",
@@ -1198,8 +1221,7 @@
         "signifies": "For everyone this day marks the end of the fast. For Malerkotla specifically it also represents a sense of continuity that the town treats as part of its own identity.",
         "beliefs": "Before the Eid prayer, people give zakat al-Fitr, a required charitable donation. The town's mosques coordinate their moon sighting, which decides the exact date, together with the wider Muslim community of Punjab and Haryana.",
         "celebrate": "People attend Eid prayers at the town's Jama Masjid, its main mosque, and its Eidgah, an open prayer ground. Families eat sewaiyan, a sweet vermicelli dish, and other sweets at home, wear new clothes, and visit each other. The town's markets close for the morning prayer and then get busy again through the afternoon.",
-        "local": "People in Punjab often describe Malerkotla as the exception that proves the rule about 1947, a single town where daily Muslim life was never interrupted.",
-        "image": "Eid morning prayer crowd outside Malerkotla's Jama Masjid"
+        "local": "People in Punjab often describe Malerkotla as the exception that proves the rule about 1947, a single town where daily Muslim life was never interrupted."
       }
     ]
   },
