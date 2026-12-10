@@ -3647,6 +3647,37 @@
         ],
         "band": "community",
         "reach": "This festival is centered on Bodh Gaya, and it draws pilgrims from across the entire Buddhist world.",
+        "image": "Monks and pilgrims meditating under lamps at the Mahabodhi Temple, Bodh Gaya, dusk",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Xiquinhosilva_Mahabodhi_Temple_at_night.jpg/1920px-Xiquinhosilva_Mahabodhi_Temple_at_night.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Buddhist_monks_praying_at_Mahabodhi_temple%2C_Bodhgaya.jpg/1920px-Buddhist_monks_praying_at_Mahabodhi_temple%2C_Bodhgaya.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Mahabodhi_Temple_Complex%2C_Bodhgaya_%288716407929%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Buddhist_monks_sitting_besides_Mahabodhi_temple_at_Bodhgaya_in_Bihar_03.jpg/1920px-Buddhist_monks_sitting_besides_Mahabodhi_temple_at_Bodhgaya_in_Bihar_03.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Mahabodhi_Temple_Complex%2C_Bodhgaya_%288716403499%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Mahabodhi_Temple_-_Temple_at_Night_%289219438693%29.jpg/1920px-Mahabodhi_Temple_-_Temple_at_Night_%289219438693%29.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=bO5ZsT4NPxg"
+          }
+        ],
         "what": "Buddha Purnima marks the anniversary of the Buddha's birth, enlightenment, and death, all of which are believed to have happened on the same full moon day. It is marked with particular importance at Bodh Gaya, where the Buddha is believed to have reached enlightenment under a tree that is a descendant of the original Bodhi tree.",
         "who": "Buddhist pilgrims and monks come from Sri Lanka, Thailand, Myanmar, Japan, Tibet, and Bhutan, among many other countries, alongside Indian Buddhist communities.",
         "when": "The festival falls on the full moon day of the month of Vaisakh, in April or May.",
@@ -3654,8 +3685,7 @@
         "signifies": "Bodh Gaya marks the point where the Buddha's teaching is believed to have actually begun. It is still treated as a living pilgrimage destination today, not just as a historical marker of something that happened long ago.",
         "beliefs": "Many pilgrims believe that praying and meditating under the Bodhi tree on this day carries special weight, because the tree has a direct lineage back to the very tree under which the Buddha's enlightenment is said to have happened.",
         "celebrate": "People chant and meditate throughout the day and into the night at the Mahabodhi Temple. Monks from different national traditions hold their own separate services at their own monasteries nearby. Lamps are lit around the temple compound, and in some years there is also a procession of monks.",
-        "local": "Bodh Gaya's monasteries are built and run separately by nationality, with Thai, Japanese, Tibetan, Bhutanese, and other communities each running their own. This means that celebrating Buddha Purnima there involves walking between very different national styles of worship, all within just a few hundred meters of each other.",
-        "image": "Monks and pilgrims meditating under lamps at the Mahabodhi Temple, Bodh Gaya, dusk"
+        "local": "Bodh Gaya's monasteries are built and run separately by nationality, with Thai, Japanese, Tibetan, Bhutanese, and other communities each running their own. This means that celebrating Buddha Purnima there involves walking between very different national styles of worship, all within just a few hundred meters of each other."
       },
       {
         "name": "Christmas",
