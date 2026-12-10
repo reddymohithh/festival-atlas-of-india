@@ -8136,6 +8136,33 @@
         ],
         "band": "community",
         "reach": "The largest tribal gathering in Asia, drawing pilgrims from across South India.",
+        "image": "Pilgrims offering jaggery sacks at Medaram, forest clearing, dense crowd",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Medaram_sammakka_sarakka_jatara.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Sammakka_Saralamma_Jatara_Telangana_Folk_Culture.jpg/1920px-Sammakka_Saralamma_Jatara_Telangana_Folk_Culture.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/People_in_Jampanna_vaagu.jpg/1920px-People_in_Jampanna_vaagu.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sammakka_gadde_at_sammakka_saarakka_jatara.jpg/1920px-Sammakka_gadde_at_sammakka_saarakka_jatara.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Sammakka_pic_Medaram_Jatara.jpg/1920px-Sammakka_pic_Medaram_Jatara.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=TbzfetC23L4"
+          }
+        ],
         "what": "This is a four-day tribal festival held every two years at Medaram, in Mulugu district, on the banks of a stream called the Jampanna Vagu. It honors a mother and daughter, Sammakka and Saralamma, who are worshipped as goddesses.",
         "who": "The Koya tribal community is at the heart of this festival, and it preserves their oral traditions. The festival now also draws Hindu pilgrims from many different communities across Telangana and neighboring states.",
         "when": "The festival lasts four days during the Hindu month of Magha, in January or February, and it only happens in even-numbered years.",
@@ -8143,8 +8170,7 @@
         "signifies": "The festival honors two women who resisted an unjust ruling power. The Koya tribal community worships them on its own terms, rather than having their story absorbed into a mainstream temple tradition.",
         "beliefs": "Devotees carry offerings of jaggery equal to their own body weight, which they believe is a direct exchange for receiving the goddesses' blessing. They also bathe in the Jampanna Vagu stream as a way of purifying themselves.",
         "celebrate": "The festival includes Sammakka's symbolic arrival from the forest, carried in as a vermilion-covered casket, huge quantities of jaggery offered by the sackful, mass bathing in the stream, and a closing procession that symbolically sends the goddesses back into the forest.",
-        "local": "The huge size of this festival is not exaggeration. Recent editions have drawn well over ten million pilgrims across the four days, making it one of the largest religious gatherings anywhere in India.",
-        "image": "Pilgrims offering jaggery sacks at Medaram, forest clearing, dense crowd"
+        "local": "The huge size of this festival is not exaggeration. Recent editions have drawn well over ten million pilgrims across the four days, making it one of the largest religious gatherings anywhere in India."
       },
       {
         "name": "Ramzan & Eid al-Fitr",
