@@ -9076,6 +9076,29 @@
         ],
         "band": "community",
         "reach": "Sumi villages keep this festival, mostly in Zunheboto district.",
+        "image": "Sumi villagers sharing rice beer at a Tuluni gathering, Zunheboto district",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sumi_Naga_Couple.png/1920px-Sumi_Naga_Couple.png"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/A_Sumi_Naga_Woman.jpg/1920px-A_Sumi_Naga_Woman.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sumi_Naga_Warrior_%28Nagaland%2C_India%29.jpg/1920px-Sumi_Naga_Warrior_%28Nagaland%2C_India%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Image_of_Z%C3%BCnheboto_with_pink_flowering_tree.jpg/1920px-Image_of_Z%C3%BCnheboto_with_pink_flowering_tree.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=qZ0DdFQd4Rw"
+          }
+        ],
         "what": "Tuluni is the Sumi tribe's most important festival. It is held when the crops in the fields reach a critical stage of growth, and it is named after tuluni, a rice beer that is specially prepared for the occasion.",
         "who": "Sumi Naga communities, also called Sema, of Zunheboto district celebrate this festival.",
         "when": "It falls on July 8th every year.",
@@ -9083,8 +9106,7 @@
         "signifies": "It represents a request for a good crop, made at a point in the season when nobody yet knows how the harvest will turn out.",
         "beliefs": "Tuluni, the rice beer brewed specially for this day, is treated as central to the festival's blessing. It is not just a drink people happen to have on the side.",
         "celebrate": "People celebrate by brewing and sharing tuluni, feasting together, singing folk songs, and playing traditional games between neighboring villages.",
-        "local": "Households judge the quality of a tuluni brew just as carefully as other Naga communities judge their own festival foods, and everyone notices if a batch turns out poorly.",
-        "image": "Sumi villagers sharing rice beer at a Tuluni gathering, Zunheboto district"
+        "local": "Households judge the quality of a tuluni brew just as carefully as other Naga communities judge their own festival foods, and everyone notices if a batch turns out poorly."
       },
       {
         "name": "Tokhu Emong",
