@@ -3986,6 +3986,37 @@
         ],
         "band": "community",
         "reach": "This is a Jodhpur city festival, and it mostly draws visitors from within Rajasthan.",
+        "image": "Manganiyar musicians performing at Mehrangarh Fort at dusk, Marwar Festival",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Sound_of_desert.jpg/1920px-Sound_of_desert.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Manganiyar_Singers.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Jodhpur_mehrangarh_fort_%28enhanced%29.jpg/1920px-Jodhpur_mehrangarh_fort_%28enhanced%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Mehrangarh_Fort_in_Jodhpur_at_night%2C_20191209_2007_7732.jpg/1920px-Mehrangarh_Fort_in_Jodhpur_at_night%2C_20191209_2007_7732.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Manganiar_singers_at_Jaipur_Literature_Festival%2C_Jaipur_India_2026_01.jpg/1920px-Manganiar_singers_at_Jaipur_Literature_Festival%2C_Jaipur_India_2026_01.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mehrangarh_Fort.jpg/1920px-Mehrangarh_Fort.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=RiSjq9uQKA4"
+          }
+        ],
         "what": "This is a two-day festival organized by the state tourism department to showcase the folk music and dance of the Marwar region. It is timed to the autumn full moon and takes place around Jodhpur's forts, in memory of the region's Rajput history.",
         "who": "The performers are the Manganiyar and Langa communities, families of musicians who have passed down their skills for generations, along with folk dancers. The tourism department organizes and runs the whole event.",
         "when": "It happens on Sharad Purnima, a full moon day in the month of Ashwin, which falls in September or October.",
@@ -3993,8 +4024,7 @@
         "signifies": "This is a civic festival that presents an older regional music tradition to the public and to visitors. It is not a religious ritual with its own independent spiritual meaning.",
         "beliefs": "Separately from the festival itself, people believe that Sharad Purnima has the clearest, brightest moonlight of the whole year. On this night, people traditionally set out a sweet rice pudding called kheer overnight so it can soak up the moonlight.",
         "celebrate": "The Manganiyar and Langa musicians perform at Mehrangarh Fort and on the grounds of Umaid Bhawan Palace. There are camel tattoo shows, and contests for turban-tying and moustaches aimed at visitors. The festival closes with a polo match or a tent-pegging competition.",
-        "local": "The festival depends on hereditary musicians whose families have sung for the royal courts of Marwar for generations. For local people, a well-known Manganiyar or Langa performer is actually a bigger draw than the fort where the show takes place.",
-        "image": "Manganiyar musicians performing at Mehrangarh Fort at dusk, Marwar Festival"
+        "local": "The festival depends on hereditary musicians whose families have sung for the royal courts of Marwar for generations. For local people, a well-known Manganiyar or Langa performer is actually a bigger draw than the fort where the show takes place."
       },
       {
         "name": "Karva Chauth",
