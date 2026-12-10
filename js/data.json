@@ -2497,6 +2497,33 @@
         ],
         "band": "hindu",
         "reach": "This festival is especially significant in Purvanchal, the eastern part of Uttar Pradesh, and among migrant communities from that region wherever they have settled.",
+        "image": "Women standing in the Ganga at sunset with offering baskets, Chhath Puja, Varanasi ghat",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Chhath_Puja_Varanasi.jpg/1920px-Chhath_Puja_Varanasi.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Chat_puja_Varanasi%2C_waiting_for_the_sun_to_rise.jpg/1920px-Chat_puja_Varanasi%2C_waiting_for_the_sun_to_rise.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Chhath_Puja_Ghat_Piyarahi_Ballia.jpg/1920px-Chhath_Puja_Ghat_Piyarahi_Ballia.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Devotees_Offering_Arghya_during_Chhath_Celebrations_in_the_Capital.jpg/1920px-Devotees_Offering_Arghya_during_Chhath_Celebrations_in_the_Capital.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/A_Women_Offering_Arghya_at_Yamuna.jpg/1920px-A_Women_Offering_Arghya_at_Yamuna.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=0R8UM5VbP2s"
+          }
+        ],
         "what": "Chhath Puja is a four day festival of sun worship, celebrated intensely across Purvanchal, the eastern districts around Varanasi, Gorakhpur, and Ballia. People make offerings while standing in river water, once at sunset and again at the next sunrise.",
         "who": "Purvanchali households across the eastern districts celebrate this festival. By extension so do migrant communities from the region who have settled in places like Delhi and Mumbai, either by returning home for it or recreating the celebration wherever they now live.",
         "when": "It falls on the fourth through sixth days after Diwali, in the month of Kartik, so roughly a week after the main Diwali date.",
@@ -2504,8 +2531,7 @@
         "signifies": "This festival gives direct thanks to the sun. Offerings are made by standing in a river, rather than going through a temple or a priest as a go-between, and thanks are given both when the sun sets and when it rises.",
         "beliefs": "The fast, called kharna, is kept without drinking any water for more than a full day. Its difficulty is seen as part of what makes the offering valuable, not just something to be endured.",
         "celebrate": "On the first day people take a ritual bath and eat a single meal, called nahay khay. On the second day they keep the day long fast called kharna. On the third day they make an evening offering called sandhya arghya to the setting sun while standing in a river or pond. On the fourth day at dawn they make a similar offering called usha arghya to the rising sun. Folk songs in the Bhojpuri language are sung throughout.",
-        "local": "At dusk, the riverbank ghats along the Ganges at Varanasi and Ballia fill with women standing waist deep in the water, holding bamboo baskets of fruit and sugarcane up toward the setting sun. The same scene repeats the next dawn facing the opposite direction. The songs sung during both moments are specifically in Bhojpuri, rather than the more formal Sanskrit hymns used in other festivals.",
-        "image": "Women standing in the Ganga at sunset with offering baskets, Chhath Puja, Varanasi ghat"
+        "local": "At dusk, the riverbank ghats along the Ganges at Varanasi and Ballia fill with women standing waist deep in the water, holding bamboo baskets of fruit and sugarcane up toward the setting sun. The same scene repeats the next dawn facing the opposite direction. The songs sung during both moments are specifically in Bhojpuri, rather than the more formal Sanskrit hymns used in other festivals."
       }
     ]
   },
