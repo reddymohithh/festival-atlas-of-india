@@ -1298,6 +1298,25 @@
         ],
         "band": "community",
         "reach": "People celebrate this festival across the city, especially at Gurdwara Sector 34.",
+        "image": "Gurdwara Sector 34 illuminated for Gurpurab, langar hall crowded",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Akal_Takht_illuminated%2C_in_Harmandir_Sahib_complex%2C_Amritsar.jpg/1920px-Akal_Takht_illuminated%2C_in_Harmandir_Sahib_complex%2C_Amritsar.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Devotees_at_Bangla_Sahib_Gurudwara_on_the_occasion_of_Guru_Nanak_Jayanti_2026%2C_in_New_Delhi_on_November_24%2C_2026.jpg/1920px-Devotees_at_Bangla_Sahib_Gurudwara_on_the_occasion_of_Guru_Nanak_Jayanti_2026%2C_in_New_Delhi_on_November_24%2C_2026.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Darbar_Sahib_lit_up_on_Guru_Nanak_Jayanti.jpg/1920px-Darbar_Sahib_lit_up_on_Guru_Nanak_Jayanti.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=9yX7SkumkFA"
+          }
+        ],
         "what": "This festival celebrates the birthday of Guru Nanak. It is marked with a citywide nagar kirtan procession and a continuous reading of scripture at Chandigarh's major gurdwaras.",
         "who": "Chandigarh's large Sikh population celebrates this festival, and the wider city joins in through the langar meal and the procession route.",
         "when": "It falls on the full moon day of the month of Kartik, usually in November.",
@@ -1305,8 +1324,7 @@
         "signifies": "This festival marks the founding teaching of Sikhism, celebrated in a city whose buildings are recent even though the community's traditions are not.",
         "beliefs": "People believe the Akhand Path, the unbroken reading of scripture, must be timed to finish right at dawn on the day of the festival.",
         "celebrate": "The Akhand Path begins two days ahead of time. The day before, there is a nagar kirtan procession led by the Panj Pyare. Gurdwaras are decorated and lit up, langar is served without any restriction, and there is kirtan singing through the evening.",
-        "local": "Gurdwara Sector 34's langar on Gurpurab draws visitors from across the whole tricity area, which includes Chandigarh, Mohali, and Panchkula. People treat it as one shared occasion, even though a boundary otherwise separates these three different local governments.",
-        "image": "Gurdwara Sector 34 illuminated for Gurpurab, langar hall crowded"
+        "local": "Gurdwara Sector 34's langar on Gurpurab draws visitors from across the whole tricity area, which includes Chandigarh, Mohali, and Panchkula. People treat it as one shared occasion, even though a boundary otherwise separates these three different local governments."
       },
       {
         "name": "Diwali",
