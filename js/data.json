@@ -3119,6 +3119,29 @@
         ],
         "band": "community",
         "reach": "This new year is kept across Ladakh's Buddhist villages and monasteries.",
+        "image": "Rooftop butter lamps lit for Galdan Namchot, Leh village, winter night",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Leh_Palace_in_night.jpg/1920px-Leh_Palace_in_night.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ladakh%27s_New_Year.jpg/1920px-Ladakh%27s_New_Year.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Old_Leh_Palace_lit_up_at_night.jpg/1920px-Old_Leh_Palace_lit_up_at_night.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Leh%2C_Winters.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=AyIaoWaE0Dg"
+          }
+        ],
         "what": "This is Ladakh's new year, and it is kept roughly two months earlier than the Losar observed in Tibet itself and in Sikkim. Local tradition explains this difference by telling the story of a king who moved the date forward before going on a military campaign.",
         "who": "Ladakh's Buddhist population takes part, concentrated mainly in Leh district and in parts of Kargil district, such as Zanskar.",
         "when": "Ladakh's main new year observance is called Galdan Namchot, and it falls on the twenty-fifth day of the tenth Tibetan month, in December. This is different from the Losar celebrated in February elsewhere in the Tibetan Buddhist world.",
@@ -3126,8 +3149,7 @@
         "signifies": "This new year is deliberately kept out of step with the rest of the Tibetan Buddhist calendar. Ladakhis point to this as evidence that their region has its own distinct history, rather than simply being a smaller copy of Tibet.",
         "beliefs": "Households believe that before the new year begins, all debts must be settled and the house must be thoroughly cleaned. They believe this groundwork must be laid before the new year's good fortune can properly begin.",
         "celebrate": "Butter lamps are lit at monasteries and in home shrines. Chang, the local beer, is shared from house to house. Some villages hold archery and polo matches. Families visit each other in order of seniority, and on the night of Galdan Namchot specifically, houses light rows of lamps on their rooftops.",
-        "local": "The gap between Ladakh's Losar date and the February date kept elsewhere is a source of quiet local pride. People point to it as proof that Ladakh's Buddhism has always followed its own calendar, rather than simply copying the calendar from Lhasa.",
-        "image": "Rooftop butter lamps lit for Galdan Namchot, Leh village, winter night"
+        "local": "The gap between Ladakh's Losar date and the February date kept elsewhere is a source of quiet local pride. People point to it as proof that Ladakh's Buddhism has always followed its own calendar, rather than simply copying the calendar from Lhasa."
       },
       {
         "name": "Dosmoche",
