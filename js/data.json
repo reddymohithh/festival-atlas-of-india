@@ -9104,6 +9104,25 @@
         ],
         "band": "christian",
         "reach": "Easter is widely observed across the state's churches.",
+        "image": "Easter Sunday service inside an Aizawl church, congregation seated",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Solomon%27s_Temple%2C_Aizawl.jpg/1920px-Solomon%27s_Temple%2C_Aizawl.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Christ_church_mizoram.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Solomon%27s_Temple%2C_Mizoram.jpg/1920px-Solomon%27s_Temple%2C_Mizoram.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Republic_SDA_church_in_Aizawl%2C_Mizoram_India._-_panoramio.jpg/1920px-Republic_SDA_church_in_Aizawl%2C_Mizoram_India._-_panoramio.jpg"
+          }
+        ],
         "what": "Easter is the second most important date on Mizoram's Christian calendar after Christmas. It is marked with services held across Presbyterian, Baptist, and other church denominations.",
         "who": "Mizo Christian congregations across the state celebrate Easter.",
         "when": "It falls in March or April, on the date set by the Christian liturgical calendar.",
@@ -9111,8 +9130,7 @@
         "signifies": "Easter marks the resurrection of Jesus. It involves less public feasting than Christmas does, but church attendance is about the same.",
         "beliefs": "Good Friday services, held in the days before Easter, are widely attended, along with the Easter Sunday service itself.",
         "celebrate": "People celebrate with church services throughout Holy Week, congregational singing, and family gatherings after the Easter Sunday service.",
-        "local": "Aizawl's churches are at their fullest on Easter Sunday, just as they are at Christmas, in a state where regular Sunday church attendance is already high to begin with.",
-        "image": "Easter Sunday service inside an Aizawl church, congregation seated"
+        "local": "Aizawl's churches are at their fullest on Easter Sunday, just as they are at Christmas, in a state where regular Sunday church attendance is already high to begin with."
       }
     ]
   },
