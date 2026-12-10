@@ -2711,6 +2711,37 @@
         ],
         "band": "hindu",
         "reach": "This is one of the most visited pilgrimage sites in India, and it is a defining occasion for the whole of Jammu division.",
+        "image": "Pilgrims ascending the Trikuta hills path to Vaishno Devi cave, Navratra crowd",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Vaishno_Devi_Bhavan.jpg/1920px-Vaishno_Devi_Bhavan.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Palki_Vaishno_Devi.jpg/1920px-Palki_Vaishno_Devi.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Vaishno_Devi_temple_complex_at_night.jpg/1920px-Vaishno_Devi_temple_complex_at_night.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Vaishno_Devi_entrance.jpg/1920px-Vaishno_Devi_entrance.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Sacred_Charan_Paduka_and_idol_of_Durga_Mata_at_Charan_Paduka_Temple.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Vaishno_Devi_Entrance.jpg/1920px-Vaishno_Devi_Entrance.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=WvGtYzlbHCs"
+          }
+        ],
         "what": "This pilgrimage is a thirteen-kilometer uphill walk to a cave shrine in the Trikuta hills. It is at its most crowded during the nine nights of Navratra, when the goddess is believed to be especially present.",
         "who": "Hindu pilgrims come from across India. The Dogra Hindu population of Jammu division plays a prominent role too, since they act as the shrine's local caretakers and their local economy runs largely on the pilgrimage.",
         "when": "It is kept twice a year, once during Chaitra Navratri around March to April, and again during Sharad Navratri around September to October. Both of these are peak pilgrimage seasons at the shrine.",
@@ -2718,8 +2749,7 @@
         "signifies": "The pilgrimage treats the climb itself as part of the devotion. Pilgrims deliberately take on this physical challenge rather than trying to avoid it.",
         "beliefs": "People believe that reaching the cave helps fulfill vows and resolve hardships. Many pilgrims make the climb specifically to keep a promise they made in an earlier year.",
         "celebrate": "Pilgrims climb up from the town of Katra on foot, by pony, by palanquin, or by helicopter. At the cave shrine, queues are managed in timed batches, and aarti is performed at fixed hours. During Navratra specifically, the shrine stays open longer, and there is a noticeable increase in both the number of pilgrims and the number of temporary stalls along the route.",
-        "local": "The economy of Katra town runs almost entirely on this pilgrimage. Its shops, which sell everything from bangles to trekking poles, are stocked mainly for pilgrims first, and only secondly for local residents.",
-        "image": "Pilgrims ascending the Trikuta hills path to Vaishno Devi cave, Navratra crowd"
+        "local": "The economy of Katra town runs almost entirely on this pilgrimage. Its shops, which sell everything from bangles to trekking poles, are stocked mainly for pilgrims first, and only secondly for local residents."
       },
       {
         "name": "Amarnath Yatra",
