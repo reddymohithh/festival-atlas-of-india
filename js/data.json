@@ -1425,6 +1425,33 @@
         ],
         "band": "community",
         "reach": "This is a city event centered on the Zakir Hussain Rose Garden, and it draws visitors from across the tricity area.",
+        "image": "Zakir Hussain Rose Garden in bloom during the festival, stage performance in the distance",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Rose_Garden_%2CChandigarh%2CIndia.jpg/1920px-Rose_Garden_%2CChandigarh%2CIndia.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Zakir_Hussain_Rose_Garden_20180907_154724.jpg/1920px-Zakir_Hussain_Rose_Garden_20180907_154724.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Rose_Garden_Chandigarh.jpg/1920px-Rose_Garden_Chandigarh.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Zakir_Hussain_Rose_Garden_20180907_154540.jpg/1920px-Zakir_Hussain_Rose_Garden_20180907_154540.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Signage_for_Chandigarh%27s_Zakir_Hussain_Rose_Garden_%2830404689928%29.jpg/1920px-Signage_for_Chandigarh%27s_Zakir_Hussain_Rose_Garden_%2830404689928%29.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=H9wntUo_Bgo"
+          }
+        ],
         "what": "This is a three day civic festival held at the Zakir Hussain Rose Garden, one of the larger rose gardens in Asia. It is timed to when the flowers are at their peak bloom and combines the flower display with cultural performances and competitions.",
         "who": "Chandigarh's Municipal Corporation organizes this festival, and it draws residents from across the wider tricity area of Chandigarh, Mohali, and Panchkula.",
         "when": "It usually takes place during the third week of February, timed each year to match the rose bloom.",
@@ -1432,8 +1459,7 @@
         "signifies": "This festival has no religious content at all. It was created by a carefully planned city to give itself a yearly occasion, the kind of thing older cities usually end up with by accident rather than by design.",
         "beliefs": "There is no religious or devotional meaning to this festival. Its organizers describe it as being about horticulture, meaning gardening, and culture, not religion.",
         "celebrate": "Hundreds of rose varieties bloom across the garden. There are folk dance and music performances on an open stage, along with competitions in flower arranging, rangoli, a form of decorative floor art, painting, and photography. Food and craft stalls are set up throughout the grounds.",
-        "local": "In some recent years the festival has run on a low budget funded by the organizers themselves. Residents mention this as proof of how fond the city is of the festival, even when there isn't much money available for it.",
-        "image": "Zakir Hussain Rose Garden in bloom during the festival, stage performance in the distance"
+        "local": "In some recent years the festival has run on a low budget funded by the organizers themselves. Residents mention this as proof of how fond the city is of the festival, even when there isn't much money available for it."
       }
     ]
   },
