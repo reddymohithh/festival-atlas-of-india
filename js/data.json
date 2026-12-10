@@ -3055,6 +3055,37 @@
         ],
         "band": "hindu",
         "reach": "This is Goa's largest Hindu festival, kept in nearly every Hindu household.",
+        "image": "Ganesh idol beneath a matoli canopy of forest produce, Goan village home",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Traditional_Ganesh_Chaturthi_decoration_made_with_natural_fruits%2C_vegetables%2C_leaves%2C_and_festive_lights.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Ganesh_Charturti_Altar.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ganesh_Charturti_Altar_details.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ganesh_Chaturti_Musicians.jpg/1920px-Ganesh_Chaturti_Musicians.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Ganesh_Chaturti_Village_Gathering.jpg/1920px-Ganesh_Chaturti_Village_Gathering.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flower_Rangoli_during_Ganesh_Chaturthi_in_Goa.jpg/1920px-Flower_Rangoli_during_Ganesh_Chaturthi_in_Goa.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=K4cD0tMBcEw"
+          }
+        ],
         "what": "Known locally as Chavath, Goa's version of Ganesh Chaturthi is much more centered on the home and village than Mumbai's version, which is famous for its huge public displays. Goa's version is built around a distinctive local custom called the matoli, which is a wooden canopy hung above the statue of Ganesh and packed full of produce gathered from the surrounding forests and gardens.",
         "who": "Goan Hindu households take part, with entire extended families returning to their ancestral village homes for the days of the festival.",
         "when": "It falls on Bhadrapada Shukla Chaturthi, the same date observed across all of India, in August or September. Depending on family custom, it is kept for one and a half days, five days, or eleven days.",
@@ -3062,8 +3093,7 @@
         "signifies": "The festival represents a household's welcome of the god Ganesh for the days he stays with them. Through the matoli canopy, it also represents a yearly accounting of everything the land and forest around the village currently have to offer.",
         "beliefs": "The produce used to build the matoli, which can include more than a hundred different kinds of fruit, seeds, leaves and roots gathered from the forest rather than bought at a store, is treated as an offering. People believe this offering must be genuinely local and in season, not just a symbolic stand-in.",
         "celebrate": "Families install clay statues of Ganesh at home beneath the matoli canopy. They perform daily prayer ceremonies called aarti and offer sweets called modak. Family members who have moved away to Mumbai, the Gulf countries and elsewhere return home specifically for these days. At the end of the observance, the statue is carried out and immersed in a local river, water tank, or the sea.",
-        "local": "Building the matoli properly means that someone in the family still needs to know which forest plants are in season and exactly where to find them. Some village families now say that holding onto this specific, fading knowledge is actually the hardest part of keeping Chavath the right way.",
-        "image": "Ganesh idol beneath a matoli canopy of forest produce, Goan village home"
+        "local": "Building the matoli properly means that someone in the family still needs to know which forest plants are in season and exactly where to find them. Some village families now say that holding onto this specific, fading knowledge is actually the hardest part of keeping Chavath the right way."
       },
       {
         "name": "Feast of St. Francis Xavier",
