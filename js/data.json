@@ -394,6 +394,37 @@
         ],
         "band": "harvest",
         "reach": "People across the state celebrate Onam, no matter which community they belong to.",
+        "image": "Onasadya on a banana leaf, twenty items, overhead",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Kerala_Onam_Sadya.jpg/1920px-Kerala_Onam_Sadya.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Pookalam_for_Onam_at_Kerala_02.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Onam_Thriuvathira_Dance.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Onam_Pookalam_with_Nirapara.jpg/1920px-Onam_Pookalam_with_Nirapara.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kumarakom_Vallamkali_06.jpg/1920px-Kumarakom_Vallamkali_06.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Pookalam_dedoration_for_Onam_at_Kerala_03.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=dat4UnnDBsY"
+          }
+        ],
         "what": "Onam is Kerala's harvest festival and its official state festival, and people celebrate it over ten days. It is one of the rare Indian festivals that is widely celebrated across different religions within a single language community.",
         "who": "Malayalis in general celebrate Onam. Hindu, Christian, and Muslim families all keep some form of the festival, and so does the large community of Malayalis living in the Gulf countries.",
         "when": "Onam falls on the Onam star, or asterism, during the month of Chingam, which is in August or September.",
@@ -401,8 +432,7 @@
         "signifies": "Onam represents the yearly return of King Mahabali to visit his people, and the idea that everyone should appear prosperous and equal while he is watching.",
         "beliefs": "People believe that Mahabali visits Kerala for these ten days. This story is unusual among Indian myths because it treats a defeated king as the beloved, celebrated figure, rather than the god who defeated him.",
         "celebrate": "Families create pookalam, flower carpets that grow bigger each day of the festival. They share the Onasadya, a vegetarian feast of twenty or more dishes eaten off a banana leaf. Kerala also holds Vallam Kali, snake-boat races, and in Thrissur, performers dress up as tigers for the Pulikali dance. Households give everyone new clothes, called Onakkodi, including the people who work for them.",
-        "local": "The sadya is served in a fixed order along the banana leaf, and a Malayali can often tell where a cook was trained just by looking at which pickle is placed at the top left corner.",
-        "image": "Onasadya on a banana leaf, twenty items, overhead"
+        "local": "The sadya is served in a fixed order along the banana leaf, and a Malayali can often tell where a cook was trained just by looking at which pickle is placed at the top left corner."
       },
       {
         "name": "Vishu",
