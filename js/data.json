@@ -9091,6 +9091,29 @@
         ],
         "band": "community",
         "reach": "Mizo communities across the state keep this festival, though it is celebrated on a smaller public scale than Chapchar Kut.",
+        "image": "Mizo family gathering with maize harvest offerings, village home",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Mizo_village_in_Reiek.jpg/1920px-Mizo_village_in_Reiek.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Young_Mizo_girls_from_Sabual_village.jpg/1920px-Young_Mizo_girls_from_Sabual_village.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Zawlbuk_in_Reiek.jpg/1920px-Zawlbuk_in_Reiek.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Andermanik_village%2C_Mizoram%2C_Feb_2013%2C_AJTJ._DSCN4396.jpg/1920px-Andermanik_village%2C_Mizoram%2C_Feb_2013%2C_AJTJ._DSCN4396.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Sdwc9eUTRNU"
+          }
+        ],
         "what": "Mim Kut is a harvest festival tied to the maize crop, which is called mim in Mizo. Traditionally, it is also a time to remember people who have died. It is one of the three main kuts, or festivals, of the Mizo farming year.",
         "who": "Mizo communities across the state celebrate this festival.",
         "when": "It happens in August or September, right after the maize harvest comes in.",
@@ -9098,8 +9121,7 @@
         "signifies": "It stands for the harvest itself, celebrated alongside the memory of family members who have died and are no longer there to share in it.",
         "beliefs": "Traditionally, people believed that family members who had died were, in some sense, still present during the festival to receive the food that was offered in their memory.",
         "celebrate": "People celebrate by setting aside food and rice beer in memory of those who have died, feasting on the new maize crop, and gathering together as families.",
-        "local": "Of the three kuts, Mim Kut has kept the most of its older, quieter character. It feels closer to a family observance than to a big public festival.",
-        "image": "Mizo family gathering with maize harvest offerings, village home"
+        "local": "Of the three kuts, Mim Kut has kept the most of its older, quieter character. It feels closer to a family observance than to a big public festival."
       },
       {
         "name": "Pawl Kut",
