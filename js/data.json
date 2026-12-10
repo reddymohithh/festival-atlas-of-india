@@ -2189,6 +2189,33 @@
         ],
         "band": "community",
         "reach": "This new year is kept in Lahaul-Spiti and upper Kinnaur, which are Himachal's Buddhist districts.",
+        "image": "Monks with butter lamps at a Spiti monastery courtyard, Losar morning, snow outside",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Kee_monastery_Spiti_Valley_%28edited%29.jpg/1920px-Kee_monastery_Spiti_Valley_%28edited%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Key_Monastery_-_Spiti_-Himachal_Pradesh_MG_6796.jpg/1920px-Key_Monastery_-_Spiti_-Himachal_Pradesh_MG_6796.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Dhankar_Gompa%2C_Spiti.jpg/1920px-Dhankar_Gompa%2C_Spiti.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Key_monastery_kitchen%2C_Spiti%2C_India._2004.jpg/1920px-Key_monastery_kitchen%2C_Spiti%2C_India._2004.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Old_relics_at_Losar_village%2C_Spiti_Valley.jpg/1920px-Old_relics_at_Losar_village%2C_Spiti_Valley.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=0iqeLB9oWoQ"
+          }
+        ],
         "what": "Losar is the Buddhist new year. In Himachal's high districts of Lahaul-Spiti and upper Kinnaur, it is kept with monastery rituals, visits between houses, and archery contests. It is a much smaller, quieter celebration than the big market-town festivals like Kullu Dussehra or Mandi Shivratri.",
         "who": "The Buddhist communities of Spiti, Lahaul, and upper Kinnaur take part. Their religious calendar and their connections to monasteries follow Ladakh and Tibet, rather than the Hindu hill towns further south in Himachal.",
         "when": "The date follows the Tibetan lunar calendar, so it shifts around compared to our regular Gregorian calendar. Monasteries in this region often celebrate it on a date fixed locally, rather than on the same date observed in Lhasa, Tibet.",
@@ -2196,8 +2223,7 @@
         "signifies": "Losar marks a kind of settling up with the spirit world before the year changes, along with the usual new year hope for good fortune.",
         "beliefs": "Families believe that in the days before Losar, the house must be swept clean of the past year's bad luck. They believe this bad luck needs to be physically carried out of the house, not just cleaned away like ordinary dirt.",
         "celebrate": "At monasteries, people light butter lamps and chant prayers. In Kinnaur, villages hold archery contests against each other. Families share chang, a local barley beer, from house to house. People wear new clothes and pay visits to each other in a strict order based on age and seniority.",
-        "local": "In Spiti, the order in which households visit each other during Losar still roughly follows old rankings based on how much land families used to own. Younger residents will point this out, but more with a shrug than a complaint.",
-        "image": "Monks with butter lamps at a Spiti monastery courtyard, Losar morning, snow outside"
+        "local": "In Spiti, the order in which households visit each other during Losar still roughly follows old rankings based on how much land families used to own. Younger residents will point this out, but more with a shrug than a complaint."
       },
       {
         "name": "Phulaich",
