@@ -1140,6 +1140,37 @@
         ],
         "band": "community",
         "reach": "People celebrate this festival across both rural and urban Punjab, especially among women.",
+        "image": "Women in bright dupattas on rope swings under trees, giddha circle nearby",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Peengh.jpg/1920px-Peengh.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Giddha_dance_Teeyan_Punjab_Teej_India_3.jpg/1920px-Giddha_dance_Teeyan_Punjab_Teej_India_3.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%E0%A8%A4%E0%A9%80%E0%A8%86%E0%A8%82_%E0%A8%AA%E0%A9%B0%E0%A8%9C%E0%A8%BE%E0%A8%AC_%E0%A8%A6%E0%A9%80%E0%A8%86%E0%A8%82.jpg/1920px-%E0%A8%A4%E0%A9%80%E0%A8%86%E0%A8%82_%E0%A8%AA%E0%A9%B0%E0%A8%9C%E0%A8%BE%E0%A8%AC_%E0%A8%A6%E0%A9%80%E0%A8%86%E0%A8%82.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Giddha_dance_Teeyan_Punjab_Teej_India_2.jpg/1920px-Giddha_dance_Teeyan_Punjab_Teej_India_2.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kikli.jpg/1920px-Kikli.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Statue_of_Giddha_in_Amritsar_26_September_2018.jpg/1920px-Statue_of_Giddha_in_Amritsar_26_September_2018.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zbb0jv1vsZg"
+          }
+        ],
         "what": "Teeyan is a monsoon season festival celebrated mainly by women and girls. It centers on swings hung from trees, a folk dance called giddha, and married daughters visiting their parents' homes.",
         "who": "Women and girls across Punjab celebrate Teeyan. A central part of the tradition is that married women return to their maika, meaning their parents' house, for the season.",
         "when": "It falls on the third day of the bright half of the lunar month of Sawan, during the monsoon rains, usually in August.",
@@ -1147,8 +1178,7 @@
         "signifies": "The monsoon rains bring both relief and a kind of freedom. They create a break from farm work that people use for singing, swinging, and visiting family, rather than for formal religious ritual.",
         "beliefs": "People believe swinging on this day brings good luck to women. The giddha dance performed at Teeyan is thought of as a dance specifically for women, unlike some other Punjabi dances which are not tied to one gender.",
         "celebrate": "Swings are hung from trees in courtyards and orchards. Women perform giddha in circles, clapping their hands to keep rhythm instead of using instruments. They wear new clothes, often bright red or green, along with bangles and henna designs called mehndi. Married daughters visit their birth families, bringing gifts that are sent back home with them.",
-        "local": "The giddha danced at Teeyan is looser and more playful than the version performed at weddings or on stage. Women take turns making up verses, often teasing their in-laws in ways that would never survive being sung if the in-laws were actually listening.",
-        "image": "Women in bright dupattas on rope swings under trees, giddha circle nearby"
+        "local": "The giddha danced at Teeyan is looser and more playful than the version performed at weddings or on stage. Women take turns making up verses, often teasing their in-laws in ways that would never survive being sung if the in-laws were actually listening."
       },
       {
         "name": "Eid al-Fitr",
