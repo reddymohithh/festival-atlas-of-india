@@ -4938,6 +4938,29 @@
         ],
         "band": "muslim",
         "reach": "Eid al-Fitr is a major festival across Assam, which has one of the largest Muslim populations of any Indian state by share of people.",
+        "image": "Eid prayer congregation at a riverside eidgah, Lower Assam char village",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Night_view_of_Eid_Gah_Field%2C_Goalpara.jpg/1920px-Night_view_of_Eid_Gah_Field%2C_Goalpara.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/A_muslim_offering_namaaz_on_Eid-Ul-Zuha_in_Assam_2009.jpg/1920px-A_muslim_offering_namaaz_on_Eid-Ul-Zuha_in_Assam_2009.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Puranigudam_Jame_Masjid%2C_historic_mosque_at_Puranigudam_in_Nagaon_district%2C_Assam_10.jpg/1920px-Puranigudam_Jame_Masjid%2C_historic_mosque_at_Puranigudam_in_Nagaon_district%2C_Assam_10.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Meitei_Muslim_or_Meitei_Pangal_Worship_place_in_Assam_-_01.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=HLoLpXVS3oc"
+          }
+        ],
         "what": "Eid al-Fitr marks the end of Ramadan. It is celebrated by Assamese-speaking Muslim communities in Lower Assam and by Bengali-speaking Muslim communities in the Barak Valley.",
         "who": "Asomiya Muslim communities live mostly in Dhubri, Barpeta, Goalpara, and other districts of Lower Assam, and Bengali-speaking Muslim communities live in the Barak Valley to the south.",
         "when": "Eid al-Fitr falls on the first day of the Islamic month of Shawwal, which moves about eleven days earlier each year compared to the regular calendar.",
@@ -4945,8 +4968,7 @@
         "signifies": "Eid al-Fitr marks the end of the fast. In river-island villages, the shared meal that follows is arranged around the Brahmaputra river's own changing moods and seasons.",
         "beliefs": "Before the Eid prayer, people give zakat al-fitr, a required charity payment, and the exact date of Eid is only confirmed the night before, once the new moon has actually been sighted, just as it is in Muslim communities elsewhere.",
         "celebrate": "People gather for Eid prayers at large eidgahs, open prayer grounds, and at smaller village grounds. At home, families eat sewai and other sweets, wear new clothes, and spend the afternoon visiting friends and relatives.",
-        "local": "In Lower Assam's char villages, which are built on shifting river islands, the eidgah can be the only patch of ground that is not underwater for half the year. Because of this, where the prayer is actually held can change almost as often as the river itself does.",
-        "image": "Eid prayer congregation at a riverside eidgah, Lower Assam char village"
+        "local": "In Lower Assam's char villages, which are built on shifting river islands, the eidgah can be the only patch of ground that is not underwater for half the year. Because of this, where the prayer is actually held can change almost as often as the river itself does."
       },
       {
         "name": "Bwisagu",
