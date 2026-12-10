@@ -3665,6 +3665,33 @@
         ],
         "band": "community",
         "reach": "This festival is centered at Tashiding monastery in West Sikkim, and it draws pilgrims from Sikkim, Bhutan, and Nepal.",
+        "image": "Monks opening the sealed Bumchu vase before pilgrims, Tashiding monastery",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Bhumchu.jpg/1920px-Bhumchu.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Tashiding_Monastery.jpg/1920px-Tashiding_Monastery.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/The_%27Chorten_area%27_inside_Tashiding_Monastery_premises_01.jpg/1920px-The_%27Chorten_area%27_inside_Tashiding_Monastery_premises_01.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Tashiding_bronze_bell.jpg/1920px-Tashiding_bronze_bell.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/The_golden_chorten_-_tashiding.jpg/1920px-The_golden_chorten_-_tashiding.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=VIGwqAcVmVw"
+          }
+        ],
         "what": "Bumchu is a festival built around the yearly opening of a sealed vase of water kept at Tashiding monastery. The water level inside is read as an omen for the year ahead.",
         "who": "Only the monks of Tashiding monastery are allowed to handle the vase. Pilgrims come from across Sikkim and from neighboring Buddhist regions to witness it.",
         "when": "It falls on the fourteenth and fifteenth days of the first month of the Tibetan lunar calendar, usually in February or March.",
@@ -3672,8 +3699,7 @@
         "signifies": "Bumchu reads a whole year's fortune in advance from something as simple as a water level, rather than through a more elaborate ritual.",
         "beliefs": "People believe the amount of water in the vase when it is opened forecasts the coming year. A full vessel is read as a good sign, and a low one is read as a warning.",
         "celebrate": "Monks open the sealed vase in front of an assembled crowd. They examine the water level and top it up from the same hidden spring before resealing it. Small amounts of the water are then given out to pilgrims, who believe it carries healing power. Prayers and ceremonies continue at Tashiding monastery through both days.",
-        "local": "Pilgrims who receive even just a few drops of the Bumchu water treat it as worth the whole journey from Bhutan or Nepal on its own, no matter what the water level that year is said to predict.",
-        "image": "Monks opening the sealed Bumchu vase before pilgrims, Tashiding monastery"
+        "local": "Pilgrims who receive even just a few drops of the Bumchu water treat it as worth the whole journey from Bhutan or Nepal on its own, no matter what the water level that year is said to predict."
       },
       {
         "name": "Saga Dawa",
