@@ -7069,6 +7069,25 @@
         ],
         "band": "muslim",
         "reach": "Kept across every inhabited island.",
+        "image": "Maulood recitation gathering inside an island mosque, Lakshadweep",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Moideen_Mosque_Kalpeni.JPG/1920px-Moideen_Mosque_Kalpeni.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Moideen_Mosque_Kalpeni%281%29.JPG/1920px-Moideen_Mosque_Kalpeni%281%29.JPG"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sDdq-c9iakM"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=GFIj6Nkxrac"
+          }
+        ],
         "what": "This festival observes the birth of the Prophet Muhammad. It is marked at island mosques with the recitation of devotional poems called maulood and with communal feasting, rather than with any public procession.",
         "who": "The Muslim population of every inhabited island celebrates this festival, organized through the local mosque committee.",
         "when": "The festival falls on the twelfth day of the Islamic month of Rabi al-Awwal, which moves each year with the Hijri calendar.",
@@ -7076,8 +7095,7 @@
         "signifies": "The festival marks the Prophet's birth through recitation and shared food, rather than through public spectacle.",
         "beliefs": "People believe the maulood recitation brings blessing on the household or mosque that hosts it, so hosting one is treated as a genuine act of devotion.",
         "celebrate": "Mosques hold maulood recitations, which sometimes extend into private homes, followed by communal feasts prepared and shared among everyone who attends.",
-        "local": "On several islands, this observance also includes a remembered respect for local religious teachers and preceptors who are credited with establishing island mosque life generations ago, alongside the mawlid celebration itself.",
-        "image": "Maulood recitation gathering inside an island mosque, Lakshadweep"
+        "local": "On several islands, this observance also includes a remembered respect for local religious teachers and preceptors who are credited with establishing island mosque life generations ago, alongside the mawlid celebration itself."
       },
       {
         "name": "Muharram",
