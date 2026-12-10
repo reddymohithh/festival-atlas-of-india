@@ -4898,6 +4898,33 @@
         ],
         "band": "community",
         "reach": "This is a classical music festival of national importance, held in the city of Gwalior.",
+        "image": "Classical vocalist performing at night near Tansen's tomb, Gwalior, lit courtyard",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Tansen_Samaroha.jpeg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Satish_Vyas_at_Tansen_Samaroh%2C_Gwalior_26_December_2020.jpg/1920px-Satish_Vyas_at_Tansen_Samaroh%2C_Gwalior_26_December_2020.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Tomb_of_Tansen%2C_Gwalior.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Tansen%27s_tomb_%2816290416076%29.jpg/1280px-Tansen%27s_tomb_%2816290416076%29.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Tomb_of_Mohd._Gaus_%28Also_known_as_Tomb_of_Tansen_%29.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=VvZ8GD7DdOA"
+          }
+        ],
         "what": "This is a four day classical music festival held next to the tomb of Tansen, a famous musician who lived in the sixteenth century, in the city of Gwalior. It draws performers from across India who work in the Hindustani classical music tradition.",
         "who": "Singers and instrument players who perform Hindustani classical music take part, along with an audience of serious music lovers who travel specifically to attend.",
         "when": "The festival is held in December and lasts four days.",
@@ -4905,8 +4932,7 @@
         "signifies": "The festival draws a direct connection between Tansen, who was a musician at the Mughal royal court, and today's Hindustani classical music tradition. This connection is made real by holding the festival right at his own grave.",
         "beliefs": "Many classical musicians see performing at Tansen's tomb as a sign that they have truly arrived in their field. During the festival, a senior honor called the Rashtriya Tansen Samman is given out, and it is considered one of the top awards in classical music.",
         "celebrate": "Evening concerts are held at the tomb complex and other venues around Gwalior over the four nights of the festival. The Tansen Samman award is given to a senior musician, and younger performers get a chance to perform alongside well known, established names.",
-        "local": "The concerts run late into the cold Gwalior winter night. Regular attendees wrap themselves in shawls instead of leaving early, treating the cold as simply part of sitting through the performance.",
-        "image": "Classical vocalist performing at night near Tansen's tomb, Gwalior, lit courtyard"
+        "local": "The concerts run late into the cold Gwalior winter night. Regular attendees wrap themselves in shawls instead of leaving early, treating the cold as simply part of sitting through the performance."
       },
       {
         "name": "Khajuraho Dance Festival",
