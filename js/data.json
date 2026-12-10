@@ -5034,6 +5034,25 @@
         ],
         "band": "christian",
         "reach": "Christmas is an important festival among Assam's smaller Christian population, which is concentrated in the hills and in the tea garden areas.",
+        "image": "Christmas eve service at a small church in the Karbi hills, lanterns outside",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Golaghat_Baptish_Church_during_Christmas_Day.png/1920px-Golaghat_Baptish_Church_during_Christmas_Day.png"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Little_Flower_School%2C_Dibrugarh_during_Christmas.jpg/1920px-Little_Flower_School%2C_Dibrugarh_during_Christmas.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Church_at_Don_Bosco_Guwahati.JPG/1920px-Church_at_Don_Bosco_Guwahati.JPG"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=37gfIXrG2Vg"
+          }
+        ],
         "what": "Christmas is celebrated among Assam's Karbi and Dimasa Christian communities in the hills, and among Adivasi tea garden communities whose ancestors converted to Christianity over generations of working on tea plantations.",
         "who": "Karbi and Dimasa Christians from Karbi Anglong and Dima Hasao celebrate Christmas, along with tea garden communities of Adivasi descent and older Assamese Christian congregations that trace back to nineteenth-century missionary work.",
         "when": "Christmas falls on 25 December, and church services run from Advent all the way into the new year.",
@@ -5041,8 +5060,7 @@
         "signifies": "Christmas celebrates the birth of Jesus. For tea garden Christians, it is also a marker of a community history that is distinct from the surrounding Hindu and Muslim communities of the plains.",
         "beliefs": "Congregations in the hills generally keep their Christmas observance plain and centered on church services, which fits with the Baptist missions that first built these churches.",
         "celebrate": "People sing carols, attend church services on Christmas Eve and Christmas morning, share community feasts, and give gifts in Karbi and Dimasa households.",
-        "local": "Tea garden Christmas services are often held partly in Sadri, the common language of Assam's Adivasi plantation communities, alongside Assamese. This detail shows the festival's roots in migrant labor history just as clearly as anything else about it.",
-        "image": "Christmas eve service at a small church in the Karbi hills, lanterns outside"
+        "local": "Tea garden Christmas services are often held partly in Sadri, the common language of Assam's Adivasi plantation communities, alongside Assamese. This detail shows the festival's roots in migrant labor history just as clearly as anything else about it."
       }
     ]
   },
