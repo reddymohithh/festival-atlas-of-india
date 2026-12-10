@@ -2145,6 +2145,29 @@
         ],
         "band": "hindu",
         "reach": "This fair is centered at Renuka Lake in Sirmaur district, and it draws pilgrims from Himachal, Punjab, and beyond.",
+        "image": "Palanquin procession arriving at Renuka Lake, crowds along the shoreline, November light",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Renuka_Lake.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Renuka_Temple_in_Renuka_Lake.JPG/1920px-Renuka_Temple_in_Renuka_Lake.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Pershuram_Temple%2CRenuka_Lake%2CHimachal_Pardesh%2C_India.JPG/1920px-Pershuram_Temple%2CRenuka_Lake%2CHimachal_Pardesh%2C_India.JPG"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Renuka_lake.JPG/1920px-Renuka_lake.JPG"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Dpe0UQXBNs0"
+          }
+        ],
         "what": "This is a five-day fair at Renuka Lake. People believe the lake's curved shoreline is actually the shape taken by the goddess Renuka, who was the mother of the sage Parashurama. The fair centers on the one day each year when the two of them are said to meet.",
         "who": "Pilgrims from Sirmaur district and neighboring states gather around the temple complex by the lake.",
         "when": "The fair lasts five days and ends on Kartik Purnima, the full moon day in November.",
@@ -2152,8 +2175,7 @@
         "signifies": "The fair acts out a reunion that happens once a year between a mother, who takes the shape of the lake, and her son, who is worshipped as a temple god somewhere else.",
         "beliefs": "People believe that bathing in the lake during the fair washes away impurities. The moment when the two palanquins meet is watched by everyone as the emotional heart of the whole event, not just as a formal ritual.",
         "celebrate": "Parashurama's palanquin is carried down from Jamu Koti hill to the shore of the lake. There is a ceremonial meeting between the two gods, boat processions on the lake, folk dancing, and a large trade fair. The week closes with everyone bathing in the lake on Kartik Purnima.",
-        "local": "Families in Sirmaur plan their visits to relatives around this fair, the same way people in other districts plan visits around wedding season. This is because the road to the lake is otherwise a long journey to make.",
-        "image": "Palanquin procession arriving at Renuka Lake, crowds along the shoreline, November light"
+        "local": "Families in Sirmaur plan their visits to relatives around this fair, the same way people in other districts plan visits around wedding season. This is because the road to the lake is otherwise a long journey to make."
       },
       {
         "name": "Losar",
