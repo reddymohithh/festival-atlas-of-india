@@ -8235,6 +8235,21 @@
         ],
         "band": "muslim",
         "reach": "Centred on Hyderabad's Old City, with village Peerla Panduga observance across rural Telangana.",
+        "image": "Bibi-ka-Alam standard carried through Hyderabad's Old City on Ashura, crowd alongside",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Mohurrum_Festival_by_Lala_Deen_Dayal.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=euQvI5Ih6Ao"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=geW5LRbtal8"
+          }
+        ],
         "what": "Muharram mourning in Hyderabad centers on the Bibi-ka-Alam, a sacred standard that is said to contain a fragment of the wooden plank used to wash the body of Bibi Fatima, the daughter of the Prophet Muhammad. It is carried in procession from the neighborhood of Dabeerpura on the tenth day of Muharram.",
         "who": "Both Hyderabad's Shia and Sunni Muslim communities work together to maintain this procession. It also draws Hindu spectators, and in rural Telangana, Hindus even take part directly in village versions of the alam tradition.",
         "when": "The observance takes place over the first ten days of the Islamic month of Muharram, which shifts each year with the lunar calendar. The main procession happens on the tenth day, called Ashura.",
@@ -8242,8 +8257,7 @@
         "signifies": "The festival mourns the death of Husain, the grandson of the Prophet Muhammad, at the Battle of Karbala. In Hyderabad specifically, it also represents a relic tradition that has continued without interruption since the Qutb Shahi period.",
         "beliefs": "People believe the alam carries the direct blessing of Bibi Fatima. Touching it or even approaching it closely during the procession is seen as an especially meaningful act of devotion.",
         "celebrate": "The alam is set up and visited throughout the first ten days. At night, people gather for mourning assemblies where poems called marsiya are recited. On Ashura, a large public procession travels from Dabeerpura through the Old City.",
-        "local": "In many Telangana villages, a Hindu family holds the hereditary right to carry a particular alam during the local Peerla Panduga festival. This practice is documented across the wider Deccan region and is treated locally as completely ordinary.",
-        "image": "Bibi-ka-Alam standard carried through Hyderabad's Old City on Ashura, crowd alongside"
+        "local": "In many Telangana villages, a Hindu family holds the hereditary right to carry a particular alam during the local Peerla Panduga festival. This practice is documented across the wider Deccan region and is treated locally as completely ordinary."
       },
       {
         "name": "Christmas",
