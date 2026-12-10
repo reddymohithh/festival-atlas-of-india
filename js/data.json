@@ -3204,6 +3204,29 @@
         ],
         "band": "muslim",
         "reach": "This gathering draws pilgrims of several different faiths from across North India and beyond, and it is centered at Kaliyar, near Roorkee.",
+        "image": "Chadar offering procession at the Kaliyar Sharif dargah, Roorkee, Urs crowd",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Dome_of_Dargah_Sabir_Pak_Kaliyari.jpg/1920px-Dome_of_Dargah_Sabir_Pak_Kaliyari.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Kaliyar_Shareef.jpg/1920px-Kaliyar_Shareef.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/%E0%A4%95%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%B0_%E0%A4%B6%E0%A4%B0%E0%A5%80%E0%A4%AB_%E0%A4%A6%E0%A4%B0%E0%A4%97%E0%A4%BE%E0%A4%B9%2C%E0%A4%B0%E0%A5%81%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A5%80%2C_%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%82%E0%A4%A1_3.jpg/1920px-%E0%A4%95%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%B0_%E0%A4%B6%E0%A4%B0%E0%A5%80%E0%A4%AB_%E0%A4%A6%E0%A4%B0%E0%A4%97%E0%A4%BE%E0%A4%B9%2C%E0%A4%B0%E0%A5%81%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A5%80%2C_%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%82%E0%A4%A1_3.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Famous_Goolar_Tree_at_Dargah_Sabir_Pak%2CKaliyar.jpg/1920px-Famous_Goolar_Tree_at_Dargah_Sabir_Pak%2CKaliyar.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=coR0FVe01Bg"
+          }
+        ],
         "what": "This is the yearly gathering held on the death anniversary of Alauddin Sabir Kaliyari, a Sufi saint from the thirteenth century. It takes place at his dargah, or shrine, near Roorkee, which is one of the most visited Chishti Sufi shrines in North India.",
         "who": "Muslim pilgrims travel to the shrine, along with a large number of Hindu and Sikh visitors. These Hindu and Sikh visitors do not follow any other part of the Islamic calendar, but they still come specifically for this event.",
         "when": "The Urs falls on the thirteenth to fifteenth days of Rabi al-Awwal, a month in the Islamic calendar. Because that calendar is lunar, the date moves each year compared to our regular Gregorian calendar.",
@@ -3211,8 +3234,7 @@
         "signifies": "In Sufi tradition, a saint's death is treated as a kind of wedding with God rather than as a loss. This is why the day is marked with music and celebration instead of mourning.",
         "beliefs": "Visitors from several different faiths widely believe that the shrine can heal illness and free troubled people from evil spirits. Many pilgrims travel there specifically for this reason, not only because it is the date of the Urs.",
         "celebrate": "Qawwali music is performed throughout the days of the Urs. Pilgrims and official delegations lay chadars, which are ceremonial cloths, over the saint's grave. A large temporary market springs up around the shrine, and langar, meaning free communal food, is served to all visitors no matter what faith they follow.",
-        "local": "Because the shrine has a reputation for healing, it draws a steady stream of visitors even outside the days of the Urs itself. This means Kaliyar actually functions as a pilgrimage town on more days of the year than not.",
-        "image": "Chadar offering procession at the Kaliyar Sharif dargah, Roorkee, Urs crowd"
+        "local": "Because the shrine has a reputation for healing, it draws a steady stream of visitors even outside the days of the Urs itself. This means Kaliyar actually functions as a pilgrimage town on more days of the year than not."
       }
     ]
   },
