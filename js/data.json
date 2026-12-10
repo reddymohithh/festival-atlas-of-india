@@ -2093,6 +2093,37 @@
         ],
         "band": "harvest",
         "reach": "This is the main fair of Chamba town, and it draws people from the wider district as well.",
+        "image": "Raghuvira procession reaching the banks of the Ravi river, Chamba, minjar tassels being cast in",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Procession_in_the_Minjar_fair_of_Chamba.jpg/1920px-Procession_in_the_Minjar_fair_of_Chamba.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Chamba_Chowgan_during_Minjar.jpg/1920px-Chamba_Chowgan_during_Minjar.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Traditional_Flute_Players.jpg/1920px-Traditional_Flute_Players.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Gaddi_man_dancing.jpg/1920px-Gaddi_man_dancing.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Traditional_dress_of_Pangi.jpg/1920px-Traditional_dress_of_Pangi.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Chamba_from_across_the_river%2C_Himachal_Pradesh.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=tbKGT1Rjvrg"
+          }
+        ],
         "what": "This is a week-long harvest fair held in Chamba town. It is named after the minjar, a small tassel made of silk thread and paddy grain that people wear during the week. The fair closes with a procession that carries the deity Raghuvira down to the Ravi river.",
         "who": "The town and district of Chamba take part, and the whole event is organized around the temple of Raghuvira, who is a form of the god Rama.",
         "when": "The fair lasts a week in the month of Shravan, which falls in July or August. It is timed to match the maize harvest, and the exact dates are fixed each year by the district administration.",
@@ -2100,8 +2131,7 @@
         "signifies": "The fair combines a harvest celebration and a homecoming celebration into one single occasion. The tassel worn by every household stands for both of these things at once.",
         "beliefs": "People treat the minjar itself as a small offering. They wear it all week long, and then instead of keeping it, they give it up to the river when the fair ends.",
         "celebrate": "People wear minjar tassels made of silk thread and paddy pinned to their clothing all week long. On the closing day, there is a procession of the god Raghuvira through the town. Fruit, coconut, and the minjar tassels themselves are thrown into the Ravi river. Cultural programs and a trade fair run alongside all of this.",
-        "local": "At the start of the week, anyone who has a spare minjar hands it out for free to others. Because of this, even a stranger visiting Chamba during the fair rarely goes without one for long.",
-        "image": "Raghuvira procession reaching the banks of the Ravi river, Chamba, minjar tassels being cast in"
+        "local": "At the start of the week, anyone who has a spare minjar hands it out for free to others. Because of this, even a stranger visiting Chamba during the fair rarely goes without one for long."
       },
       {
         "name": "Renuka Fair",
