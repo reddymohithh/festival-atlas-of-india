@@ -956,6 +956,33 @@
         ],
         "band": "harvest",
         "reach": "Households from every community across the state celebrate this festival.",
+        "image": "Family and neighbours around a Lohri bonfire at night, throwing sesame and popcorn",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Lohri_fire_-_Patiala_2018.jpg/1920px-Lohri_fire_-_Patiala_2018.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Lohri_Festival_Ritual_from_Punjab.jpg/1920px-Lohri_Festival_Ritual_from_Punjab.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/A_bonfire_celebrating_Lohri_Makar_Sankranti_eve_Hindu_and_Sikh_festivals.jpg/1920px-A_bonfire_celebrating_Lohri_Makar_Sankranti_eve_Hindu_and_Sikh_festivals.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Happy_Lohri..jpg/1920px-Happy_Lohri..jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lohri_Celebration.jpg/1920px-Lohri_Celebration.jpg"
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Vuf1VjcWUFg"
+          }
+        ],
         "what": "Lohri is a bonfire festival that marks the coldest point of winter and the end of the sugarcane harvest. It is celebrated the evening before another festival called Maghi. Neighbors and extended families gather together around one shared fire.",
         "who": "Punjabi households in general celebrate Lohri, but it is treated as an especially important occasion for a couple who just got married or a family with a newborn baby, since their first Lohri is celebrated in a bigger way.",
         "when": "Lohri happens every year on January 13, the night before Makar Sankranti, and its date is fixed by the solar calendar.",
@@ -963,8 +990,7 @@
         "signifies": "Lohri stands for warmth being won back at the coldest turn of the year. It also marks the end of the sugarcane season, and its products, jaggery, a raw sugar called gur, and sesame seeds, called til, are thrown right into the fire that celebrates the festival.",
         "beliefs": "People throw sesame seeds, popcorn, peanuts, and a sweet called gachak into the flames as an offering before eating some themselves. Walking around the fire is meant to be done together with other people, not alone.",
         "celebrate": "A bonfire is lit at dusk in the street or in a courtyard. Sesame seeds, jaggery, and popcorn are offered to the fire and then handed out to eat. Children go door to door singing the ballad of Dulla Bhatti and collecting sweets and money. People dance bhangra and giddha around the flames late into the night.",
-        "local": "A household that just had a new baby or a new bride is expected to host a bigger Lohri celebration than usual, and neighbors notice if they are not invited to join in.",
-        "image": "Family and neighbours around a Lohri bonfire at night, throwing sesame and popcorn"
+        "local": "A household that just had a new baby or a new bride is expected to host a bigger Lohri celebration than usual, and neighbors notice if they are not invited to join in."
       },
       {
         "name": "Hola Mohalla",
